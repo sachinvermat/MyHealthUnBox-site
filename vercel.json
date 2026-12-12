@@ -1,5 +1,9 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "buildCommand": "node scripts/build.mjs",
-  "outputDirectory": ".vercel_dist"
+  "outputDirectory": ".vercel_dist",
+  "proxy": {
+    "entrypoint": "proxy.js",
+    "matcher": ["/((?!images/phytomem-one/).*)"]
+  }
 }

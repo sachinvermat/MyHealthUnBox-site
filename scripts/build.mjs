@@ -16,6 +16,7 @@ const EXCLUDED_TOP_LEVEL = new Set([
   'node_modules',
   'package.json',
   'package-lock.json',
+  'proxy.js',
   'scripts',
   'tests',
   'vercel.json',
