@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url><loc>https://myhealthunbox.com/</loc><lastmod>2026-11-15</lastmod><priority>1.0</priority><image:image><image:loc>https://myhealthunbox.com/images/og-image.png</image:loc></image:image></url>
+  <url><loc>https://myhealthunbox.com/privacy-policy/</loc><lastmod>2026-11-15</lastmod><priority>0.3</priority></url>
+  <url><loc>https://myhealthunbox.com/terms-and-conditions/</loc><lastmod>2026-11-15</lastmod><priority>0.3</priority></url>
+  <url><loc>https://myhealthunbox.com/affiliate-disclosure/</loc><lastmod>2026-11-15</lastmod><priority>0.3</priority></url>
+  <url><loc>https://myhealthunbox.com/medical-disclaimer/</loc><lastmod>2026-11-15</lastmod><priority>0.3</priority></url>
+  <url><loc>https://myhealthunbox.com/blog/</loc><lastmod>2026-11-17</lastmod><priority>0.7</priority></url>
+  <url><loc>https://myhealthunbox.com/blog/yu-sleep-review/</loc><lastmod>2026-11-17</lastmod><priority>0.8</priority><image:image><image:loc>https://myhealthunbox.com/images/blog/yu-sleep-review-og.png</image:loc></image:image></url>
+</urlset>

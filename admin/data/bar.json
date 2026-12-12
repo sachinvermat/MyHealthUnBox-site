@@ -1,0 +1,25 @@
+{
+ "label": "2026 ends in",
+ "end": "2026-12-31T23:59:59",
+ "tz": "America/New_York",
+ "showCd": true,
+ "showClock": true,
+ "lines": [
+  [
+   "Independent supplement reviews for U.S. readers"
+  ],
+  [
+   "Compare labels and ingredients before you buy"
+  ],
+  [
+   "Check refund terms on the official website first"
+  ],
+  [
+   "Talk to your healthcare professional before starting any supplement"
+  ],
+  [
+   "Browse the catalog and research a supplement →",
+   "#products"
+  ]
+ ]
+}

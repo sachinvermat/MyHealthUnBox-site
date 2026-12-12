@@ -1,0 +1,1 @@
+Edit products.js in hPanel > File Manager > right click > Edit. Add official/affiliate URLs in o/a, ratings in r/rc, then Save. No re-upload needed.

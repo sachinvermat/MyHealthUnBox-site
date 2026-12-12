@@ -1,0 +1,16 @@
+# My Health UnBox
+> Independent supplement review and comparison website for readers in the United States, with guidance for Canada, Singapore and Brazil. It is not a store and does not give medical advice. Product links go to each brand's official website and some are affiliate links.
+
+## Main pages
+- [Home, supplement catalog and buying guides](https://myhealthunbox.com/)
+- [Privacy Policy](https://myhealthunbox.com/privacy-policy/)
+- [Terms & Conditions](https://myhealthunbox.com/terms-and-conditions/)
+- [Affiliate Disclosure](https://myhealthunbox.com/affiliate-disclosure/)
+- [Medical Disclaimer](https://myhealthunbox.com/medical-disclaimer/)
+
+- [Blog](https://myhealthunbox.com/blog/)
+- [Yu Sleep Review 2026](https://myhealthunbox.com/blog/yu-sleep-review/)
+
+## About the content
+- Topics: how to read a Supplement Facts label, proprietary blends, third-party testing, refund terms, safe payment, and country rules (FDA, Health Canada, HSA, ANVISA).
+- Manufacturer claims are kept separate from published research. Information is for education only.
