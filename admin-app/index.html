@@ -1,0 +1,986 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Admin Panel – My Health UnBox</title>
+  <style>
+    :root {
+      --forest: #102C27;
+      --green: #1E6B47;
+      --green-dark: #165136;
+      --gold: #D5B77A;
+      --bg: #F4F6F1;
+      --card: #FFFFFF;
+      --text: #17231E;
+      --muted: #65726A;
+      --line: #DFE5DC;
+      --soft: #E6F2EC;
+      --danger: #B3261E;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+    }
+    a { color: var(--green); }
+    .top {
+      background: var(--forest);
+      color: #F7F7F1;
+      padding: 12px 24px;
+      display: flex;
+      gap: 18px;
+      align-items: center;
+      flex-wrap: wrap;
+      border-bottom: 2px solid var(--gold);
+    }
+    .top .brand {
+      font-size: 17px;
+      font-weight: 700;
+      margin-right: 12px;
+      color: #F7F7F1;
+    }
+    .top .brand span { color: var(--gold); }
+    .top nav {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      flex-wrap: wrap;
+      flex: 1;
+    }
+    .top button.nav-btn, .top a.nav-link {
+      background: transparent;
+      border: 1px solid transparent;
+      color: rgba(247, 247, 241, 0.88);
+      font: 600 14px inherit;
+      padding: 6px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+      text-decoration: none;
+    }
+    .top button.nav-btn:hover, .top a.nav-link:hover {
+      background: rgba(255, 255, 255, 0.1);
+      color: #fff;
+    }
+    .top button.nav-btn.active {
+      background: var(--green);
+      color: #fff;
+      border-color: rgba(213, 183, 122, 0.4);
+    }
+    .top .right {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+    .wrap {
+      max-width: 1080px;
+      margin: 26px auto;
+      padding: 0 18px 48px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 22px;
+      margin-bottom: 18px;
+      box-shadow: 0 2px 10px rgba(16, 44, 39, 0.04);
+    }
+    h1 { font-size: 25px; margin: 0 0 14px; color: var(--forest); }
+    h2 { font-size: 18px; margin: 0 0 10px; color: var(--forest); }
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+    .stat {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 18px;
+    }
+    .stat b {
+      display: block;
+      font-size: 30px;
+      line-height: 1.1;
+      color: var(--green);
+      margin-bottom: 4px;
+    }
+    .stat span { color: var(--muted); font-size: 13.5px; }
+    .toolbar {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+    }
+    .toolbar input, .toolbar select {
+      width: auto;
+      min-width: 180px;
+    }
+    label {
+      display: block;
+      font-weight: 600;
+      font-size: 13.5px;
+      margin: 14px 0 5px;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid #CDD6CA;
+      border-radius: 9px;
+      font: inherit;
+      background: #fff;
+      color: var(--text);
+    }
+    input:focus, select:focus, textarea:focus {
+      outline: 2px solid rgba(30, 107, 71, 0.25);
+      border-color: var(--green);
+    }
+    .r2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      background: var(--green);
+      color: #fff;
+      border: 1px solid var(--green);
+      border-radius: 9px;
+      padding: 9px 16px;
+      font: 600 14px inherit;
+      cursor: pointer;
+      text-decoration: none;
+    }
+    .btn:hover { background: var(--green-dark); }
+    .btn:disabled { opacity: 0.6; cursor: wait; }
+    .btn.o {
+      background: #fff;
+      color: var(--green);
+      border-color: var(--green);
+    }
+    .btn.o:hover { background: var(--soft); }
+    .btn.d {
+      background: var(--danger);
+      border-color: var(--danger);
+      color: #fff;
+    }
+    .btn.d:hover { background: #8F1D17; }
+    .btn.sm { padding: 6px 11px; font-size: 13px; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    th, td {
+      padding: 10px 8px;
+      border-bottom: 1px solid #E6EBE3;
+      text-align: left;
+      vertical-align: middle;
+      font-size: 14px;
+    }
+    th {
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+    }
+    td img.thumb {
+      width: 44px;
+      height: 44px;
+      object-fit: contain;
+      background: var(--soft);
+      border-radius: 8px;
+      padding: 3px;
+    }
+    .tag {
+      display: inline-block;
+      background: var(--soft);
+      color: var(--forest);
+      border-radius: 99px;
+      padding: 3px 10px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    .tag.warn {
+      background: #FFF3D6;
+      color: #7A5200;
+    }
+    .hint { color: var(--muted); font-size: 13px; }
+    .msg {
+      padding: 11px 15px;
+      border-radius: 10px;
+      margin-bottom: 16px;
+      font-weight: 500;
+    }
+    .msg.ok { background: #DFF3E6; color: #124A2B; border: 1px solid #B7E2C6; }
+    .msg.er { background: #FDE4E1; color: #8A1C15; border: 1px solid #F5BDBA; }
+    .missing-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 10px;
+    }
+    .missing-chip {
+      background: var(--bg);
+      border: 1px solid var(--line);
+      border-radius: 99px;
+      padding: 5px 12px;
+      font-size: 13px;
+      cursor: pointer;
+      color: var(--text);
+    }
+    .missing-chip:hover {
+      border-color: var(--green);
+      background: var(--soft);
+    }
+    .login-box {
+      max-width: 400px;
+      margin: 72px auto;
+    }
+    .preview-img {
+      height: 82px;
+      background: var(--soft);
+      border-radius: 10px;
+      padding: 6px;
+      margin-top: 8px;
+      object-fit: contain;
+    }
+    .chk-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 500;
+      margin: 8px 0;
+      cursor: pointer;
+    }
+    .chk-row input { width: auto; }
+    @media (max-width: 760px) {
+      .stats, .r2 { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 520px) {
+      .stats, .r2 { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div id="app"></div>
+  <script>
+    const TIMEZONES = {
+      'America/New_York': 'Eastern (New York)',
+      'America/Chicago': 'Central (Chicago)',
+      'America/Denver': 'Mountain (Denver)',
+      'America/Los_Angeles': 'Pacific (Los Angeles)',
+      'America/Anchorage': 'Alaska',
+      'Pacific/Honolulu': 'Hawaii',
+    };
+
+    const state = {
+      loading: true,
+      saving: false,
+      authenticated: false,
+      configured: true,
+      username: null,
+      view: 'home',
+      editId: '',
+      products: [],
+      categories: [],
+      bar: null,
+      repo: '',
+      branch: 'main',
+      search: '',
+      catFilter: '',
+      missingOnly: false,
+      flash: null,
+      pendingImage: null,
+    };
+
+    function esc(v) {
+      return String(v ?? '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function setFlash(ok, text, commitSha = '') {
+      state.flash = { ok, text, commitSha };
+    }
+
+    async function api(action, options = {}) {
+      const res = await fetch(`/api/admin?action=${encodeURIComponent(action)}`, {
+        method: options.method || 'GET',
+        headers: options.body ? { 'Content-Type': 'application/json' } : undefined,
+        body: options.body ? JSON.stringify(options.body) : undefined,
+        credentials: 'same-origin',
+      });
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok) {
+        if (res.status === 401 && action !== 'login') {
+          state.authenticated = false;
+          render();
+        }
+        throw new Error(data.error || `Request failed (${res.status})`);
+      }
+      return data;
+    }
+
+    async function init() {
+      try {
+        const s = await api('session');
+        state.authenticated = Boolean(s.authenticated);
+        state.configured = Boolean(s.configured);
+        state.username = s.username || null;
+        if (state.authenticated) {
+          await loadData();
+        }
+      } catch (err) {
+        setFlash(false, err.message);
+      } finally {
+        state.loading = false;
+        render();
+      }
+    }
+
+    async function loadData() {
+      const data = await api('data');
+      state.categories = data.categories || [];
+      state.products = data.products || [];
+      state.bar = data.bar || {
+        label: '2026 ends in',
+        end: '2026-12-31T23:59:59',
+        tz: 'America/New_York',
+        showCd: true,
+        showClock: true,
+        lines: [['Independent supplement reviews for U.S. readers']],
+      };
+      state.repo = data.repo || '';
+      state.branch = data.branch || 'main';
+    }
+
+    function navigate(view, editId = '') {
+      state.view = view;
+      state.editId = editId;
+      state.pendingImage = null;
+      state.flash = null;
+      render();
+    }
+
+    function renderFlash() {
+      if (!state.flash) return '';
+      const cls = state.flash.ok ? 'ok' : 'er';
+      let extra = '';
+      if (state.flash.commitSha && state.repo) {
+        const shortSha = state.flash.commitSha.slice(0, 7);
+        extra = ` <span class="hint">(Commit <a href="https://github.com/${esc(state.repo)}/commit/${esc(state.flash.commitSha)}" target="_blank" rel="noopener">${esc(shortSha)}</a> — Vercel is rebuilding live site in ~15–20s)</span>`;
+      }
+      return `<div class="msg ${cls}">${esc(state.flash.text)}${extra}</div>`;
+    }
+
+    function renderHeader() {
+      const navItems = [
+        ['home', 'Dashboard'],
+        ['products', `Products (${state.products.length})`],
+        ['cats', `Categories (${state.categories.length})`],
+        ['bar', 'Top Bar'],
+      ];
+      const buttons = navItems
+        .map(
+          ([key, label]) =>
+            `<button class="nav-btn ${state.view === key || (key === 'products' && state.view === 'edit') ? 'active' : ''}" data-nav="${key}" type="button">${esc(label)}</button>`
+        )
+        .join('');
+      return `
+        <header class="top">
+          <div class="brand">My Health <span>UnBox</span> Admin</div>
+          <nav>${buttons}</nav>
+          <div class="right">
+            <a class="nav-link" href="/" target="_blank" rel="noopener">View Site ↗</a>
+            <button class="nav-btn" id="logoutBtn" type="button">Logout</button>
+          </div>
+        </header>
+      `;
+    }
+
+    function renderLogin() {
+      return `
+        <div class="wrap">
+          <div class="card login-box">
+            <h1>Admin Login</h1>
+            ${!state.configured ? '<div class="msg er">Server environment variables (ADMIN_PASSWORD, ADMIN_SESSION_SECRET, GITHUB_TOKEN) are not configured yet.</div>' : ''}
+            ${renderFlash()}
+            <form id="loginForm">
+              <label for="lu">Username</label>
+              <input id="lu" name="username" value="admin" required autocomplete="username">
+              <label for="lp">Password</label>
+              <input id="lp" type="password" name="password" required autocomplete="current-password" autofocus>
+              <p style="margin-top:18px">
+                <button class="btn" type="submit" ${state.saving ? 'disabled' : ''}>${state.saving ? 'Signing in…' : 'Log in'}</button>
+              </p>
+            </form>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderHome() {
+      const missing = state.products.filter((p) => !p.o && !p.a);
+      const rated = state.products.filter((p) => p.r !== null && p.r !== undefined);
+      const missingChips = missing
+        .slice()
+        .sort((a, b) => a.n.localeCompare(b.n))
+        .map(
+          (p) =>
+            `<button class="missing-chip" data-edit="${esc(p.id)}" type="button">${esc(p.n)}</button>`
+        )
+        .join('');
+      return `
+        <h1>Dashboard</h1>
+        ${renderFlash()}
+        <div class="stats">
+          <div class="stat"><b>${state.products.length}</b><span>Products</span></div>
+          <div class="stat"><b>${state.categories.length}</b><span>Categories</span></div>
+          <div class="stat"><b>${missing.length}</b><span>Without a link</span></div>
+          <div class="stat"><b>${rated.length}</b><span>With a rating</span></div>
+        </div>
+        <div class="card">
+          <h2>Quick actions</h2>
+          <p style="display:flex;gap:10px;flex-wrap:wrap">
+            <button class="btn" data-nav="edit" type="button">+ Add product</button>
+            <button class="btn o" data-nav="products" type="button">Manage products</button>
+            <button class="btn o" data-nav="cats" type="button">Manage categories</button>
+            <button class="btn o" data-nav="bar" type="button">Edit top bar</button>
+          </p>
+          ${
+            missing.length
+              ? `<h2 style="margin-top:20px">Products missing an Official or Affiliate link (${missing.length})</h2>
+                 <p class="hint">Click any product below to add its URL:</p>
+                 <div class="missing-list">${missingChips}</div>`
+              : ''
+          }
+        </div>
+      `;
+    }
+
+    function renderProducts() {
+      const q = state.search.trim().toLowerCase();
+      const filtered = state.products
+        .filter((p) => {
+          if (state.catFilter && p.c !== state.catFilter) return false;
+          if (state.missingOnly && (p.o || p.a)) return false;
+          if (q && !p.n.toLowerCase().includes(q) && !p.c.toLowerCase().includes(q)) return false;
+          return true;
+        })
+        .sort((a, b) => a.n.localeCompare(b.n));
+
+      const catOpts = state.categories
+        .map((c) => `<option value="${esc(c)}" ${c === state.catFilter ? 'selected' : ''}>${esc(c)}</option>`)
+        .join('');
+
+      const rows = filtered
+        .map((p) => {
+          const linkBadge = p.a
+            ? '<span class="tag">Affiliate</span>'
+            : p.o
+              ? '<span class="tag">Official</span>'
+              : '<span class="tag warn">Missing</span>';
+          const ratingText =
+            p.r !== null && p.r !== undefined
+              ? `${esc(p.r)}${p.rc ? ` (${esc(p.rc)})` : ''}`
+              : '<span class="hint">not rated</span>';
+          return `
+            <tr>
+              <td>${p.img ? `<img class="thumb" src="/${esc(p.img)}" alt="">` : ''}</td>
+              <td><b>${esc(p.n)}</b></td>
+              <td><span class="tag">${esc(p.c)}</span></td>
+              <td>${linkBadge}</td>
+              <td>${ratingText}</td>
+              <td style="white-space:nowrap;text-align:right">
+                <button class="btn o sm" data-edit="${esc(p.id)}" type="button">Edit</button>
+                <button class="btn d sm" data-del="${esc(p.id)}" data-name="${esc(p.n)}" type="button">Delete</button>
+              </td>
+            </tr>
+          `;
+        })
+        .join('');
+
+      return `
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:14px">
+          <h1 style="margin:0">Products (${filtered.length} of ${state.products.length})</h1>
+          <button class="btn" data-nav="edit" type="button">+ Add product</button>
+        </div>
+        ${renderFlash()}
+        <div class="card">
+          <div class="toolbar">
+            <input id="pSearch" type="search" placeholder="Search products…" value="${esc(state.search)}">
+            <select id="pCatFilter">
+              <option value="">All categories</option>
+              ${catOpts}
+            </select>
+            <label class="chk-row" style="margin:0">
+              <input id="pMissingOnly" type="checkbox" ${state.missingOnly ? 'checked' : ''}>
+              Missing links only
+            </label>
+          </div>
+          <div style="overflow-x:auto">
+            <table>
+              <thead>
+                <tr><th></th><th>Name</th><th>Category</th><th>Links</th><th>Rating</th><th></th></tr>
+              </thead>
+              <tbody>
+                ${rows || '<tr><td colspan="6" class="hint" style="text-align:center;padding:24px">No matching products found.</td></tr>'}
+              </tbody>
+            </table>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderEditProduct() {
+      const p = state.products.find((x) => x.id === state.editId) || {
+        id: '',
+        n: '',
+        c: state.categories[0] || '',
+        img: '',
+        o: '',
+        a: '',
+        r: null,
+        rc: null,
+        t: '',
+      };
+      const catOpts = state.categories
+        .map((c) => `<option value="${esc(c)}" ${c === p.c ? 'selected' : ''}>${esc(c)}</option>`)
+        .join('');
+      const previewSrc = state.pendingImage ? state.pendingImage.previewUrl : p.img ? `/${p.img}` : '';
+
+      return `
+        <h1>${p.id ? 'Edit Product' : 'Add Product'}</h1>
+        ${renderFlash()}
+        <div class="card">
+          <form id="productForm">
+            <input type="hidden" name="id" value="${esc(p.id)}">
+            <div class="r2">
+              <div>
+                <label for="pn">Product name</label>
+                <input id="pn" name="n" value="${esc(p.n)}" required maxlength="80">
+              </div>
+              <div>
+                <label for="pc">Category</label>
+                <select id="pc" name="c" required>${catOpts}</select>
+              </div>
+            </div>
+            <label for="pimg">Product image (JPG, PNG or WEBP, max 2 MB)</label>
+            ${previewSrc ? `<img id="imgPreview" class="preview-img" src="${esc(previewSrc)}" alt="">` : '<img id="imgPreview" class="preview-img" style="display:none" alt="">'}
+            <input id="pimg" type="file" accept="image/jpeg,image/png,image/webp" style="margin-top:8px">
+            <div class="r2">
+              <div>
+                <label for="po">Official website URL</label>
+                <input id="po" name="o" value="${esc(p.o)}" placeholder="https://">
+              </div>
+              <div>
+                <label for="pa">Affiliate URL (used for the Visit button if filled)</label>
+                <input id="pa" name="a" value="${esc(p.a)}" placeholder="https://">
+              </div>
+            </div>
+            <div class="r2">
+              <div>
+                <label for="pr">Rating (0–5, leave empty if none)</label>
+                <input id="pr" name="r" value="${p.r !== null && p.r !== undefined ? esc(p.r) : ''}" inputmode="decimal">
+              </div>
+              <div>
+                <label for="prc">Number of ratings</label>
+                <input id="prc" name="rc" value="${p.rc !== null && p.rc !== undefined ? esc(p.rc) : ''}" inputmode="numeric">
+              </div>
+            </div>
+            <p class="hint">Only enter a rating if it comes from genuine, sourced data.</p>
+            <label for="pt">Short caption (optional, 2 lines max)</label>
+            <textarea id="pt" name="t" rows="2" maxlength="200">${esc(p.t)}</textarea>
+            <p style="margin-top:18px;display:flex;gap:10px">
+              <button class="btn" type="submit" ${state.saving ? 'disabled' : ''}>${state.saving ? 'Saving to GitHub…' : 'Save & Publish'}</button>
+              <button class="btn o" data-nav="products" type="button">Cancel</button>
+            </p>
+          </form>
+        </div>
+      `;
+    }
+
+    function renderCats() {
+      const counts = {};
+      for (const p of state.products) {
+        counts[p.c] = (counts[p.c] || 0) + 1;
+      }
+      const rows = state.categories
+        .map((c) => {
+          const count = counts[c] || 0;
+          return `
+            <tr>
+              <td><b>${esc(c)}</b></td>
+              <td><span class="tag">${count} products</span></td>
+              <td style="text-align:right">
+                <button class="btn d sm" data-cdel="${esc(c)}" type="button" ${count > 0 || state.saving ? 'disabled title="Move or delete products in this category first"' : ''}>Delete</button>
+              </td>
+            </tr>
+          `;
+        })
+        .join('');
+
+      return `
+        <h1>Categories</h1>
+        ${renderFlash()}
+        <div class="card">
+          <form id="catForm" style="display:flex;gap:10px;align-items:center">
+            <input id="newCat" name="category" placeholder="New category name" required maxlength="40">
+            <button class="btn" type="submit" style="white-space:nowrap" ${state.saving ? 'disabled' : ''}>${state.saving ? 'Adding…' : '+ Add Category'}</button>
+          </form>
+        </div>
+        <div class="card">
+          <table>
+            <tbody>${rows}</tbody>
+          </table>
+        </div>
+      `;
+    }
+
+    function renderBar() {
+      const b = state.bar || {
+        label: '2026 ends in',
+        end: '2026-12-31T23:59:59',
+        tz: 'America/New_York',
+        showCd: true,
+        showClock: true,
+        lines: [['Independent supplement reviews for U.S. readers']],
+      };
+      const tzOpts = Object.entries(TIMEZONES)
+        .map(([val, label]) => `<option value="${esc(val)}" ${val === b.tz ? 'selected' : ''}>${esc(label)}</option>`)
+        .join('');
+      const linesText = (b.lines || [])
+        .map((l) => (l[1] ? `${l[0]} | ${l[1]}` : l[0]))
+        .join('\n');
+
+      return `
+        <h1>Top Announcement Bar</h1>
+        ${renderFlash()}
+        <div class="card">
+          <form id="barForm">
+            <div class="r2">
+              <div>
+                <label for="blabel">Countdown label</label>
+                <input id="blabel" name="label" value="${esc(b.label)}" maxlength="40">
+              </div>
+              <div>
+                <label for="bend">Countdown ends (in chosen U.S. time zone)</label>
+                <input id="bend" type="datetime-local" step="1" name="end" value="${esc(b.end)}">
+              </div>
+            </div>
+            <div class="r2">
+              <div>
+                <label for="btz">U.S. time zone for the clock</label>
+                <select id="btz" name="tz">${tzOpts}</select>
+              </div>
+              <div>
+                <label>Display options</label>
+                <label class="chk-row">
+                  <input type="checkbox" name="showCd" ${b.showCd ? 'checked' : ''}>
+                  Show countdown timer
+                </label>
+                <label class="chk-row">
+                  <input type="checkbox" name="showClock" ${b.showClock ? 'checked' : ''}>
+                  Show U.S. flag clock, date and AM/PM
+                </label>
+              </div>
+            </div>
+            <label for="blines">Rotating lines (1–8 lines; optional link like: text | /page/ )</label>
+            <textarea id="blines" name="linesText" rows="6">${esc(linesText)}</textarea>
+            <p class="hint">Only enter a real end date if you are running a real offer.</p>
+            <p style="margin-top:16px">
+              <button class="btn" type="submit" ${state.saving ? 'disabled' : ''}>${state.saving ? 'Saving to GitHub…' : 'Save & Publish'}</button>
+            </p>
+          </form>
+        </div>
+      `;
+    }
+
+    function render() {
+      const app = document.getElementById('app');
+      if (state.loading) {
+        app.innerHTML = '<div class="wrap"><div class="card">Loading admin panel…</div></div>';
+        return;
+      }
+      if (!state.authenticated) {
+        app.innerHTML = renderLogin();
+        bindLoginEvents();
+        return;
+      }
+
+      let body = '';
+      if (state.view === 'products') body = renderProducts();
+      else if (state.view === 'edit') body = renderEditProduct();
+      else if (state.view === 'cats') body = renderCats();
+      else if (state.view === 'bar') body = renderBar();
+      else body = renderHome();
+
+      app.innerHTML = `${renderHeader()}<div class="wrap">${body}</div>`;
+      bindAppEvents();
+    }
+
+    function bindLoginEvents() {
+      const form = document.getElementById('loginForm');
+      if (!form) return;
+      form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const fd = new FormData(form);
+        state.saving = true;
+        state.flash = null;
+        render();
+        try {
+          const res = await api('login', {
+            method: 'POST',
+            body: {
+              username: fd.get('username'),
+              password: fd.get('password'),
+            },
+          });
+          state.authenticated = true;
+          state.username = res.username;
+          await loadData();
+        } catch (err) {
+          setFlash(false, err.message);
+        } finally {
+          state.saving = false;
+          render();
+        }
+      });
+    }
+
+    function bindAppEvents() {
+      document.querySelectorAll('[data-nav]').forEach((el) => {
+        el.addEventListener('click', () => navigate(el.dataset.nav));
+      });
+      document.querySelectorAll('[data-edit]').forEach((el) => {
+        el.addEventListener('click', () => navigate('edit', el.dataset.edit));
+      });
+
+      const logoutBtn = document.getElementById('logoutBtn');
+      if (logoutBtn) {
+        logoutBtn.addEventListener('click', async () => {
+          await api('logout', { method: 'POST', body: {} }).catch(() => {});
+          state.authenticated = false;
+          state.flash = null;
+          render();
+        });
+      }
+
+      const pSearch = document.getElementById('pSearch');
+      if (pSearch) {
+        pSearch.addEventListener('input', (e) => {
+          const pos = e.target.selectionStart;
+          state.search = e.target.value;
+          render();
+          const next = document.getElementById('pSearch');
+          if (next) {
+            next.focus();
+            next.setSelectionRange(pos, pos);
+          }
+        });
+      }
+
+      const pCatFilter = document.getElementById('pCatFilter');
+      if (pCatFilter) {
+        pCatFilter.addEventListener('change', (e) => {
+          state.catFilter = e.target.value;
+          render();
+        });
+      }
+
+      const pMissingOnly = document.getElementById('pMissingOnly');
+      if (pMissingOnly) {
+        pMissingOnly.addEventListener('change', (e) => {
+          state.missingOnly = e.target.checked;
+          render();
+        });
+      }
+
+      document.querySelectorAll('[data-del]').forEach((el) => {
+        el.addEventListener('click', async () => {
+          if (!confirm(`Delete "${el.dataset.name}"?`)) return;
+          state.saving = true;
+          render();
+          try {
+            const res = await api('delete_product', {
+              method: 'POST',
+              body: { id: el.dataset.del },
+            });
+            state.products = res.products;
+            setFlash(true, 'Product deleted and pushed to GitHub.', res.commitSha);
+          } catch (err) {
+            setFlash(false, err.message);
+          } finally {
+            state.saving = false;
+            render();
+          }
+        });
+      });
+
+      const pimg = document.getElementById('pimg');
+      if (pimg) {
+        pimg.addEventListener('change', (e) => {
+          const file = e.target.files && e.target.files[0];
+          if (!file) {
+            state.pendingImage = null;
+            return;
+          }
+          if (!['image/jpeg', 'image/png', 'image/webp'].includes(file.type)) {
+            setFlash(false, 'Only JPG, PNG, or WEBP images are allowed.');
+            e.target.value = '';
+            render();
+            return;
+          }
+          if (file.size > 2 * 1024 * 1024) {
+            setFlash(false, 'Image must be 2 MB or smaller.');
+            e.target.value = '';
+            render();
+            return;
+          }
+          const reader = new FileReader();
+          reader.onload = () => {
+            state.pendingImage = {
+              mime: file.type,
+              base64: reader.result,
+              previewUrl: reader.result,
+            };
+            const preview = document.getElementById('imgPreview');
+            if (preview) {
+              preview.src = reader.result;
+              preview.style.display = 'block';
+            }
+          };
+          reader.readAsDataURL(file);
+        });
+      }
+
+      const productForm = document.getElementById('productForm');
+      if (productForm) {
+        productForm.addEventListener('submit', async (e) => {
+          e.preventDefault();
+          const fd = new FormData(productForm);
+          state.saving = true;
+          state.flash = null;
+          render();
+          try {
+            const payload = {
+              id: fd.get('id'),
+              n: fd.get('n'),
+              c: fd.get('c'),
+              o: fd.get('o'),
+              a: fd.get('a'),
+              r: fd.get('r'),
+              rc: fd.get('rc'),
+              t: fd.get('t'),
+            };
+            if (state.pendingImage) {
+              payload.imageBase64 = state.pendingImage.base64;
+              payload.imageMime = state.pendingImage.mime;
+            }
+            const res = await api('save_product', { method: 'POST', body: payload });
+            state.products = res.products;
+            state.pendingImage = null;
+            state.view = 'products';
+            setFlash(true, 'Product saved and pushed to GitHub.', res.commitSha);
+          } catch (err) {
+            setFlash(false, err.message);
+          } finally {
+            state.saving = false;
+            render();
+          }
+        });
+      }
+
+      const catForm = document.getElementById('catForm');
+      if (catForm) {
+        catForm.addEventListener('submit', async (e) => {
+          e.preventDefault();
+          const fd = new FormData(catForm);
+          state.saving = true;
+          state.flash = null;
+          render();
+          try {
+            const res = await api('add_category', {
+              method: 'POST',
+              body: { category: fd.get('category') },
+            });
+            state.categories = res.categories;
+            setFlash(true, 'Category added and pushed to GitHub.', res.commitSha);
+          } catch (err) {
+            setFlash(false, err.message);
+          } finally {
+            state.saving = false;
+            render();
+          }
+        });
+      }
+
+      document.querySelectorAll('[data-cdel]').forEach((el) => {
+        el.addEventListener('click', async () => {
+          const cat = el.dataset.cdel;
+          if (!confirm(`Delete category "${cat}"?`)) return;
+          state.saving = true;
+          render();
+          try {
+            const res = await api('delete_category', {
+              method: 'POST',
+              body: { category: cat },
+            });
+            state.categories = res.categories;
+            setFlash(true, 'Category deleted and pushed to GitHub.', res.commitSha);
+          } catch (err) {
+            setFlash(false, err.message);
+          } finally {
+            state.saving = false;
+            render();
+          }
+        });
+      });
+
+      const barForm = document.getElementById('barForm');
+      if (barForm) {
+        barForm.addEventListener('submit', async (e) => {
+          e.preventDefault();
+          const fd = new FormData(barForm);
+          state.saving = true;
+          state.flash = null;
+          render();
+          try {
+            const res = await api('save_bar', {
+              method: 'POST',
+              body: {
+                label: fd.get('label'),
+                end: fd.get('end'),
+                tz: fd.get('tz'),
+                showCd: barForm.querySelector('[name="showCd"]').checked,
+                showClock: barForm.querySelector('[name="showClock"]').checked,
+                linesText: fd.get('linesText'),
+              },
+            });
+            state.bar = res.bar;
+            setFlash(true, 'Top bar saved and pushed to GitHub.', res.commitSha);
+          } catch (err) {
+            setFlash(false, err.message);
+          } finally {
+            state.saving = false;
+            render();
+          }
+        });
+      }
+    }
+
+    init();
+  </script>
+</body>
+</html>

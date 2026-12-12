@@ -1,0 +1,41 @@
+import fs from 'node:fs';
+import path from 'node:path';
+
+const root = process.cwd();
+const outDir = path.join(root, '.vercel_dist');
+
+const EXCLUDED_TOP_LEVEL = new Set([
+  '.git',
+  '.gitignore',
+  '.vercel',
+  '.vercel_dist',
+  '.vercelignore',
+  'admin',
+  'admin-app',
+  'api',
+  'node_modules',
+  'package.json',
+  'package-lock.json',
+  'scripts',
+  'tests',
+  'vercel.json',
+  'README.txt',
+  'HOW-TO-UPDATE.txt',
+]);
+
+fs.rmSync(outDir, { recursive: true, force: true });
+fs.mkdirSync(outDir, { recursive: true });
+
+for (const entry of fs.readdirSync(root, { withFileTypes: true })) {
+  if (EXCLUDED_TOP_LEVEL.has(entry.name)) continue;
+  const src = path.join(root, entry.name);
+  const dest = path.join(outDir, entry.name);
+  fs.cpSync(src, dest, { recursive: true });
+}
+
+const adminOutDir = path.join(outDir, 'admin');
+fs.mkdirSync(adminOutDir, { recursive: true });
+fs.copyFileSync(
+  path.join(root, 'admin-app', 'index.html'),
+  path.join(adminOutDir, 'index.html')
+);

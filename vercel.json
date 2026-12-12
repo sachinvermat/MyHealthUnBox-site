@@ -1,5 +1,5 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "buildCommand": "rm -rf .vercel_dist /tmp/d && cp -r . /tmp/d && mv /tmp/d .vercel_dist && rm -rf .vercel_dist/.git* .vercel_dist/.vercel* .vercel_dist/admin .vercel_dist/README.txt .vercel_dist/HOW-TO-UPDATE.txt .vercel_dist/vercel.json",
+  "buildCommand": "node scripts/build.mjs",
   "outputDirectory": ".vercel_dist"
 }

@@ -1,2 +1,3 @@
 .vercel
 .vercel_dist
+node_modules
