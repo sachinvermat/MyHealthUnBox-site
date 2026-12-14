@@ -16,6 +16,22 @@ test('subdomain phytomem-one.myhealthunbox.com serves only the landing page and 
     })
   );
   assert.equal(blocked.status, 404);
+
+  const robotsRes = proxy(
+    new Request('https://phytomem-one.myhealthunbox.com/robots.txt', {
+      headers: { host: 'phytomem-one.myhealthunbox.com' },
+    })
+  );
+  assert.equal(robotsRes.status, 200);
+  assert.match(await robotsRes.text(), /phytomem-one\.myhealthunbox\.com\/sitemap\.xml/);
+
+  const sitemapRes = proxy(
+    new Request('https://phytomem-one.myhealthunbox.com/sitemap.xml', {
+      headers: { host: 'phytomem-one.myhealthunbox.com' },
+    })
+  );
+  assert.equal(sitemapRes.status, 200);
+  assert.match(await sitemapRes.text(), /<loc>https:\/\/phytomem-one\.myhealthunbox\.com\/<\/loc>/);
 });
 
 test('main domain myhealthunbox.com passes through unaffected and hides /phytomem-one/', async () => {
