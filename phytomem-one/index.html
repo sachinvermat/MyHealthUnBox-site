@@ -42,16 +42,20 @@ img{max-width:100%;height:auto}
 .wrap{max-width:1160px;margin:auto;padding:0 22px}
 .topbar{background:var(--navy-deep);color:#F7F9FC;font-size:13px;text-align:center;padding:9px 16px;font-weight:600;letter-spacing:.02em}
 .topbar b{color:var(--gold)}
-header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.nav-bar{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
-.brand{display:inline-flex;align-items:center;gap:10px;font-family:'Playfair Display',serif;font-weight:700;font-size:22px;color:var(--navy)}
-.brand img{height:38px;width:auto}
-.brand span{color:var(--amber)}
-nav{display:flex;align-items:center;gap:20px;font-size:14.5px;font-weight:700;color:var(--navy)}
+header{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.97);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;min-height:68px;padding:10px 0;gap:14px;position:relative}
+.brand{display:inline-flex;align-items:center;gap:10px;font-family:'Playfair Display',serif;font-weight:700;font-size:21px;color:var(--navy);white-space:nowrap;flex-shrink:0;line-height:1}
+.brand-icon{width:34px;height:34px;border-radius:10px;background:#FFF2DF;border:1px solid rgba(230,126,34,.35);display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}
+.brand-icon img{width:18px;height:18px;display:block}
+.brand .accent{color:var(--amber)}
+nav{display:flex;align-items:center;gap:16px;font-size:14.5px;font-weight:700;color:var(--navy);flex-shrink:0}
+nav a{white-space:nowrap;flex-shrink:0}
 nav a:hover{color:var(--amber)}
 nav a.home-link{background:var(--soft);padding:7px 14px;border-radius:999px;border:1px solid var(--line)}
 nav a.home-link:hover{background:var(--navy);color:#fff}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 28px;border-radius:999px;font-weight:800;font-size:15.5px;border:2px solid transparent;cursor:pointer;transition:.2s;text-align:center}
+.m-actions{display:none;align-items:center;gap:8px;flex-shrink:0}
+.burger{width:38px;height:38px;border-radius:10px;border:1px solid var(--line);background:#fff;color:var(--navy);font-size:18px;font-weight:700;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 28px;border-radius:999px;font-weight:800;font-size:15.5px;border:2px solid transparent;cursor:pointer;transition:.2s;text-align:center;white-space:nowrap}
 .btn-cta{background:linear-gradient(135deg,#F39C12,#D96B14);color:#fff;box-shadow:0 10px 24px rgba(217,107,20,.28)}
 .btn-cta:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(217,107,20,.38)}
 .btn-navy{background:var(--navy);color:#fff}
@@ -160,9 +164,17 @@ footer a{color:var(--gold);text-decoration:underline}
   .pkg.best{transform:none}
   .strip-grid{grid-template-columns:1fr 1fr}
   .guar-box{grid-template-columns:1fr;text-align:center}
+  nav{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 16px 32px rgba(19,41,61,.12);padding:16px 22px;flex-direction:column;align-items:stretch;gap:10px}
+  nav.open{display:flex}
+  nav a{padding:8px 12px;border-radius:10px}
+  nav a.nav-cta{display:none}
+  .m-actions{display:flex}
 }
 @media(max-width:680px){
-  nav a.hide-m{display:none}
+  .wrap{padding:0 14px}
+  .brand{font-size:17px;gap:8px}
+  .brand-icon{width:30px;height:30px;border-radius:8px}
+  .m-actions .btn-sm{padding:8px 12px;font-size:13px}
   .ing-card{grid-template-columns:1fr;text-align:center}
   .ing-card img{margin:auto}
 }
@@ -176,18 +188,22 @@ footer a{color:var(--gold);text-decoration:underline}
 <header>
   <div class="wrap nav-bar">
     <a class="brand" href="#top">
-      <img src="/images/phytomem-one/logo.png" width="38" height="38" alt="Phytomem One">
-      <div>PHYTOMEM <span>ONE</span></div>
+      <span class="brand-icon"><img src="/images/phytomem-one/brain-marker.svg" width="18" height="18" alt=""></span>
+      <div>PHYTOMEM <span class="accent">ONE</span></div>
     </a>
-    <nav aria-label="Main">
+    <nav id="mainNav" aria-label="Main" onclick="if(event.target.tagName==='A'&&event.target.getAttribute('href').startsWith('#')){this.classList.remove('open');}">
       <a class="home-link" href="https://myhealthunbox.com/">Home</a>
-      <a class="hide-m" href="#how-it-works">Science</a>
-      <a class="hide-m" href="#ingredients">Ingredients</a>
-      <a class="hide-m" href="#bonuses">Bonuses</a>
-      <a class="hide-m" href="#packages">Packages</a>
-      <a class="hide-m" href="#faq">FAQ</a>
-      <a class="btn btn-cta btn-sm" href="https://e0c5akkayv8nix0ilw7hsdslf6.hop.clickbank.net" target="_blank" rel="sponsored noopener">Order Now &rarr;</a>
+      <a href="#how-it-works">Science</a>
+      <a href="#ingredients">Ingredients</a>
+      <a href="#bonuses">Bonuses</a>
+      <a href="#packages">Packages</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn btn-cta btn-sm nav-cta" href="https://e0c5akkayv8nix0ilw7hsdslf6.hop.clickbank.net" target="_blank" rel="sponsored noopener">Order Now &rarr;</a>
     </nav>
+    <div class="m-actions">
+      <a class="btn btn-cta btn-sm" href="https://e0c5akkayv8nix0ilw7hsdslf6.hop.clickbank.net" target="_blank" rel="sponsored noopener">Order Now</a>
+      <button class="burger" type="button" aria-label="Toggle menu" aria-expanded="false" onclick="var n=document.getElementById('mainNav'),o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">☰</button>
+    </div>
   </div>
 </header>
 
