@@ -1,6 +1,15 @@
 /* Latest posts shown on the homepage and blog page. Newest first. */
 var POSTS=[
  {
+  "t": "Phytomem One Official Website Review 2026: Ingredients, Brain Claims, Price & Safety Guide",
+  "u": "/blog/phytomem-one-official-website/",
+  "d": "2026-12-14",
+  "c": "Supplement Reviews",
+  "ex": "3,000+ word guide to the Phytomem One official website: 10 botanical and marine ingredients, ClickBank order verification, 3 free bonuses, 60-day guarantee and medication cautions.",
+  "img": "/images/phytomem-one/banner-img.png",
+  "rt": "15 min read"
+ },
+ {
   "t": "Kerassentials Review 2026: Ingredients, Nail Oil Claims, Price & Safety Check",
   "u": "/blog/kerassentials-review/",
   "d": "2026-12-14",
