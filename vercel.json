@@ -4,6 +4,6 @@
   "outputDirectory": ".vercel_dist",
   "proxy": {
     "entrypoint": "proxy.js",
-    "matcher": ["/((?!images/phytomem-one/).*)"]
+    "matcher": ["/((?!images/phytomem-one/|images/kerassentials/).*)"]
   }
 }
