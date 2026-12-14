@@ -1,6 +1,15 @@
 /* Latest posts shown on the homepage and blog page. Newest first. */
 var POSTS=[
  {
+  "t": "Kerassentials Review 2026: Ingredients, Nail Oil Claims, Price & Safety Check",
+  "u": "/blog/kerassentials-review/",
+  "d": "2026-12-14",
+  "c": "Supplement Reviews",
+  "ex": "Independent look at Kerassentials topical nail and skin care oil: 5% Undecylenic Acid USP, botanical carrier oils, $49-$69 packages, 3 free bonuses and 60-day refund terms.",
+  "img": "/images/kerassentials/introducting_kerassentials-new.png",
+  "rt": "8 min read"
+ },
+ {
   "t": "ZenCortex Review 2026: Ingredients, Hearing Claims, Price & Safety Check",
   "u": "/blog/zencortex-review/",
   "d": "2026-12-12",
