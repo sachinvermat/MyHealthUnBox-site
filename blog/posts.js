@@ -1,6 +1,15 @@
 /* Latest posts shown on the homepage and blog page. Newest first. */
 var POSTS=[
  {
+  "t": "Forbidden China Wealth Review 2026 (USA): Audio Program, $39 Price & Refund Check",
+  "u": "/blog/forbidden-china-wealth-review/",
+  "d": "2026-12-15",
+  "c": "Mindset & Wellness",
+  "ex": "Plain-English U.S. consumer audit of Forbidden China Wealth on ClickBank: 5-minute MP3 relaxation audio, $39 one-time price, upsell cautions & 365-day refund terms.",
+  "img": "/images/og-image.png",
+  "rt": "7 min read"
+ },
+ {
   "t": "Pineal Guardian X Review 2026 (USA): Ingredients, Claims, Price & Safety",
   "u": "/blog/pineal-guardian-x-review/",
   "d": "2026-12-15",
