@@ -1,6 +1,15 @@
 /* Latest posts shown on the homepage and blog page. Newest first. */
 var POSTS=[
  {
+  "t": "Joint Genesis Review 2026 (USA): BioDynamix Ingredients, Mobilee®, Price & Safety",
+  "u": "/blog/joint-genesis-review/",
+  "d": "2026-12-15",
+  "c": "Joint & Bone Support",
+  "ex": "Independent BioDynamix Joint Genesis review: Mobilee® (80 mg), Boswellia, Pine Bark, Ginger & BioPerine®, $39-$69 pricing, 180-day guarantee & safety checks.",
+  "img": "/images/joint-genesis.webp",
+  "rt": "8 min read"
+ },
+ {
   "t": "ProDentim Review 2026 (USA): Oral Probiotic Ingredients, Price, Bonuses & Safety",
   "u": "/blog/prodentim-review/",
   "d": "2026-12-15",
