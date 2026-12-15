@@ -1,6 +1,15 @@
 /* Latest posts shown on the homepage and blog page. Newest first. */
 var POSTS=[
  {
+  "t": "Pineal Guardian X Review 2026 (USA): Ingredients, Claims, Price & Safety",
+  "u": "/blog/pineal-guardian-x-review/",
+  "d": "2026-12-15",
+  "c": "Brain & Memory Support",
+  "ex": "U.S. consumer review of Pineal Guardian X liquid drops: Lion's Mane, Pine Bark, Spirulina, Tamarind & Moringa, $39-$69 pricing, 365-day guarantee & safety checks.",
+  "img": "/images/og-image.png",
+  "rt": "8 min read"
+ },
+ {
   "t": "Joint Genesis Review 2026 (USA): BioDynamix Ingredients, Mobilee®, Price & Safety",
   "u": "/blog/joint-genesis-review/",
   "d": "2026-12-15",
