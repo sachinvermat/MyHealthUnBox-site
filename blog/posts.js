@@ -1,6 +1,15 @@
 /* Latest posts shown on the homepage and blog page. Newest first. */
 var POSTS=[
  {
+  "t": "Audifort Review 2026 (USA): Hearing Support Ingredients, Price & Safety Guide",
+  "u": "/blog/audifort-review/",
+  "d": "2026-12-15",
+  "c": "Hearing Support",
+  "ex": "U.S. consumer look at Audifort liquid drops: Maca Root, Grape Seed, Green Tea, Capsicum, Gymnema & GABA, $39-$69 packages, 2 bonus guides and 90-day guarantee.",
+  "img": "/images/audifort.webp",
+  "rt": "8 min read"
+ },
+ {
   "t": "Phytomem One Official Website Review 2026: Ingredients, Brain Claims, Price & Safety Guide",
   "u": "/blog/phytomem-one-official-website/",
   "d": "2026-12-14",
