@@ -1,6 +1,15 @@
 /* Latest posts shown on the homepage and blog page. Newest first. */
 var POSTS=[
  {
+  "t": "Metabo Drops Review 2026 (USA): Coffee Drops Ingredients, Price & Safety",
+  "u": "/blog/metabo-drops-review/",
+  "d": "2026-12-15",
+  "c": "Weight Management",
+  "ex": "U.S. review of Metabo Drops on ClickBank: Green Tea, Green Coffee Bean, L-Carnitine, Chromium, L-Theanine & B-Vitamins, $39-$79 pricing & 60-day guarantee.",
+  "img": "/images/og-image.png",
+  "rt": "8 min read"
+ },
+ {
   "t": "Neura Memory Supplement Review 2026 (USA): Ingredients, 'Super Legit' Claims, Price & Safety",
   "u": "/blog/neura-memory-supplement-review/",
   "d": "2026-12-15",
