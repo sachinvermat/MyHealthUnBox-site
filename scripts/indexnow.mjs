@@ -1,4 +1,7 @@
+import dns from 'node:dns';
 import fs from 'node:fs';
+
+dns.setDefaultResultOrder('ipv4first');
 
 const KEY = 'e8b4c9a1f2d74a8b9c3e5f1a2b4d6e80';
 
@@ -9,7 +12,7 @@ async function submitBatch(host, urlList) {
     keyLocation: `https://${host}/${KEY}.txt`,
     urlList,
   };
-  const res = await fetch('https://api.indexnow.org/indexnow', {
+  const res = await fetch('https://www.bing.com/indexnow', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json; charset=utf-8' },
     body: JSON.stringify(payload),
