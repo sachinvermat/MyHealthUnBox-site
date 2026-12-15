@@ -1,6 +1,15 @@
 /* Latest posts shown on the homepage and blog page. Newest first. */
 var POSTS=[
  {
+  "t": "VisiFlora Review 2026 (USA): Eye Health Ingredients, Lutein, Price & Safety",
+  "u": "/blog/visiflora-review/",
+  "d": "2026-12-15",
+  "c": "Vision & Eye Health",
+  "ex": "U.S. review of VisiFlora 22-in-1 vision supplement: Lutein, Zeaxanthin, Astaxanthin, Bilberry, Saffron, Ginkgo & Zinc, pricing bundles & 60-day refund terms.",
+  "img": "/images/og-image.png",
+  "rt": "8 min read"
+ },
+ {
   "t": "Gluco6 Review 2026 (USA): Blood Sugar Ingredients, Sukre, Price & Safety",
   "u": "/blog/gluco6-review/",
   "d": "2026-12-15",
