@@ -1,6 +1,15 @@
 /* Latest posts shown on the homepage and blog page. Newest first. */
 var POSTS=[
  {
+  "t": "Java Burn Review (2026 USA): Does It Actually Work? Honest Breakdown",
+  "u": "/blog/java-burn-review/",
+  "d": "2026-12-15",
+  "c": "Weight Management",
+  "ex": "3,700-word U.S. review of Java Burn coffee-synergy packets: Chlorogenic Acid, Green Tea EGCG, L-Theanine, L-Carnitine, Chromium, timeline, complaints & 60-day refund terms.",
+  "img": "/images/java-burn.webp",
+  "rt": "16 min read"
+ },
+ {
   "t": "Metabo Drops Review 2026 (USA): Coffee Drops Ingredients, Price & Safety",
   "u": "/blog/metabo-drops-review/",
   "d": "2026-12-15",
