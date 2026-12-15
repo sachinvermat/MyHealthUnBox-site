@@ -1,6 +1,15 @@
 /* Latest posts shown on the homepage and blog page. Newest first. */
 var POSTS=[
  {
+  "t": "Gluco6 Review 2026 (USA): Blood Sugar Ingredients, Sukre, Price & Safety",
+  "u": "/blog/gluco6-review/",
+  "d": "2026-12-15",
+  "c": "Blood Sugar Support",
+  "ex": "U.S. review of Gluco6 blood sugar support: Sukre, Gymnema, TeaCrine®, Chromium, Cinnamon & Green Tea, $39-$69 pricing, bonuses & 60-day refund terms.",
+  "img": "/images/gluco6.webp",
+  "rt": "8 min read"
+ },
+ {
   "t": "The Memory Wave Review 2026 (USA): Audio Track, $39 Price & 90-Day Guarantee",
   "u": "/blog/the-memory-wave-review/",
   "d": "2026-12-15",
