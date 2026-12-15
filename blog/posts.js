@@ -1,6 +1,15 @@
 /* Latest posts shown on the homepage and blog page. Newest first. */
 var POSTS=[
  {
+  "t": "Neura Memory Supplement Review 2026 (USA): Ingredients, 'Super Legit' Claims, Price & Safety",
+  "u": "/blog/neura-memory-supplement-review/",
+  "d": "2026-12-15",
+  "c": "Brain & Memory Support",
+  "ex": "U.S. review of Neura (Super Legit Memory Supplement): Lion's Mane, Bacopa Monnieri, Goji Berry & Shilajit, $39-$59 pricing & 90-day ClickBank guarantee.",
+  "img": "/images/og-image.png",
+  "rt": "8 min read"
+ },
+ {
   "t": "VisiFlora Review 2026 (USA): Eye Health Ingredients, Lutein, Price & Safety",
   "u": "/blog/visiflora-review/",
   "d": "2026-12-15",
