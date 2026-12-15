@@ -1,6 +1,15 @@
 /* Latest posts shown on the homepage and blog page. Newest first. */
 var POSTS=[
  {
+  "t": "ProDentim Review 2026 (USA): Oral Probiotic Ingredients, Price, Bonuses & Safety",
+  "u": "/blog/prodentim-review/",
+  "d": "2026-12-15",
+  "c": "Dental Health",
+  "ex": "U.S. review of ProDentim chewable oral probiotics: 3.5B CFU strains (L. paracasei, BL-04, L. reuteri, S. salivarius), Inulin, bundle deals, 2 bonuses & 60-day guarantee.",
+  "img": "/images/prodentim.webp",
+  "rt": "8 min read"
+ },
+ {
   "t": "Audifort Review 2026 (USA): Hearing Support Ingredients, Price & Safety Guide",
   "u": "/blog/audifort-review/",
   "d": "2026-12-15",
