@@ -5,11 +5,14 @@ const root = process.cwd();
 const outDir = path.join(root, '.vercel_dist');
 
 const EXCLUDED_TOP_LEVEL = new Set([
+  '.agent',
   '.git',
   '.gitignore',
   '.vercel',
   '.vercel_dist',
   '.vercelignore',
+  'AGENTS.md',
+  'SEO_STANDARDS.md',
   'admin',
   'admin-app',
   'api',

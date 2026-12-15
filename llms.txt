@@ -1,6 +1,11 @@
 # My Health UnBox
 > Independent supplement review and comparison website for readers in the United States, with guidance for Canada, Singapore and Brazil. It is not a store and does not give medical advice. Product links go to each brand's official website and some are affiliate links.
 
+## Dedicated Product Subdomains (USA)
+- [Audifort USA 14-Point Guide](https://audifort.myhealthunbox.com/)
+- [Kerassentials Nail & Skin Care Oil Guide](https://kerassentials.myhealthunbox.com/)
+- [Phytomem One Cognitive Support Guide](https://phytomem-one.myhealthunbox.com/)
+
 ## Main pages
 - [Home, supplement catalog and buying guides](https://myhealthunbox.com/)
 - [Privacy Policy](https://myhealthunbox.com/privacy-policy/)
@@ -10,6 +15,7 @@
 
 - [Blog](https://myhealthunbox.com/blog/)
 - [Java Burn Official Overview](https://myhealthunbox.com/java-burn/)
+- [ZenCortex Official Overview](https://myhealthunbox.com/zencortex/)
 - [Java Burn Review 2026 (USA)](https://myhealthunbox.com/blog/java-burn-review/)
 - [Metabo Drops Review 2026 (USA)](https://myhealthunbox.com/blog/metabo-drops-review/)
 - [Neura Memory Supplement Review 2026 (USA)](https://myhealthunbox.com/blog/neura-memory-supplement-review/)
