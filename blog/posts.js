@@ -1,6 +1,15 @@
 /* Latest posts shown on the homepage and blog page. Newest first. */
 var POSTS=[
  {
+  "t": "The Memory Wave Review 2026 (USA): Audio Track, $39 Price & 90-Day Guarantee",
+  "u": "/blog/the-memory-wave-review/",
+  "d": "2026-12-15",
+  "c": "Brain & Memory Support",
+  "ex": "U.S. consumer review of The Memory Wave on ClickBank: theta/gamma audio track, $39 one-time price, upsell warnings & 90-day refund policy.",
+  "img": "/images/og-image.png",
+  "rt": "7 min read"
+ },
+ {
   "t": "Forbidden China Wealth Review 2026 (USA): Audio Program, $39 Price & Refund Check",
   "u": "/blog/forbidden-china-wealth-review/",
   "d": "2026-12-15",
