@@ -5,6 +5,7 @@ import proxy from '../proxy.js';
 for (const [host, slug] of [
   ['phytomem-one.myhealthunbox.com', 'phytomem-one'],
   ['kerassentials.myhealthunbox.com', 'kerassentials'],
+  ['audifort.myhealthunbox.com', 'audifort'],
 ]) {
   test(`subdomain ${host} serves only its landing page, robots.txt, and sitemap.xml`, async () => {
     const rootRes = proxy(
@@ -39,7 +40,7 @@ test('main domain myhealthunbox.com passes through unaffected and hides isolated
   );
   assert.equal(mainRoot.headers.get('x-middleware-next'), '1');
 
-  for (const slug of ['phytomem-one', 'kerassentials']) {
+  for (const slug of ['phytomem-one', 'kerassentials', 'audifort']) {
     const hidden = proxy(
       new Request(`https://myhealthunbox.com/${slug}/`, {
         headers: { host: 'myhealthunbox.com' },

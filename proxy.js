@@ -12,6 +12,11 @@ const SUBDOMAINS = {
     sitemapImage:
       'https://kerassentials.myhealthunbox.com/images/kerassentials/introducting_kerassentials-new.png',
   },
+  'audifort.myhealthunbox.com': {
+    slug: 'audifort',
+    assetPrefix: '/images/audifort/',
+    sitemapImage: 'https://audifort.myhealthunbox.com/images/audifort/bottle-label.png',
+  },
 };
 
 function buildRobots(host) {
