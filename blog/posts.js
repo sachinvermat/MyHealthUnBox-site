@@ -1,6 +1,15 @@
 /* Latest posts shown on the homepage and blog page. Newest first. */
 var POSTS=[
  {
+  "t": "FemiCore Official Website Review 2026: Ingredients & Price",
+  "u": "/blog/femicore-official-website/",
+  "d": "2026-12-16",
+  "c": "Women's Health",
+  "ex": "U.S. review of the FemiCore official website: Mimosa Pudica, Bearberry, Cranberry, Berberine & 5 Lactobacillus strains, $49-$79 bundles, 3 bonuses & 60-day guarantee.",
+  "img": "/images/blog/femicore.jpg",
+  "rt": "16 min read"
+ },
+ {
   "t": "Java Burn Review (2026 USA): Does It Actually Work? Honest Breakdown",
   "u": "/blog/java-burn-review/",
   "d": "2026-12-15",
