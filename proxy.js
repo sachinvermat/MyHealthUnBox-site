@@ -22,14 +22,33 @@ const SUBDOMAINS = {
     sitemapImage: 'https://audifort.myhealthunbox.com/images/audifort/bottle-label.png',
     lastmod: '2026-12-15',
   },
+  'joint-genesis.myhealthunbox.com': {
+    slug: 'joint-genesis',
+    assetPrefix: '/images/joint-genesis/',
+    sitemapImage: 'https://joint-genesis.myhealthunbox.com/images/joint-genesis/bottle.webp',
+    lastmod: '2026-12-16',
+  },
+  'pineal-guardianx.myhealthunbox.com': {
+    slug: 'pineal-guardianx',
+    assetPrefix: '/images/pineal-guardianx/',
+    sitemapImage: 'https://pineal-guardianx.myhealthunbox.com/images/pineal-guardianx/hero.jpg',
+    lastmod: '2026-12-16',
+  },
+  'gluco6.myhealthunbox.com': {
+    slug: 'gluco6',
+    assetPrefix: '/images/gluco6/',
+    sitemapImage: 'https://gluco6.myhealthunbox.com/images/gluco6/bottle.webp',
+    lastmod: '2026-12-16',
+  },
+  'visiflora.myhealthunbox.com': {
+    slug: 'visiflora',
+    assetPrefix: '/images/visiflora/',
+    sitemapImage: 'https://visiflora.myhealthunbox.com/images/visiflora/hero.jpg',
+    lastmod: '2026-12-16',
+  },
 };
 
-const PENDING_SUBDOMAINS = {
-  'joint-genesis.myhealthunbox.com': 'https://myhealthunbox.com/blog/joint-genesis-review/',
-  'pineal-guardianx.myhealthunbox.com': 'https://myhealthunbox.com/blog/pineal-guardian-x-review/',
-  'gluco6.myhealthunbox.com': 'https://myhealthunbox.com/blog/gluco6-review/',
-  'visiflora.myhealthunbox.com': 'https://myhealthunbox.com/blog/visiflora-review/',
-};
+const PENDING_SUBDOMAINS = {};
 
 function buildRobots(host) {
   return `User-agent: *\nAllow: /\n\nSitemap: https://${host}/sitemap.xml\n`;

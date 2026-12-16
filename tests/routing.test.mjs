@@ -2,11 +2,17 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import proxy from '../proxy.js';
 
-for (const [host, slug] of [
+const ACTIVE_SUBDOMAINS = [
   ['phytomem-one.myhealthunbox.com', 'phytomem-one'],
   ['kerassentials.myhealthunbox.com', 'kerassentials'],
   ['audifort.myhealthunbox.com', 'audifort'],
-]) {
+  ['joint-genesis.myhealthunbox.com', 'joint-genesis'],
+  ['pineal-guardianx.myhealthunbox.com', 'pineal-guardianx'],
+  ['gluco6.myhealthunbox.com', 'gluco6'],
+  ['visiflora.myhealthunbox.com', 'visiflora'],
+];
+
+for (const [host, slug] of ACTIVE_SUBDOMAINS) {
   test(`subdomain ${host} serves only its landing page, robots.txt, sitemap.xml, and IndexNow key`, async () => {
     const rootRes = proxy(
       new Request(`https://${host}/`, { headers: { host } })
@@ -38,20 +44,6 @@ for (const [host, slug] of [
   });
 }
 
-test('pre-launch subdomains redirect without indexing duplicate homepage', () => {
-  for (const host of [
-    'joint-genesis.myhealthunbox.com',
-    'pineal-guardianx.myhealthunbox.com',
-    'gluco6.myhealthunbox.com',
-    'visiflora.myhealthunbox.com',
-  ]) {
-    const res = proxy(new Request(`https://${host}/`, { headers: { host } }));
-    assert.equal(res.status, 302);
-    assert.match(res.headers.get('x-robots-tag') || '', /noindex/i);
-    assert.match(res.headers.get('location') || '', /^https:\/\/myhealthunbox\.com\/blog\//);
-  }
-});
-
 test('main domain myhealthunbox.com passes through unaffected and hides isolated subdomains; vercel preview is noindex', () => {
   const mainRoot = proxy(
     new Request('https://myhealthunbox.com/', {
@@ -68,7 +60,7 @@ test('main domain myhealthunbox.com passes through unaffected and hides isolated
   assert.equal(vercelPreview.headers.get('x-middleware-next'), '1');
   assert.match(vercelPreview.headers.get('x-robots-tag') || '', /noindex/i);
 
-  for (const slug of ['phytomem-one', 'kerassentials', 'audifort']) {
+  for (const [, slug] of ACTIVE_SUBDOMAINS) {
     const hidden = proxy(
       new Request(`https://myhealthunbox.com/${slug}/`, {
         headers: { host: 'myhealthunbox.com' },

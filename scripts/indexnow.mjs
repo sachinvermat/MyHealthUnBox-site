@@ -25,6 +25,14 @@ const sitemap = fs.readFileSync('sitemap.xml', 'utf8');
 const mainUrls = [...sitemap.matchAll(/<loc>(https:\/\/myhealthunbox\.com\/[^<]*)<\/loc>/g)].map((m) => m[1]);
 
 await submitBatch('myhealthunbox.com', mainUrls);
-for (const sub of ['audifort.myhealthunbox.com', 'kerassentials.myhealthunbox.com', 'phytomem-one.myhealthunbox.com']) {
+for (const sub of [
+  'audifort.myhealthunbox.com',
+  'kerassentials.myhealthunbox.com',
+  'phytomem-one.myhealthunbox.com',
+  'joint-genesis.myhealthunbox.com',
+  'pineal-guardianx.myhealthunbox.com',
+  'gluco6.myhealthunbox.com',
+  'visiflora.myhealthunbox.com',
+]) {
   await submitBatch(sub, [`https://${sub}/`]);
 }
