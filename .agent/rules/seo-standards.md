@@ -1,6 +1,10 @@
-# MyHealthUnBox SEO Rule (Always Enforce)
+# MyHealthUnBox SEO & Publishing Rule (Always Enforce)
 
 Read and apply `SEO_STANDARDS.md` before finishing any new or updated page, blog review, or subdomain landing page.
-- Verify all pages pass `node --test tests/*.test.mjs` (including `tests/seo.test.mjs` and `tests/routing.test.mjs`).
-- Ensure IndexNow key, `sitemap.xml`, `robots.txt`, `llms.txt`, and `proxy.js` stay synchronized.
-- After production deploy, ping Bing/IndexNow using `node scripts/indexnow.mjs`.
+- For every new product requested by the user, build both the dedicated product page (`/<slug>/index.html`) and the 3,500–4,000 word U.S. + Bing SEO blog review (`/blog/<slug>-review/index.html`) with original official product photos, visual 3-tier bundle price table with package images, high CTA density, and bottom `#more-reviews` catalog.
+- Always include `"pu"` (the dedicated product page or subdomain URL) on entries in `blog/posts.js` and render both `Read review ->` and `View Page ->` / `View Product Page ->` buttons across `index.html`, `blog/index.html`, and `#more-reviews`.
+- Verify all pages pass `node scripts/seo-audit.mjs` and `node --test tests/*.test.mjs` (including `tests/seo.test.mjs` and `tests/routing.test.mjs`).
+- Ensure IndexNow key, `sitemap.xml`, `robots.txt`, `llms.txt`, `scripts/seo-audit.mjs`, and `proxy.js` stay synchronized.
+- After every production deploy:
+  1. Run `node scripts/indexnow.mjs` (and `.github/workflows/auto-indexnow.yml` auto-runs on every push to `main`).
+  2. Automatically submit any new `sitemap.xml`, new subdomain properties, and URL Inspection / Request Indexing in Google Search Console & Bing Webmaster Tools (when authenticated in browser).
