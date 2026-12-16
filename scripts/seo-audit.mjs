@@ -31,6 +31,16 @@ export function collectHtmlPages(rootDir = process.cwd()) {
     'visiflora/index.html',
     'zencortex/index.html',
     'java-burn/index.html',
+    'protoflow/index.html',
+    'prodentim/index.html',
+    'neura/index.html',
+    'titanflow/index.html',
+    'metabo-drops/index.html',
+    'neuroprime/index.html',
+    'cholibrium/index.html',
+    'igenics/index.html',
+    'finessa/index.html',
+    'ikaria-juice/index.html',
     'blog/index.html',
   ];
   const blogDir = path.join(rootDir, 'blog');
