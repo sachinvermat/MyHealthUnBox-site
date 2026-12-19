@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { syncCatalog } from './sync-catalog.mjs';
 
 const root = process.cwd();
 const outDir = path.join(root, '.vercel_dist');
@@ -43,3 +44,6 @@ fs.copyFileSync(
   path.join(root, 'admin-app', 'index.html'),
   path.join(adminOutDir, 'index.html')
 );
+
+const { productsJs } = syncCatalog({ rootDir: root, writeRepo: false });
+fs.writeFileSync(path.join(outDir, 'products.js'), productsJs, 'utf8');

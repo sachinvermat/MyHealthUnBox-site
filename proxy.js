@@ -2,7 +2,7 @@ import { next, rewrite } from '@vercel/functions';
 
 const INDEXNOW_KEY = 'e8b4c9a1f2d74a8b9c3e5f1a2b4d6e80';
 
-const SUBDOMAINS = {
+export const SUBDOMAINS = {
   'phytomem-one.myhealthunbox.com': {
     slug: 'phytomem-one',
     rewritePath: '/phytomem-one/index.html',
@@ -66,6 +66,12 @@ const SUBDOMAINS = {
     assetPrefix: '/images/protoflow/',
     sitemapImage: 'https://protoflow.myhealthunbox.com/images/protoflow/sub-hero.jpg',
     lastmod: '2026-12-19',
+    catalog: {
+      name: 'Protoflow',
+      category: "Men's Health",
+      format: 'Capsules',
+      summary: 'Botanical prostate, bladder & urinary flow support with Saw Palmetto, Hawthorn, Ginseng & Epimedium (60 capsules).',
+    },
   },
   'prodentim.myhealthunbox.com': {
     slug: 'prodentim',
@@ -73,6 +79,12 @@ const SUBDOMAINS = {
     assetPrefix: '/images/prodentim/',
     sitemapImage: 'https://prodentim.myhealthunbox.com/images/prodentim/sub-bottle.webp',
     lastmod: '2026-12-19',
+    catalog: {
+      name: 'ProDentim',
+      category: 'Dental Health',
+      format: 'Chewable tablets',
+      summary: '3.5B CFU chewable oral probiotic tablets (L. paracasei, BL-04, L. reuteri) with Inulin & Malic Acid for gum wellness.',
+    },
   },
   'neura.myhealthunbox.com': {
     slug: 'neura',
@@ -80,6 +92,12 @@ const SUBDOMAINS = {
     assetPrefix: '/images/neura/',
     sitemapImage: 'https://neura.myhealthunbox.com/images/neura/sub-hero.jpg',
     lastmod: '2026-12-19',
+    catalog: {
+      name: 'Neura',
+      category: 'Brain & Memory Support',
+      format: 'Capsules',
+      summary: "Caffeine-free vegan memory & focus capsules combining Lion's Mane, Bacopa Monnieri, Goji Berry & Shilajit.",
+    },
   },
   'titanflow.myhealthunbox.com': {
     slug: 'titanflow',
@@ -87,6 +105,12 @@ const SUBDOMAINS = {
     assetPrefix: '/images/titanflow/',
     sitemapImage: 'https://titanflow.myhealthunbox.com/images/titanflow/sub-hero.jpg',
     lastmod: '2026-12-19',
+    catalog: {
+      name: 'TitanFlow',
+      category: "Men's Health",
+      format: 'Capsules',
+      summary: 'Doctor-formulated urinary flow support featuring Pumpkin Seed Oil (500 mg), Pygeum, Beta-Sitosterol & Lycopene.',
+    },
   },
   'metabo-drops.myhealthunbox.com': {
     slug: 'metabo-drops',
@@ -94,6 +118,12 @@ const SUBDOMAINS = {
     assetPrefix: '/images/metabo-drops/',
     sitemapImage: 'https://metabo-drops.myhealthunbox.com/images/metabo-drops/sub-hero.jpg',
     lastmod: '2026-12-19',
+    catalog: {
+      name: 'Metabo Drops',
+      category: 'Metabolism Support',
+      format: 'Liquid drops',
+      summary: 'Tasteless liquid morning coffee drops with Green Tea EGCG, Green Coffee Bean, L-Carnitine, Chromium & L-Theanine.',
+    },
   },
   'neuroprime.myhealthunbox.com': {
     slug: 'neuroprime',
@@ -101,6 +131,12 @@ const SUBDOMAINS = {
     assetPrefix: '/images/neuroprime/',
     sitemapImage: 'https://neuroprime.myhealthunbox.com/images/neuroprime/sub-hero.jpg',
     lastmod: '2026-12-19',
+    catalog: {
+      name: 'NeuroPrime',
+      category: 'Brain & Memory Support',
+      format: 'Liquid drops',
+      summary: "9-botanical liquid cognitive drops blending Bacopa, Lion's Mane, Ginkgo Biloba, Pine Bark, Moringa & Spirulina.",
+    },
   },
   'javaburn.myhealthunbox.com': {
     slug: 'javaburn',
@@ -108,6 +144,12 @@ const SUBDOMAINS = {
     assetPrefix: '/images/javaburn/',
     sitemapImage: 'https://javaburn.myhealthunbox.com/images/javaburn/sub-pouch.webp',
     lastmod: '2026-12-19',
+    catalog: {
+      name: 'Java Burn',
+      category: 'Metabolism Support',
+      format: 'Powder packets',
+      summary: 'Tasteless single-serve coffee packets with Chlorogenic Acid, Green Tea EGCG, L-Theanine, L-Carnitine & Chromium.',
+    },
   },
   'cholibrium.myhealthunbox.com': {
     slug: 'cholibrium',
@@ -115,6 +157,12 @@ const SUBDOMAINS = {
     assetPrefix: '/images/cholibrium/',
     sitemapImage: 'https://cholibrium.myhealthunbox.com/images/cholibrium/sub-hero.jpg',
     lastmod: '2026-12-19',
+    catalog: {
+      name: 'Cholibrium',
+      category: 'Heart Health',
+      format: 'Capsules',
+      summary: "1,330 mg 10-mushroom cardiovascular & lipid balance blend featuring Reishi, Shiitake, Maitake, Cordyceps & Lion's Mane.",
+    },
   },
   'igenics.myhealthunbox.com': {
     slug: 'igenics',
@@ -122,6 +170,12 @@ const SUBDOMAINS = {
     assetPrefix: '/images/igenics/',
     sitemapImage: 'https://igenics.myhealthunbox.com/images/igenics/sub-hero.jpg',
     lastmod: '2026-12-19',
+    catalog: {
+      name: 'iGenics',
+      category: 'Vision & Eye Health',
+      format: 'Capsules',
+      summary: 'AREDS-2 inspired macular & ocular wellness formula with Lutein, Zeaxanthin, Bilberry, Saffron, Ginkgo & BioPerine.',
+    },
   },
   'finessa.myhealthunbox.com': {
     slug: 'finessa',
@@ -129,6 +183,12 @@ const SUBDOMAINS = {
     assetPrefix: '/images/finessa/',
     sitemapImage: 'https://finessa.myhealthunbox.com/images/finessa/sub-hero.jpg',
     lastmod: '2026-12-19',
+    catalog: {
+      name: 'Finessa',
+      category: 'Gut Health',
+      format: 'Powder',
+      summary: 'Gut-liver axis digestive powder combining Dandelion, Silymarin, Artichoke, Cascara Sagrada & 3B CFU probiotics.',
+    },
   },
   'ikaria-juice.myhealthunbox.com': {
     slug: 'ikaria-juice',
@@ -136,6 +196,12 @@ const SUBDOMAINS = {
     assetPrefix: '/images/ikaria-juice/',
     sitemapImage: 'https://ikaria-juice.myhealthunbox.com/images/ikaria-juice/sub-hero.jpg',
     lastmod: '2026-12-19',
+    catalog: {
+      name: 'Ikaria Juice',
+      category: 'Weight Management',
+      format: 'Powder',
+      summary: 'Metabolic superfood powder with Fucoxanthin, Milk Thistle, Resveratrol, Green Tea EGCG & Citrus Pectin.',
+    },
   },
 };
 
