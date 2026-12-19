@@ -41,6 +41,17 @@ export function collectHtmlPages(rootDir = process.cwd()) {
     'igenics/index.html',
     'finessa/index.html',
     'ikaria-juice/index.html',
+    'subdomains/protoflow/index.html',
+    'subdomains/prodentim/index.html',
+    'subdomains/neura/index.html',
+    'subdomains/titanflow/index.html',
+    'subdomains/metabo-drops/index.html',
+    'subdomains/neuroprime/index.html',
+    'subdomains/javaburn/index.html',
+    'subdomains/cholibrium/index.html',
+    'subdomains/igenics/index.html',
+    'subdomains/finessa/index.html',
+    'subdomains/ikaria-juice/index.html',
     'blog/index.html',
   ];
   const blogDir = path.join(rootDir, 'blog');

@@ -4,7 +4,7 @@
   "outputDirectory": ".vercel_dist",
   "proxy": {
     "entrypoint": "proxy.js",
-    "matcher": ["/((?!images/phytomem-one/|images/kerassentials/|images/audifort/|images/joint-genesis/|images/pineal-guardianx/|images/gluco6/|images/visiflora/).*)"]
+    "matcher": ["/((?!images/phytomem-one/|images/kerassentials/|images/audifort/|images/joint-genesis/|images/pineal-guardianx/|images/gluco6/|images/visiflora/|images/protoflow/|images/prodentim/|images/neura/|images/titanflow/|images/metabo-drops/|images/neuroprime/|images/javaburn/|images/cholibrium/|images/igenics/|images/finessa/|images/ikaria-juice/).*)"]
   },
   "headers": [
     {

@@ -5,50 +5,139 @@ const INDEXNOW_KEY = 'e8b4c9a1f2d74a8b9c3e5f1a2b4d6e80';
 const SUBDOMAINS = {
   'phytomem-one.myhealthunbox.com': {
     slug: 'phytomem-one',
+    rewritePath: '/phytomem-one/index.html',
     assetPrefix: '/images/phytomem-one/',
     sitemapImage: 'https://phytomem-one.myhealthunbox.com/images/phytomem-one/banner-img.png',
     lastmod: '2026-12-15',
+    blockOnMain: true,
   },
   'kerassentials.myhealthunbox.com': {
     slug: 'kerassentials',
+    rewritePath: '/kerassentials/index.html',
     assetPrefix: '/images/kerassentials/',
     sitemapImage:
       'https://kerassentials.myhealthunbox.com/images/kerassentials/introducting_kerassentials-new.png',
     lastmod: '2026-12-15',
+    blockOnMain: true,
   },
   'audifort.myhealthunbox.com': {
     slug: 'audifort',
+    rewritePath: '/audifort/index.html',
     assetPrefix: '/images/audifort/',
     sitemapImage: 'https://audifort.myhealthunbox.com/images/audifort/bottle-label.png',
     lastmod: '2026-12-15',
+    blockOnMain: true,
   },
   'joint-genesis.myhealthunbox.com': {
     slug: 'joint-genesis',
+    rewritePath: '/joint-genesis/index.html',
     assetPrefix: '/images/joint-genesis/',
     sitemapImage: 'https://joint-genesis.myhealthunbox.com/images/joint-genesis/bottle.webp',
     lastmod: '2026-12-16',
+    blockOnMain: true,
   },
   'pineal-guardianx.myhealthunbox.com': {
     slug: 'pineal-guardianx',
+    rewritePath: '/pineal-guardianx/index.html',
     assetPrefix: '/images/pineal-guardianx/',
     sitemapImage: 'https://pineal-guardianx.myhealthunbox.com/images/pineal-guardianx/hero.jpg',
     lastmod: '2026-12-16',
+    blockOnMain: true,
   },
   'gluco6.myhealthunbox.com': {
     slug: 'gluco6',
+    rewritePath: '/gluco6/index.html',
     assetPrefix: '/images/gluco6/',
     sitemapImage: 'https://gluco6.myhealthunbox.com/images/gluco6/bottle.webp',
     lastmod: '2026-12-16',
+    blockOnMain: true,
   },
   'visiflora.myhealthunbox.com': {
     slug: 'visiflora',
+    rewritePath: '/visiflora/index.html',
     assetPrefix: '/images/visiflora/',
     sitemapImage: 'https://visiflora.myhealthunbox.com/images/visiflora/hero.jpg',
     lastmod: '2026-12-16',
+    blockOnMain: true,
+  },
+  'protoflow.myhealthunbox.com': {
+    slug: 'protoflow',
+    rewritePath: '/subdomains/protoflow/index.html',
+    assetPrefix: '/images/protoflow/',
+    sitemapImage: 'https://protoflow.myhealthunbox.com/images/protoflow/sub-hero.jpg',
+    lastmod: '2026-12-19',
+  },
+  'prodentim.myhealthunbox.com': {
+    slug: 'prodentim',
+    rewritePath: '/subdomains/prodentim/index.html',
+    assetPrefix: '/images/prodentim/',
+    sitemapImage: 'https://prodentim.myhealthunbox.com/images/prodentim/sub-bottle.webp',
+    lastmod: '2026-12-19',
+  },
+  'neura.myhealthunbox.com': {
+    slug: 'neura',
+    rewritePath: '/subdomains/neura/index.html',
+    assetPrefix: '/images/neura/',
+    sitemapImage: 'https://neura.myhealthunbox.com/images/neura/sub-hero.jpg',
+    lastmod: '2026-12-19',
+  },
+  'titanflow.myhealthunbox.com': {
+    slug: 'titanflow',
+    rewritePath: '/subdomains/titanflow/index.html',
+    assetPrefix: '/images/titanflow/',
+    sitemapImage: 'https://titanflow.myhealthunbox.com/images/titanflow/sub-hero.jpg',
+    lastmod: '2026-12-19',
+  },
+  'metabo-drops.myhealthunbox.com': {
+    slug: 'metabo-drops',
+    rewritePath: '/subdomains/metabo-drops/index.html',
+    assetPrefix: '/images/metabo-drops/',
+    sitemapImage: 'https://metabo-drops.myhealthunbox.com/images/metabo-drops/sub-hero.jpg',
+    lastmod: '2026-12-19',
+  },
+  'neuroprime.myhealthunbox.com': {
+    slug: 'neuroprime',
+    rewritePath: '/subdomains/neuroprime/index.html',
+    assetPrefix: '/images/neuroprime/',
+    sitemapImage: 'https://neuroprime.myhealthunbox.com/images/neuroprime/sub-hero.jpg',
+    lastmod: '2026-12-19',
+  },
+  'javaburn.myhealthunbox.com': {
+    slug: 'javaburn',
+    rewritePath: '/subdomains/javaburn/index.html',
+    assetPrefix: '/images/javaburn/',
+    sitemapImage: 'https://javaburn.myhealthunbox.com/images/javaburn/sub-pouch.webp',
+    lastmod: '2026-12-19',
+  },
+  'cholibrium.myhealthunbox.com': {
+    slug: 'cholibrium',
+    rewritePath: '/subdomains/cholibrium/index.html',
+    assetPrefix: '/images/cholibrium/',
+    sitemapImage: 'https://cholibrium.myhealthunbox.com/images/cholibrium/sub-hero.jpg',
+    lastmod: '2026-12-19',
+  },
+  'igenics.myhealthunbox.com': {
+    slug: 'igenics',
+    rewritePath: '/subdomains/igenics/index.html',
+    assetPrefix: '/images/igenics/',
+    sitemapImage: 'https://igenics.myhealthunbox.com/images/igenics/sub-hero.jpg',
+    lastmod: '2026-12-19',
+  },
+  'finessa.myhealthunbox.com': {
+    slug: 'finessa',
+    rewritePath: '/subdomains/finessa/index.html',
+    assetPrefix: '/images/finessa/',
+    sitemapImage: 'https://finessa.myhealthunbox.com/images/finessa/sub-hero.jpg',
+    lastmod: '2026-12-19',
+  },
+  'ikaria-juice.myhealthunbox.com': {
+    slug: 'ikaria-juice',
+    rewritePath: '/subdomains/ikaria-juice/index.html',
+    assetPrefix: '/images/ikaria-juice/',
+    sitemapImage: 'https://ikaria-juice.myhealthunbox.com/images/ikaria-juice/sub-hero.jpg',
+    lastmod: '2026-12-19',
   },
 };
-
-const PENDING_SUBDOMAINS = {};
 
 function buildRobots(host) {
   return `User-agent: *\nAllow: /\n\nSitemap: https://${host}/sitemap.xml\n`;
@@ -98,24 +187,17 @@ export default function proxy(request) {
       });
     }
     if (url.pathname === '/' || url.pathname === '/index.html') {
-      return rewrite(new URL(`/${site.slug}/index.html`, request.url));
+      return rewrite(new URL(site.rewritePath, request.url));
     }
     return new Response('Not Found', { status: 404 });
   }
 
-  if (PENDING_SUBDOMAINS[host]) {
-    return new Response(null, {
-      status: 302,
-      headers: {
-        Location: PENDING_SUBDOMAINS[host],
-        'X-Robots-Tag': 'noindex, nofollow',
-        'Cache-Control': 'no-store',
-      },
-    });
+  if (url.pathname === '/subdomains' || url.pathname.startsWith('/subdomains/')) {
+    return new Response('Not Found', { status: 404 });
   }
 
-  for (const { slug } of Object.values(SUBDOMAINS)) {
-    if (url.pathname === `/${slug}` || url.pathname.startsWith(`/${slug}/`)) {
+  for (const entry of Object.values(SUBDOMAINS)) {
+    if (entry.blockOnMain && (url.pathname === `/${entry.slug}` || url.pathname.startsWith(`/${entry.slug}/`))) {
       return new Response('Not Found', { status: 404 });
     }
   }
