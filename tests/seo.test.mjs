@@ -1,8 +1,11 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
 import { auditPage, collectHtmlPages, INDEXNOW_KEY } from '../scripts/seo-audit.mjs';
 import { SUBDOMAINS } from '../proxy.js';
+import { syncCatalog } from '../scripts/sync-catalog.mjs';
 
 test('IndexNow verification key file exists at root', () => {
   assert.equal(fs.existsSync(`${INDEXNOW_KEY}.txt`), true);
@@ -73,5 +76,17 @@ test('all subdomains in proxy.js are synced into Supplement Catalog (products.js
     assert.ok(publicEntry, `products.js missing subdomain ${url}`);
     assert.ok(publicEntry.img && fs.existsSync(publicEntry.img), `Missing image ${publicEntry.img} for ${url}`);
     assert.ok(publicEntry.t && publicEntry.t.length > 20, `Missing description for ${url}`);
+  }
+});
+
+test('syncCatalog works without admin directory (Vercel build environment)', () => {
+  const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'mhu-sync-'));
+  try {
+    fs.copyFileSync('products.js', path.join(tmpDir, 'products.js'));
+    const res = syncCatalog({ rootDir: tmpDir, writeRepo: false });
+    assert.equal(res.products.length, Object.keys(SUBDOMAINS).length);
+    assert.ok(res.productsJs.includes('https://ikaria-juice.myhealthunbox.com/'));
+  } finally {
+    fs.rmSync(tmpDir, { recursive: true, force: true });
   }
 });

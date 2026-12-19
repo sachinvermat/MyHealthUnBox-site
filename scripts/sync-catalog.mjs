@@ -65,15 +65,38 @@ function extractFallbackMetadata(rootDir, host, entry, categories) {
   return { name, category, summary, img };
 }
 
+function parseProductsJs(rootProductsJsPath) {
+  const src = fs.readFileSync(rootProductsJsPath, 'utf8');
+  const catsMatch = src.match(/var\s+CATS_X\s*=\s*(\[[\s\S]*?\]);/);
+  const prodMatch = src.match(/var\s+P\s*=\s*(\[[\s\S]*?\]);/);
+  const barMatch = src.match(/var\s+BAR\s*=\s*(\{[\s\S]*?\}|null);/);
+  return {
+    categories: catsMatch ? JSON.parse(catsMatch[1]) : [],
+    products: prodMatch ? JSON.parse(prodMatch[1]) : [],
+    bar: barMatch ? JSON.parse(barMatch[1]) : null,
+  };
+}
+
 export function syncCatalog({ rootDir = process.cwd(), writeRepo = true } = {}) {
   const categoriesPath = path.join(rootDir, 'admin', 'data', 'categories.json');
   const productsPath = path.join(rootDir, 'admin', 'data', 'products.json');
   const barPath = path.join(rootDir, 'admin', 'data', 'bar.json');
   const rootProductsJsPath = path.join(rootDir, 'products.js');
 
-  const categories = JSON.parse(fs.readFileSync(categoriesPath, 'utf8'));
-  const existingProducts = JSON.parse(fs.readFileSync(productsPath, 'utf8'));
-  const bar = fs.existsSync(barPath) ? JSON.parse(fs.readFileSync(barPath, 'utf8')) : null;
+  const hasAdminData = fs.existsSync(categoriesPath) && fs.existsSync(productsPath);
+  const fromJs = !hasAdminData && fs.existsSync(rootProductsJsPath)
+    ? parseProductsJs(rootProductsJsPath)
+    : null;
+
+  const categories = hasAdminData
+    ? JSON.parse(fs.readFileSync(categoriesPath, 'utf8'))
+    : (fromJs?.categories || []);
+  const existingProducts = hasAdminData
+    ? JSON.parse(fs.readFileSync(productsPath, 'utf8'))
+    : (fromJs?.products || []);
+  const bar = fs.existsSync(barPath)
+    ? JSON.parse(fs.readFileSync(barPath, 'utf8'))
+    : (fromJs?.bar ?? null);
 
   const syncedProducts = existingProducts.map((p) => ({ ...p }));
   const added = [];
@@ -107,10 +130,12 @@ export function syncCatalog({ rootDir = process.cwd(), writeRepo = true } = {}) 
   const productsJs = buildProductsJs(categories, syncedProducts, bar);
 
   if (writeRepo) {
-    const nextJson = `${JSON.stringify(syncedProducts, null, 1)}\n`;
-    const prevJson = fs.existsSync(productsPath) ? fs.readFileSync(productsPath, 'utf8') : '';
-    if (nextJson !== prevJson) {
-      fs.writeFileSync(productsPath, nextJson, 'utf8');
+    if (hasAdminData) {
+      const nextJson = `${JSON.stringify(syncedProducts, null, 1)}\n`;
+      const prevJson = fs.existsSync(productsPath) ? fs.readFileSync(productsPath, 'utf8') : '';
+      if (nextJson !== prevJson) {
+        fs.writeFileSync(productsPath, nextJson, 'utf8');
+      }
     }
     const prevJs = fs.existsSync(rootProductsJsPath) ? fs.readFileSync(rootProductsJsPath, 'utf8') : '';
     if (productsJs !== prevJs) {
