@@ -6,5 +6,5 @@ Read and apply `SEO_STANDARDS.md` before finishing any new or updated page, blog
 - Verify all pages pass `node scripts/seo-audit.mjs` and `node --test tests/*.test.mjs` (including `tests/seo.test.mjs` and `tests/routing.test.mjs`).
 - Ensure IndexNow key, `sitemap.xml`, `robots.txt`, `llms.txt`, `products.js` / `admin/data/products.json` (via `node scripts/sync-catalog.mjs`), `scripts/seo-audit.mjs`, and `proxy.js` stay synchronized so every subdomain automatically links in the homepage Supplement Catalog (`#products`).
 - After every production deploy:
-  1. Run `node scripts/indexnow.mjs` (and `.github/workflows/auto-indexnow.yml` auto-runs on every push to `main`).
-  2. Automatically submit any new `sitemap.xml`, new subdomain properties, and URL Inspection / Request Indexing in Google Search Console & Bing Webmaster Tools (when authenticated in browser).
+  1. Run `node scripts/sync-catalog.mjs` before commit/build so `products.js`, `admin/data/products.json`, and `index.html` (`CAP` + cache-busted script tags) stay synced automatically with every subdomain in `proxy.js`.
+  2. Run `node scripts/indexnow.mjs` right after production deploy and submit any new `sitemap.xml` / subdomain properties in Google Search Console & Bing Webmaster Tools (when authenticated in browser).

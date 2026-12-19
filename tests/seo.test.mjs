@@ -28,6 +28,9 @@ test('all indexable HTML pages pass Google & Bing US SEO standards', () => {
 test('sitemap.xml and llms.txt stay synchronized with live pages and subdomains', () => {
   const sitemap = fs.readFileSync('sitemap.xml', 'utf8');
   const llms = fs.readFileSync('llms.txt', 'utf8');
+  for (const host of Object.keys(SUBDOMAINS)) {
+    assert.ok(llms.includes(`https://${host}/`), `llms.txt missing ${host}`);
+  }
   for (const sub of [
     'audifort.myhealthunbox.com',
     'kerassentials.myhealthunbox.com',
@@ -37,23 +40,7 @@ test('sitemap.xml and llms.txt stay synchronized with live pages and subdomains'
     'gluco6.myhealthunbox.com',
     'visiflora.myhealthunbox.com',
   ]) {
-    assert.ok(llms.includes(`https://${sub}/`), `llms.txt missing ${sub}`);
     assert.equal(sitemap.includes(`https://myhealthunbox.com/${sub.split('.')[0]}/`), false, `sitemap.xml must not include isolated subdomain ${sub} under main domain`);
-  }
-  for (const sub of [
-    'protoflow.myhealthunbox.com',
-    'prodentim.myhealthunbox.com',
-    'neura.myhealthunbox.com',
-    'titanflow.myhealthunbox.com',
-    'metabo-drops.myhealthunbox.com',
-    'neuroprime.myhealthunbox.com',
-    'javaburn.myhealthunbox.com',
-    'cholibrium.myhealthunbox.com',
-    'igenics.myhealthunbox.com',
-    'finessa.myhealthunbox.com',
-    'ikaria-juice.myhealthunbox.com',
-  ]) {
-    assert.ok(llms.includes(`https://${sub}/`), `llms.txt missing ${sub}`);
   }
   const blogDirs = fs.readdirSync('blog', { withFileTypes: true }).filter((d) => d.isDirectory()).map((d) => d.name);
   for (const slug of blogDirs) {

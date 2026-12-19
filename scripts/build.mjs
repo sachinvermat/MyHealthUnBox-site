@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { syncCatalog } from './sync-catalog.mjs';
+import { injectHomepageRuntimeUpdates, syncCatalog } from './sync-catalog.mjs';
 
 const root = process.cwd();
 const outDir = path.join(root, '.vercel_dist');
@@ -47,3 +47,13 @@ fs.copyFileSync(
 
 const { productsJs } = syncCatalog({ rootDir: root, writeRepo: false });
 fs.writeFileSync(path.join(outDir, 'products.js'), productsJs, 'utf8');
+
+const postsPath = path.join(root, 'blog', 'posts.js');
+const postsJs = fs.existsSync(postsPath) ? fs.readFileSync(postsPath, 'utf8') : '';
+const indexOutPath = path.join(outDir, 'index.html');
+const builtIndex = injectHomepageRuntimeUpdates(
+  fs.readFileSync(indexOutPath, 'utf8'),
+  productsJs,
+  postsJs
+);
+fs.writeFileSync(indexOutPath, builtIndex, 'utf8');

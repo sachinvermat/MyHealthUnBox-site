@@ -1,3 +1,4 @@
+import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
@@ -77,6 +78,42 @@ function parseProductsJs(rootProductsJsPath) {
   };
 }
 
+function buildSyncedFormatsMap() {
+  const formats = {};
+  for (const entry of Object.values(SUBDOMAINS)) {
+    if (entry.catalog?.name && entry.catalog?.format) {
+      formats[entry.catalog.name] = entry.catalog.format;
+    }
+  }
+  return formats;
+}
+
+export function injectHomepageRuntimeUpdates(indexHtml, productsJsContent, postsJsContent) {
+  const formats = buildSyncedFormatsMap();
+  const prodHash = crypto.createHash('sha1').update(productsJsContent).digest('hex').slice(0, 8);
+  const postsHash = postsJsContent
+    ? crypto.createHash('sha1').update(postsJsContent).digest('hex').slice(0, 8)
+    : prodHash;
+
+  let updated = indexHtml
+    .replace(/src="products\.js(?:\?v=[^"]*)?"/, `src="products.js?v=${prodHash}"`)
+    .replace(/src="blog\/posts\.js(?:\?v=[^"]*)?"/, `src="blog/posts.js?v=${postsHash}"`);
+
+  updated = updated.replace(/(var CAP=\{)([\s\S]*?)(\};)/, (full, prefix, inner, suffix) => {
+    try {
+      const capObj = JSON.parse(`{${inner}}`);
+      for (const [name, fmt] of Object.entries(formats)) {
+        if (!capObj[name]) capObj[name] = fmt;
+      }
+      return `${prefix}${JSON.stringify(capObj).slice(1, -1)}${suffix}`;
+    } catch {
+      return full;
+    }
+  });
+
+  return updated;
+}
+
 export function syncCatalog({ rootDir = process.cwd(), writeRepo = true } = {}) {
   const categoriesPath = path.join(rootDir, 'admin', 'data', 'categories.json');
   const productsPath = path.join(rootDir, 'admin', 'data', 'products.json');
@@ -140,6 +177,16 @@ export function syncCatalog({ rootDir = process.cwd(), writeRepo = true } = {}) 
     const prevJs = fs.existsSync(rootProductsJsPath) ? fs.readFileSync(rootProductsJsPath, 'utf8') : '';
     if (productsJs !== prevJs) {
       fs.writeFileSync(rootProductsJsPath, productsJs, 'utf8');
+    }
+    const indexPath = path.join(rootDir, 'index.html');
+    const postsPath = path.join(rootDir, 'blog', 'posts.js');
+    if (fs.existsSync(indexPath)) {
+      const prevIndex = fs.readFileSync(indexPath, 'utf8');
+      const postsJs = fs.existsSync(postsPath) ? fs.readFileSync(postsPath, 'utf8') : '';
+      const nextIndex = injectHomepageRuntimeUpdates(prevIndex, productsJs, postsJs);
+      if (nextIndex !== prevIndex) {
+        fs.writeFileSync(indexPath, nextIndex, 'utf8');
+      }
     }
   }
 

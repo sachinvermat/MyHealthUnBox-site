@@ -41,19 +41,17 @@ export function collectHtmlPages(rootDir = process.cwd()) {
     'igenics/index.html',
     'finessa/index.html',
     'ikaria-juice/index.html',
-    'subdomains/protoflow/index.html',
-    'subdomains/prodentim/index.html',
-    'subdomains/neura/index.html',
-    'subdomains/titanflow/index.html',
-    'subdomains/metabo-drops/index.html',
-    'subdomains/neuroprime/index.html',
-    'subdomains/javaburn/index.html',
-    'subdomains/cholibrium/index.html',
-    'subdomains/igenics/index.html',
-    'subdomains/finessa/index.html',
-    'subdomains/ikaria-juice/index.html',
     'blog/index.html',
   ];
+  const subdomainsDir = path.join(rootDir, 'subdomains');
+  if (fs.existsSync(subdomainsDir)) {
+    for (const entry of fs.readdirSync(subdomainsDir, { withFileTypes: true })) {
+      if (entry.isDirectory()) {
+        const idx = `subdomains/${entry.name}/index.html`;
+        if (fs.existsSync(path.join(rootDir, idx))) candidates.push(idx);
+      }
+    }
+  }
   const blogDir = path.join(rootDir, 'blog');
   if (fs.existsSync(blogDir)) {
     for (const entry of fs.readdirSync(blogDir, { withFileTypes: true })) {
