@@ -4,33 +4,53 @@
   "outputDirectory": ".vercel_dist",
   "proxy": {
     "entrypoint": "proxy.js",
-    "matcher": ["/((?!images/phytomem-one/|images/kerassentials/|images/audifort/|images/joint-genesis/|images/pineal-guardianx/|images/gluco6/|images/visiflora/|images/protoflow/|images/prodentim/|images/neura/|images/titanflow/|images/metabo-drops/|images/neuroprime/|images/javaburn/|images/cholibrium/|images/igenics/|images/finessa/|images/ikaria-juice/).*)"]
+    "matcher": [
+      "/((?!images/phytomem-one/|images/kerassentials/|images/audifort/|images/joint-genesis/|images/pineal-guardianx/|images/gluco6/|images/visiflora/|images/protoflow/|images/prodentim/|images/neura/|images/titanflow/|images/metabo-drops/|images/neuroprime/|images/javaburn/|images/cholibrium/|images/igenics/|images/finessa/|images/ikaria-juice/|images/dentabiome/|images/provadent/|images/quietplus/|images/arcticblast/|images/jointvive/|images/zeneara/|images/breathe/|images/neurovera/|images/sugar-defender/|images/glucoberry/|images/slimcrystal/|images/the-prostate-protocol/|images/lymph-tonic/|images/joint-n-11/|images/bellyflush/|images/balmorex/|images/biovanish/|images/nagano-tonic/|images/neuroquiet/|images/nervefresh/|images/rhythmone/|images/vision20/|images/longevity-activator/|images/metanail-complex/|images/sleep-revive/|images/cardioshield/|images/venoplus8/|images/advanced-amino-formula/).*)"
+    ]
   },
   "headers": [
     {
       "source": "/images/(.*)",
       "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
       ]
     },
     {
       "source": "/products.js",
       "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
       ]
     },
     {
       "source": "/blog/posts.js",
       "headers": [
-        { "key": "Cache-Control", "value": "public, max-age=0, must-revalidate" }
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        }
       ]
     },
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
-        { "key": "X-Frame-Options", "value": "SAMEORIGIN" }
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        }
       ]
     }
   ]

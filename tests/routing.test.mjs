@@ -1,30 +1,14 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import proxy from '../proxy.js';
+import proxy, { SUBDOMAINS } from '../proxy.js';
 
-const PURE_SUBDOMAINS = [
-  ['phytomem-one.myhealthunbox.com', 'phytomem-one', '/phytomem-one/index.html'],
-  ['kerassentials.myhealthunbox.com', 'kerassentials', '/kerassentials/index.html'],
-  ['audifort.myhealthunbox.com', 'audifort', '/audifort/index.html'],
-  ['joint-genesis.myhealthunbox.com', 'joint-genesis', '/joint-genesis/index.html'],
-  ['pineal-guardianx.myhealthunbox.com', 'pineal-guardianx', '/pineal-guardianx/index.html'],
-  ['gluco6.myhealthunbox.com', 'gluco6', '/gluco6/index.html'],
-  ['visiflora.myhealthunbox.com', 'visiflora', '/visiflora/index.html'],
-];
+const PURE_SUBDOMAINS = Object.entries(SUBDOMAINS)
+  .filter(([, entry]) => entry.blockOnMain)
+  .map(([host, entry]) => [host, entry.slug, entry.rewritePath]);
 
-const DEDICATED_SUBDOMAINS = [
-  ['protoflow.myhealthunbox.com', 'protoflow', '/subdomains/protoflow/index.html'],
-  ['prodentim.myhealthunbox.com', 'prodentim', '/subdomains/prodentim/index.html'],
-  ['neura.myhealthunbox.com', 'neura', '/subdomains/neura/index.html'],
-  ['titanflow.myhealthunbox.com', 'titanflow', '/subdomains/titanflow/index.html'],
-  ['metabo-drops.myhealthunbox.com', 'metabo-drops', '/subdomains/metabo-drops/index.html'],
-  ['neuroprime.myhealthunbox.com', 'neuroprime', '/subdomains/neuroprime/index.html'],
-  ['javaburn.myhealthunbox.com', 'javaburn', '/subdomains/javaburn/index.html'],
-  ['cholibrium.myhealthunbox.com', 'cholibrium', '/subdomains/cholibrium/index.html'],
-  ['igenics.myhealthunbox.com', 'igenics', '/subdomains/igenics/index.html'],
-  ['finessa.myhealthunbox.com', 'finessa', '/subdomains/finessa/index.html'],
-  ['ikaria-juice.myhealthunbox.com', 'ikaria-juice', '/subdomains/ikaria-juice/index.html'],
-];
+const DEDICATED_SUBDOMAINS = Object.entries(SUBDOMAINS)
+  .filter(([, entry]) => !entry.blockOnMain)
+  .map(([host, entry]) => [host, entry.slug, entry.rewritePath]);
 
 for (const [host, , rewritePath] of [...PURE_SUBDOMAINS, ...DEDICATED_SUBDOMAINS]) {
   test(`subdomain ${host} serves only its landing page, robots.txt, sitemap.xml, and IndexNow key`, async () => {
