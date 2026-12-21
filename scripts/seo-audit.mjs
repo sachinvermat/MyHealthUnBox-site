@@ -41,6 +41,16 @@ export function collectHtmlPages(rootDir = process.cwd()) {
     'igenics/index.html',
     'finessa/index.html',
     'ikaria-juice/index.html',
+    'reviralis/index.html',
+    'neurothrive/index.html',
+    'cellucare/index.html',
+    'venus-factor/index.html',
+    'sonovive/index.html',
+    'fire-formula/index.html',
+    'endopeak/index.html',
+    'memovolt/index.html',
+    'cognicare-pro/index.html',
+    'critical-t/index.html',
     'blog/index.html',
   ];
   const subdomainsDir = path.join(rootDir, 'subdomains');

@@ -1,6 +1,106 @@
 /* Latest posts shown on the homepage and blog page. Newest first. */
 var POSTS=[
  {
+  "t": "Reviralis Review (2026): Ingredients, Pricing & Safety",
+  "u": "/blog/reviralis-review/",
+  "d": "2026-12-21",
+  "c": "Immune & Nerve Health",
+  "ex": "An evidence-based consumer review of Reviralis Complete: 4-step immune & nerve formula, dosing reality, safety cautions, and 60-day refund terms.",
+  "img": "/images/reviralis/hero.png",
+  "rt": "17 min read",
+  "pu": "/reviralis/"
+ },
+ {
+  "t": "NeuroThrive Review 2026: Ingredients, Safety, Cost & Verdict",
+  "u": "/blog/neurothrive-review/",
+  "d": "2026-12-21",
+  "c": "Cognitive & Memory",
+  "ex": "Evidence-based U.S. review of NeuroThrive brain capsules: PQQ, Bacopa, Alpha-GPC, GABA, and vitamins D3, B3, B6, plus $49-$69 pricing and 60-day refund.",
+  "img": "/images/neurothrive/hero.png",
+  "rt": "17 min read",
+  "pu": "/neurothrive/"
+ },
+ {
+  "t": "CelluCare Review 2026: Ingredients, Safety & Real Cost",
+  "u": "/blog/cellucare-review/",
+  "d": "2026-12-21",
+  "c": "Blood Sugar Support",
+  "ex": "Independent CelluCare review covering its 8 disclosed botanicals, label transparency gaps, drug risks, $158-$294 bundle pricing, and 60-day refund policy.",
+  "img": "/images/cellucare/hero.png",
+  "rt": "17 min read",
+  "pu": "/cellucare/"
+ },
+ {
+  "t": "Venus Factor Review (2026): Legit Women's Plan or Hype?",
+  "u": "/blog/venus-factor-review/",
+  "d": "2026-12-21",
+  "c": "Weight & Metabolism",
+  "ex": "A thorough 2026 review of Venus Factor: how the female leptin nutrition software and 12-week workout plan work, $9.95-$47 pricing, pros, cons, and refund rules.",
+  "img": "/images/venus-factor/hero.png",
+  "rt": "17 min read",
+  "pu": "/venus-factor/"
+ },
+ {
+  "t": "SonoVive Review (2026): Ingredients, Safety & Honest Verdict",
+  "u": "/blog/sonovive-review/",
+  "d": "2026-12-21",
+  "c": "Hearing Support",
+  "ex": "Independent review of SonoVive hearing capsules: 8-ingredient label breakdown, St. John's Wort interaction risks, $49-$69 pricing, and 60-day refund terms.",
+  "img": "/images/sonovive/hero.png",
+  "rt": "17 min read",
+  "pu": "/sonovive/"
+ },
+ {
+  "t": "Fire Formula Review 2026: Ingredients, Pros, Cons & Cost",
+  "u": "/blog/fire-formula-review/",
+  "d": "2026-12-21",
+  "c": "Men's Health",
+  "ex": "Unbiased review of Fire Formula by ClubHouse Supplements: 2,400 mg adaptogen blend, chelated zinc, safety cautions, $49–$79 pricing, and 180-day guarantee.",
+  "img": "/images/fire-formula/hero.png",
+  "rt": "17 min read",
+  "pu": "/fire-formula/"
+ },
+ {
+  "t": "EndoPeak Review 2026: Ingredients, Side Effects & Real Value",
+  "u": "/blog/endopeak-review/",
+  "d": "2026-12-21",
+  "c": "Men's Health",
+  "ex": "An editorial consumer analysis of EndoPeak men's vitality capsules: 8 plant and mineral actives, safety cautions, $49–$79 pricing, and 60-day guarantee.",
+  "img": "/images/endopeak/hero.jpg",
+  "rt": "17 min read",
+  "pu": "/endopeak/"
+ },
+ {
+  "t": "MemoVolt Review 2026: Memory Formula, Cost & Side Effects",
+  "u": "/blog/memovolt-review/",
+  "d": "2026-12-21",
+  "c": "Cognitive & Memory",
+  "ex": "Independent MemoVolt review examining its 10-in-1 memory and metabolic brain formula, saffron and berberine science, $49-$79 pricing, and 60-day refund.",
+  "img": "/images/memovolt/hero.png",
+  "rt": "17 min read",
+  "pu": "/memovolt/"
+ },
+ {
+  "t": "CogniCare Pro Review 2026: Ingredients, Pros, Cons & Cost",
+  "u": "/blog/cognicare-pro-review/",
+  "d": "2026-12-21",
+  "c": "Cognitive & Memory",
+  "ex": "Independent review of CogniCare Pro brain capsules: ingredient evidence, label gaps, $49-$79 bottle tiers, side effects, and 90-day guarantee.",
+  "img": "/images/cognicare-pro/hero.png",
+  "rt": "17 min read",
+  "pu": "/cognicare-pro/"
+ },
+ {
+  "t": "Critical-T Review (2026): Ingredients, Cost & Real Pros",
+  "u": "/blog/critical-t-review/",
+  "d": "2026-12-21",
+  "c": "Men's Health",
+  "ex": "Critical-T pairs Tongkat Ali, DIM, and Acacetin in clear capsules for men's hormone balance. See ingredient evidence, $16.75+/bottle math, and refund terms.",
+  "img": "/images/critical-t/hero.jpg",
+  "rt": "17 min read",
+  "pu": "/critical-t/"
+ },
+ {
   "t": "Protoflow Review 2026 (USA): Ingredients, Price & Safety",
   "u": "/blog/protoflow-review/",
   "d": "2026-12-16",
