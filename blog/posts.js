@@ -1,6 +1,56 @@
 /* Latest posts shown on the homepage and blog page. Newest first. */
 var POSTS=[
  {
+  "t": "ElectroSlim Review 2026: Ingredients, Safety & Real Value",
+  "u": "/blog/electroslim-review/",
+  "d": "2026-12-22",
+  "c": "Weight & Metabolism",
+  "ex": "Our 2026 ElectroSlim review breaks down Sukre, Metabolyte, CapsiMax, and electrolyte dosing, plus safety cautions, $33-$59 pricing, and refund terms.",
+  "img": "/images/electroslim/pack1.png",
+  "rt": "17 min read",
+  "pu": "/electroslim/"
+ },
+ {
+  "t": "Axavive Reviews 2026: Does Axon Skin Renewal Work? ($49+)",
+  "u": "/blog/axavive-review/",
+  "d": "2026-12-22",
+  "c": "Skin, Hair & Beauty",
+  "ex": "Evidence-based Axavive review analyzing its six-botanical formula, axon skin-renewal claims, $49-$79/bottle pricing, safety profile, and 90-day refund.",
+  "img": "/images/axavive/hero.webp",
+  "rt": "17 min read",
+  "pu": "/axavive/"
+ },
+ {
+  "t": "Thyrafemme Review 2026: Thyroid Blend, Pros, Cons & Cost",
+  "u": "/blog/thyrafemme-review/",
+  "d": "2026-12-22",
+  "c": "Women's Health",
+  "ex": "Consumer analysis of Thyrafemme Balance capsules: 14-ingredient thyroid blend, label transparency, safety cautions, $49-$79 pricing, and 60-day guarantee.",
+  "img": "/images/thyrafemme/hero.png",
+  "rt": "17 min read",
+  "pu": "/thyrafemme/"
+ },
+ {
+  "t": "Neuro Flush Protocol Review 2026: Real Science or Hype?",
+  "u": "/blog/neuro-flush-protocol-review/",
+  "d": "2026-12-22",
+  "c": "Brain & Memory Support",
+  "ex": "An independent 2026 review of Neuro Flush Protocol covering its 9-minute sound frequency routine, Sleep Cheat Sheet bonus, $37 pricing, and safety.",
+  "img": "/images/neuro-flush-protocol/hero.png",
+  "rt": "17 min read",
+  "pu": "/neuro-flush-protocol/"
+ },
+ {
+  "t": "Nervala Review (2026): Honest Dose, Side Effects & Cost",
+  "u": "/blog/nervala-review/",
+  "d": "2026-12-22",
+  "c": "Nerve Health",
+  "ex": "An evidence-based 2026 review of Nervala by Barton Nutrition: 600mg ALA and 75mg Benfotiamine dosing, safety limits, $31.50-$67 pricing, and guarantee terms.",
+  "img": "/images/nervala/hero.webp",
+  "rt": "17 min read",
+  "pu": "/nervala/"
+ },
+ {
   "t": "Nerve Armor Review 2026: Ingredients, Safety & Real Value",
   "u": "/blog/nerve-armor-review/",
   "d": "2026-12-22",

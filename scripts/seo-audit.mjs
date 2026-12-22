@@ -69,6 +69,11 @@ export function collectHtmlPages(rootDir = process.cwd()) {
     'memoryfuel/index.html',
     'collagen-refresh/index.html',
     'gutgo42/index.html',
+    'electroslim/index.html',
+    'axavive/index.html',
+    'thyrafemme/index.html',
+    'neuro-flush-protocol/index.html',
+    'nervala/index.html',
     'blog/index.html',
   ];
   const subdomainsDir = path.join(rootDir, 'subdomains');
