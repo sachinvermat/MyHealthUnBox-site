@@ -1,6 +1,186 @@
 /* Latest posts shown on the homepage and blog page. Newest first. */
 var POSTS=[
  {
+  "t": "Nerve Armor Review 2026: Ingredients, Safety & Real Value",
+  "u": "/blog/nerve-armor-review/",
+  "d": "2026-12-22",
+  "c": "Nerve Health",
+  "ex": "Consumer review of Nerve Armor capsules: PEA, ALA, and benfotiamine dosing, microglia claims, medication cautions, $39-$59 packs, and 60-day refund.",
+  "img": "/images/nerve-armor/hero.png",
+  "rt": "17 min read",
+  "pu": "/nerve-armor/"
+ },
+ {
+  "t": "Pulmo-Balance Review (2026): Lung Support, Price & Truth",
+  "u": "/blog/pulmo-balance-review/",
+  "d": "2026-12-22",
+  "c": "Respiratory & Lung Support",
+  "ex": "An objective review of Pulmo-Balance lung capsules: mullein, tiger milk mushroom, quercetin, label transparency, $49-$79 pricing, and 90-day guarantee.",
+  "img": "/images/pulmo-balance/hero.png",
+  "rt": "17 min read",
+  "pu": "/pulmo-balance/"
+ },
+ {
+  "t": "Fluxactive Complete Review 2026: Ingredients, Price & Safety",
+  "u": "/blog/fluxactive-review/",
+  "d": "2026-12-22",
+  "c": "Men's Health",
+  "ex": "Honest 2026 consumer review of Fluxactive Complete: 14-herb prostate formula, NIH ingredient context, safety cautions, $49-$79 pricing, and 60-day guarantee.",
+  "img": "/images/fluxactive/hero.png",
+  "rt": "17 min read",
+  "pu": "/fluxactive/"
+ },
+ {
+  "t": "Okinawa Flat Belly Tonic Review 2026: Ingredients & Truth",
+  "u": "/blog/okinawa-flat-belly-tonic-review/",
+  "d": "2026-12-22",
+  "c": "Weight & Metabolism",
+  "ex": "Editorial review of Okinawa Flat Belly Tonic powder: polyphenol and EGCG label analysis, safety cautions, $39-$69 pricing, and 90-day refund terms.",
+  "img": "/images/okinawa-flat-belly-tonic/hero.png",
+  "rt": "17 min read",
+  "pu": "/okinawa-flat-belly-tonic/"
+ },
+ {
+  "t": "Modern Day Sexual Man Review: Is Eric Von Sydow Worth $47?",
+  "u": "/blog/moderndaysexualman-review/",
+  "d": "2026-12-22",
+  "c": "Men's Health",
+  "ex": "An independent review of Modern Day Sexual Man by Eric Von Sydow: core modules, $47 promo pricing, optional upsells, medical cautions, and 60-day refund.",
+  "img": "/images/moderndaysexualman/hero.png",
+  "rt": "17 min read",
+  "pu": "/moderndaysexualman/"
+ },
+ {
+  "t": "Whispeara Review 2026: Ingredients, Side Effects & Cost",
+  "u": "/blog/whispeara-review/",
+  "d": "2026-12-22",
+  "c": "Hearing Support",
+  "ex": "An independent review of Whispeara oral hearing support spray covering its core ingredients, safety limits, $49-$79 pricing, and 90-day refund policy.",
+  "img": "/images/whispeara/hero.png",
+  "rt": "17 min read",
+  "pu": "/whispeara/"
+ },
+ {
+  "t": "SugarMute Review 2026: Ingredients, Side Effects & Cost",
+  "u": "/blog/sugarmute-review/",
+  "d": "2026-12-22",
+  "c": "Blood Sugar Support",
+  "ex": "Evidence-based review of SugarMute blood sugar capsules, analyzing its disclosed plant and probiotic actives, $49-$79 pricing, and 90-day refund.",
+  "img": "/images/sugarmute/hero.jpg",
+  "rt": "17 min read",
+  "pu": "/sugarmute/"
+ },
+ {
+  "t": "GlycoMute Review 2026: Ingredients, Side Effects & Cost",
+  "u": "/blog/glycomute-review/",
+  "d": "2026-12-22",
+  "c": "Blood Sugar Support",
+  "ex": "An evidence-based U.S. review of GlycoMute capsules: 8 disclosed actives, label transparency gaps, medication risks, $49-$79 pricing, and 90-day refund.",
+  "img": "/images/glycomute/hero.png",
+  "rt": "17 min read",
+  "pu": "/glycomute/"
+ },
+ {
+  "t": "Synevra UltraLift Review: Ingredients, Cost & Real Verdict",
+  "u": "/blog/synevra-ultralift-review/",
+  "d": "2026-12-22",
+  "c": "Skin, Hair & Beauty",
+  "ex": "An evidence-based Synevra UltraLift review examining SYN-AKE peptide, Vitamin C, VitaLock nutrients, $158-$294 bundles, complaints, and 60-day refund terms.",
+  "img": "/images/synevra-ultralift/hero.png",
+  "rt": "17 min read",
+  "pu": "/synevra-ultralift/"
+ },
+ {
+  "t": "AquaBurn Review 2026: Ingredients, Side Effects & Real Value",
+  "u": "/blog/aquaburn-review/",
+  "d": "2026-12-22",
+  "c": "Weight & Metabolism",
+  "ex": "A deep-dive AquaBurn review examining its thermogenic and detox blend, ingredient evidence, safety cautions, $39-$79/bottle pricing, and 180-day guarantee.",
+  "img": "/images/aquaburn/hero.png",
+  "rt": "17 min read",
+  "pu": "/aquaburn/"
+ },
+ {
+  "t": "CogniSurge Review 2026: Memory Formula, Cost & Safety Facts",
+  "u": "/blog/cognisurge-review/",
+  "d": "2026-12-22",
+  "c": "Cognitive & Memory",
+  "ex": "Evidence-based CogniSurge review covering its five disclosed brain-support botanicals, label transparency gaps, $98-$174 pricing, and 365-day refund.",
+  "img": "/images/cognisurge/pack6.avif",
+  "rt": "17 min read",
+  "pu": "/cognisurge/"
+ },
+ {
+  "t": "JointGlide Review 2026: Ingredients, MMP Science & Cost",
+  "u": "/blog/jointglide-review/",
+  "d": "2026-12-22",
+  "c": "Joint & Bone Support",
+  "ex": "An objective 2026 review of JointGlide covering its 10-ingredient label, MMP cartilage theory, clinical dosing context, $49-$69 pricing, and 60-day refund.",
+  "img": "/images/jointglide/hero.png",
+  "rt": "17 min read",
+  "pu": "/jointglide/"
+ },
+ {
+  "t": "NerveSooth Review 2026: Ingredients, Safety, Pros & Cons",
+  "u": "/blog/nervesooth-review/",
+  "d": "2026-12-22",
+  "c": "Nerve Health",
+  "ex": "Independent consumer review of NerveSooth capsules: five botanical extracts, vitamin support, safety cautions, pricing tiers, and 60-day refund terms.",
+  "img": "/images/nervesooth/hero.png",
+  "rt": "17 min read",
+  "pu": "/nervesooth/"
+ },
+ {
+  "t": "GutVita Review 2026: Real Ingredients, Side Effects & Cost",
+  "u": "/blog/gutvita-review/",
+  "d": "2026-12-22",
+  "c": "Gut & Digestive Health",
+  "ex": "Evidence-focused GutVita review covering soluble fibers, aloe vera, bentonite clay, and 4 probiotic strains, plus $49-$79 bottle pricing and 60-day refund terms.",
+  "img": "/images/gutvita/hero.png",
+  "rt": "17 min read",
+  "pu": "/gutvita/"
+ },
+ {
+  "t": "TControl24 Honest Review: Does TC24 Support Prostate Health?",
+  "u": "/blog/tcontrol24-review/",
+  "d": "2026-12-22",
+  "c": "Men's Health",
+  "ex": "Independent editorial review of TControl24 prostate capsules: ingredient evidence, safety cautions, $49-$69 bundle pricing, bonuses, and 60-day refund terms.",
+  "img": "/images/tcontrol24/hero.webp",
+  "rt": "17 min read",
+  "pu": "/tcontrol24/"
+ },
+ {
+  "t": "MemoryFuel Review 2026: Ingredients, Safety, Price & Verdict",
+  "u": "/blog/memoryfuel-review/",
+  "d": "2026-12-22",
+  "c": "Cognitive & Memory",
+  "ex": "Independent consumer review of MemoryFuel: creatine, choline, magnesium, B12, and D3 evidence, label gaps, $49-$69 pricing, and 90-day guarantee.",
+  "img": "/images/memoryfuel/pack6.avif",
+  "rt": "17 min read",
+  "pu": "/memoryfuel/"
+ },
+ {
+  "t": "Collagen Refresh Review: Ingredients, Pros, Cons & Cost",
+  "u": "/blog/collagen-refresh-review/",
+  "d": "2026-12-22",
+  "c": "Skin, Hair & Beauty",
+  "ex": "Evidence-based review of WellMe Collagen Refresh powder: 8 active ingredients, pricing tiers ($33–$59/jar), safety caveats, and 180-day refund terms.",
+  "img": "/images/collagen-refresh/hero.png",
+  "rt": "17 min read",
+  "pu": "/collagen-refresh/"
+ },
+ {
+  "t": "GutGo42 Review 2026: Ingredients, Side Effects & Pricing",
+  "u": "/blog/gutgo42-review/",
+  "d": "2026-12-22",
+  "c": "Gut & Digestive Health",
+  "ex": "In-depth consumer review of GutGo42 liquid drops: ingredient evidence, caffeine and safety cautions, $39-$59 pricing, and 365-day refund policy.",
+  "img": "/images/gutgo42/hero.png",
+  "rt": "17 min read",
+  "pu": "/gutgo42/"
+ },
+ {
   "t": "Reviralis Review (2026): Ingredients, Pricing & Safety",
   "u": "/blog/reviralis-review/",
   "d": "2026-12-21",
