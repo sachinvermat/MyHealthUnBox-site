@@ -567,6 +567,149 @@ export const SUBDOMAINS = {
       "summary": "Vegan 8-essential-amino-acid tablets from Advanced Bionutritionals formulated to support muscle protein synthesis, energy, and recovery."
     }
   },
+  'kerafirm-pro.myhealthunbox.com': {
+    "slug": "kerafirm-pro",
+    "rewritePath": "/subdomains/kerafirm-pro/index.html",
+    "assetPrefix": "/images/kerafirm-pro/",
+    "sitemapImage": "https://kerafirm-pro.myhealthunbox.com/images/kerafirm-pro/hero.png",
+    "lastmod": "2026-12-22",
+    "catalog": {
+      "name": "KeraFirm Pro",
+      "category": "Skin, Hair & Beauty",
+      "format": "Topical liquid",
+      "summary": "1 fl oz (30 mL) external brush-on nail and cuticle formula pairing 5% Undecylenic Acid USP with Tea Tree, Almond, Flaxseed, Aloe, and Lavender oils."
+    }
+  },
+  'reviralis.myhealthunbox.com': {
+    "slug": "reviralis",
+    "rewritePath": "/subdomains/reviralis/index.html",
+    "assetPrefix": "/images/reviralis/",
+    "sitemapImage": "https://reviralis.myhealthunbox.com/images/reviralis/hero.png",
+    "lastmod": "2026-12-22",
+    "catalog": {
+      "name": "Reviralis",
+      "category": "General Wellness",
+      "format": "Capsules",
+      "summary": "4-step immune and nerve resilience capsule pairing Bacopa Monnieri, Olive Leaf, Green Tea EGCG, Licorice Root, Zinc, Selenium, and B-Complex vitamins."
+    }
+  },
+  'neurothrive.myhealthunbox.com': {
+    "slug": "neurothrive",
+    "rewritePath": "/subdomains/neurothrive/index.html",
+    "assetPrefix": "/images/neurothrive/",
+    "sitemapImage": "https://neurothrive.myhealthunbox.com/images/neurothrive/hero.png",
+    "lastmod": "2026-12-22",
+    "catalog": {
+      "name": "NeuroThrive",
+      "category": "Brain & Memory Support",
+      "format": "Capsules",
+      "summary": "Okinawan-inspired brain and mitochondrial memory capsules combining PQQ, Bacopa Monnieri, Alpha-GPC, GABA, and Vitamins D3, B3, and B6."
+    }
+  },
+  'cellucare.myhealthunbox.com': {
+    "slug": "cellucare",
+    "rewritePath": "/subdomains/cellucare/index.html",
+    "assetPrefix": "/images/cellucare/",
+    "sitemapImage": "https://cellucare.myhealthunbox.com/images/cellucare/hero.png",
+    "lastmod": "2026-12-22",
+    "catalog": {
+      "name": "CelluCare",
+      "category": "Blood Sugar Support",
+      "format": "Capsules",
+      "summary": "Daily blood sugar and vitality capsules combining Turmeric Rhizome, Gymnema, Banaba Leaf, Pine Bark, Eleuthero, Cocoa Bean, and Butcher's Broom."
+    }
+  },
+  'venus-factor.myhealthunbox.com': {
+    "slug": "venus-factor",
+    "rewritePath": "/subdomains/venus-factor/index.html",
+    "assetPrefix": "/images/venus-factor/",
+    "sitemapImage": "https://venus-factor.myhealthunbox.com/images/venus-factor/hero.png",
+    "lastmod": "2026-12-22",
+    "catalog": {
+      "name": "Venus Factor",
+      "category": "Weight Management",
+      "format": "Digital program",
+      "summary": "Women's 12-week nutrition and strength workout system by John Barban featuring Virtual Nutritionist calorie-macro software and progressive resistance routines."
+    }
+  },
+  'sonovive.myhealthunbox.com': {
+    "slug": "sonovive",
+    "rewritePath": "/subdomains/sonovive/index.html",
+    "assetPrefix": "/images/sonovive/",
+    "sitemapImage": "https://sonovive.myhealthunbox.com/images/sonovive/hero.png",
+    "lastmod": "2026-12-22",
+    "catalog": {
+      "name": "SonoVive",
+      "category": "Hearing Support",
+      "format": "Capsules",
+      "summary": "Daily hearing and auditory nerve capsules blending Ginkgo Biloba, St. John's Wort, Bacopa Monnieri, L-Glutamine, N-Acetyl L-Carnitine, Vinpocetine, and Huperzine-A."
+    }
+  },
+  'fire-formula.myhealthunbox.com': {
+    "slug": "fire-formula",
+    "rewritePath": "/subdomains/fire-formula/index.html",
+    "assetPrefix": "/images/fire-formula/",
+    "sitemapImage": "https://fire-formula.myhealthunbox.com/images/fire-formula/hero.png",
+    "lastmod": "2026-12-22",
+    "catalog": {
+      "name": "Fire Formula",
+      "category": "Men's Health",
+      "format": "Capsules",
+      "summary": "Male stamina and vitality capsules by ClubHouse Supplements pairing chelated zinc, P-5-P B6, Vitamin E, and a 2,400 mg L-Tyrosine, Ashwagandha, Maca, and Fenugreek blend."
+    }
+  },
+  'endopeak.myhealthunbox.com': {
+    "slug": "endopeak",
+    "rewritePath": "/subdomains/endopeak/index.html",
+    "assetPrefix": "/images/endopeak/",
+    "sitemapImage": "https://endopeak.myhealthunbox.com/images/endopeak/hero.jpg",
+    "lastmod": "2026-12-22",
+    "catalog": {
+      "name": "EndoPeak",
+      "category": "Men's Health",
+      "format": "Capsules",
+      "summary": "Men's circulation, endurance, and vitality capsules featuring Hawthorn Berry, Tribulus, Chrysin, Epimedium, Saw Palmetto, Tongkat Ali, Winged Treebine, and Magnesium."
+    }
+  },
+  'memovolt.myhealthunbox.com': {
+    "slug": "memovolt",
+    "rewritePath": "/subdomains/memovolt/index.html",
+    "assetPrefix": "/images/memovolt/",
+    "sitemapImage": "https://memovolt.myhealthunbox.com/images/memovolt/hero.png",
+    "lastmod": "2026-12-22",
+    "catalog": {
+      "name": "MemoVolt",
+      "category": "Brain & Memory Support",
+      "format": "Capsules",
+      "summary": "10-in-1 dual-defense memory and metabolic brain formula combining Saffron, Fucoxanthin, Fucoidan, Oleuropein, Berberine HCl, Cinnamon, Banaba, Kudzu, and Morosil."
+    }
+  },
+  'cognicare-pro.myhealthunbox.com': {
+    "slug": "cognicare-pro",
+    "rewritePath": "/subdomains/cognicare-pro/index.html",
+    "assetPrefix": "/images/cognicare-pro/",
+    "sitemapImage": "https://cognicare-pro.myhealthunbox.com/images/cognicare-pro/hero.png",
+    "lastmod": "2026-12-22",
+    "catalog": {
+      "name": "CogniCare Pro",
+      "category": "Brain & Memory Support",
+      "format": "Capsules",
+      "summary": "Non-habit-forming cognitive and memory support capsules blending Green Coffee Bean, L-Tyrosine, Theobromine, Bacopa Monnieri, Rhodiola Root, and Huperzia Serrata."
+    }
+  },
+  'critical-t.myhealthunbox.com': {
+    "slug": "critical-t",
+    "rewritePath": "/subdomains/critical-t/index.html",
+    "assetPrefix": "/images/critical-t/",
+    "sitemapImage": "https://critical-t.myhealthunbox.com/images/critical-t/hero.jpg",
+    "lastmod": "2026-12-22",
+    "catalog": {
+      "name": "Critical-T",
+      "category": "Men's Health",
+      "format": "Capsules",
+      "summary": "Men's hormone balance and stamina capsules pairing Tongkat Ali, DIM (Diindolylmethane), White Button Mushroom, Acacetin, and Vitamin D3."
+    }
+  },
 };
 
 function buildRobots(host) {
