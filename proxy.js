@@ -710,6 +710,240 @@ export const SUBDOMAINS = {
       "summary": "Men's hormone balance and stamina capsules pairing Tongkat Ali, DIM (Diindolylmethane), White Button Mushroom, Acacetin, and Vitamin D3."
     }
   },
+  'nerve-armor.myhealthunbox.com': {
+    "slug": "nerve-armor",
+    "rewritePath": "/subdomains/nerve-armor/index.html",
+    "assetPrefix": "/images/nerve-armor/",
+    "sitemapImage": "https://nerve-armor.myhealthunbox.com/images/nerve-armor/hero.png",
+    "lastmod": "2026-12-23",
+    "catalog": {
+      "name": "Nerve Armor",
+      "category": "General Wellness",
+      "format": "Capsules",
+      "summary": "Nerve Armor is a 5-ingredient vegetarian capsule supplement combining 450 mg palmitoylethanolamide (PEA), 150 mg alpha-lipoic acid, 150 mg corydalis, 150 mg gotu kola, and 50 mg benfotiamine per serving to support peripheral nerve comfort and myelin protection."
+    }
+  },
+  'pulmo-balance.myhealthunbox.com': {
+    "slug": "pulmo-balance",
+    "rewritePath": "/subdomains/pulmo-balance/index.html",
+    "assetPrefix": "/images/pulmo-balance/",
+    "sitemapImage": "https://pulmo-balance.myhealthunbox.com/images/pulmo-balance/hero.png",
+    "lastmod": "2026-12-23",
+    "catalog": {
+      "name": "Pulmo-Balance",
+      "category": "General Wellness",
+      "format": "Capsules",
+      "summary": "Pulmo-Balance is a U.S.-assembled capsule supplement combining mullein, tiger milk mushroom, maritime pine bark, quercetin, stinging nettle, bromelain, and BioPerine to support daily respiratory comfort and mucus clearance."
+    }
+  },
+  'fluxactive.myhealthunbox.com': {
+    "slug": "fluxactive",
+    "rewritePath": "/subdomains/fluxactive/index.html",
+    "assetPrefix": "/images/fluxactive/",
+    "sitemapImage": "https://fluxactive.myhealthunbox.com/images/fluxactive/hero.png",
+    "lastmod": "2026-12-23",
+    "catalog": {
+      "name": "Fluxactive Complete",
+      "category": "Men's Health",
+      "format": "Capsules",
+      "summary": "A 14-in-1 vegan, non-GMO prostate and bladder support capsule formula from Phytothrive Labs, made in a U.S. GMP facility and backed by a 60-day ClickBank guarantee."
+    }
+  },
+  'okinawa-flat-belly-tonic.myhealthunbox.com': {
+    "slug": "okinawa-flat-belly-tonic",
+    "rewritePath": "/subdomains/okinawa-flat-belly-tonic/index.html",
+    "assetPrefix": "/images/okinawa-flat-belly-tonic/",
+    "sitemapImage": "https://okinawa-flat-belly-tonic.myhealthunbox.com/images/okinawa-flat-belly-tonic/hero.png",
+    "lastmod": "2026-12-23",
+    "catalog": {
+      "name": "Okinawa Flat Belly Tonic",
+      "category": "Weight Management",
+      "format": "Powder mix",
+      "summary": "Okinawa Flat Belly Tonic is a once-daily morning powder mix blending polyphenol-rich fruit extracts, green tea EGCG, bitter melon, prebiotic fiber, and 9 probiotic strains for metabolism and digestive support."
+    }
+  },
+  'moderndaysexualman.myhealthunbox.com': {
+    "slug": "moderndaysexualman",
+    "rewritePath": "/subdomains/moderndaysexualman/index.html",
+    "assetPrefix": "/images/moderndaysexualman/",
+    "sitemapImage": "https://moderndaysexualman.myhealthunbox.com/images/moderndaysexualman/hero.png",
+    "lastmod": "2026-12-23",
+    "catalog": {
+      "name": "Modern Day Sexual Man",
+      "category": "Men's Health",
+      "format": "Digital program",
+      "summary": "Digital video and audio coaching program by Hypnotica (Eric Von Sydow) aimed at reducing sexual performance anxiety, building arousal awareness, and strengthening partner communication. Typically $47 promo ($67-$97 retail) with a 60-day ClickBank guarantee."
+    }
+  },
+  'whispeara.myhealthunbox.com': {
+    "slug": "whispeara",
+    "rewritePath": "/subdomains/whispeara/index.html",
+    "assetPrefix": "/images/whispeara/",
+    "sitemapImage": "https://whispeara.myhealthunbox.com/images/whispeara/hero.png",
+    "lastmod": "2026-12-23",
+    "catalog": {
+      "name": "Whispeara",
+      "category": "Hearing Support",
+      "format": "Oral spray",
+      "summary": "U.S.-assembled liquid hearing and relaxation support supplement combining GABA, Maca Root, Grape Seed, Green Tea, Capsicum Annuum, and Gymnema Sylvestre, priced at $49-$79 per bottle with a 90-day guarantee."
+    }
+  },
+  'sugarmute.myhealthunbox.com': {
+    "slug": "sugarmute",
+    "rewritePath": "/subdomains/sugarmute/index.html",
+    "assetPrefix": "/images/sugarmute/",
+    "sitemapImage": "https://sugarmute.myhealthunbox.com/images/sugarmute/hero.jpg",
+    "lastmod": "2026-12-23",
+    "catalog": {
+      "name": "SugarMute",
+      "category": "Blood Sugar Support",
+      "format": "Capsules",
+      "summary": "SugarMute is a U.S.-assembled blood sugar support capsule combining black walnut, flaxseed, plum, aloe vera, Lactobacillus acidophilus, and glucomannan, sold via ClickBank ($49-$79/bottle) with a 90-day refund guarantee."
+    }
+  },
+  'glycomute.myhealthunbox.com': {
+    "slug": "glycomute",
+    "rewritePath": "/subdomains/glycomute/index.html",
+    "assetPrefix": "/images/glycomute/",
+    "sitemapImage": "https://glycomute.myhealthunbox.com/images/glycomute/hero.png",
+    "lastmod": "2026-12-23",
+    "catalog": {
+      "name": "GlycoMute",
+      "category": "Blood Sugar Support",
+      "format": "Capsules",
+      "summary": "A 13-ingredient U.S.-assembled blood sugar support capsule featuring Banaba, White Mulberry, Gymnema, Bitter Melon, Biotin, and Vitamin E, backed by a 90-day guarantee."
+    }
+  },
+  'synevra-ultralift.myhealthunbox.com': {
+    "slug": "synevra-ultralift",
+    "rewritePath": "/subdomains/synevra-ultralift/index.html",
+    "assetPrefix": "/images/synevra-ultralift/",
+    "sitemapImage": "https://synevra-ultralift.myhealthunbox.com/images/synevra-ultralift/hero.png",
+    "lastmod": "2026-12-23",
+    "catalog": {
+      "name": "Synevra UltraLift",
+      "category": "Skin, Hair & Beauty",
+      "format": "Serum / Cream",
+      "summary": "A Swiss-inspired dual-action skincare system pairing the topical UltraLift peptide and vitamin C serum with optional VitaLock oral beauty nutrients, priced from $158 to $294 with a 60-day guarantee."
+    }
+  },
+  'aquaburn.myhealthunbox.com': {
+    "slug": "aquaburn",
+    "rewritePath": "/subdomains/aquaburn/index.html",
+    "assetPrefix": "/images/aquaburn/",
+    "sitemapImage": "https://aquaburn.myhealthunbox.com/images/aquaburn/hero.png",
+    "lastmod": "2026-12-23",
+    "catalog": {
+      "name": "AquaBurn",
+      "category": "Weight Management",
+      "format": "Liquid drops",
+      "summary": "AquaBurn is a U.S.-made morning metabolic and weight-support supplement sold in 30-day supply bottles ($39-$79/bottle) featuring resveratrol, quercetin, green tea, fucoxanthin, Panax ginseng, warming spices, and a 180-day guarantee."
+    }
+  },
+  'cognisurge.myhealthunbox.com': {
+    "slug": "cognisurge",
+    "rewritePath": "/subdomains/cognisurge/index.html",
+    "assetPrefix": "/images/cognisurge/",
+    "sitemapImage": "https://cognisurge.myhealthunbox.com/images/cognisurge/pack6.avif",
+    "lastmod": "2026-12-23",
+    "catalog": {
+      "name": "CogniSurge",
+      "category": "Brain & Memory Support",
+      "format": "Capsules",
+      "summary": "CogniSurge is a stimulant-free cognitive and memory support capsule featuring Bacopa monnieri, Lion's Mane, Shilajit, Gotu Kola, and Schisandra, sold in 2-, 4-, and 6-bottle bundles ($98-$174) with a 365-day ClickBank guarantee."
+    }
+  },
+  'jointglide.myhealthunbox.com': {
+    "slug": "jointglide",
+    "rewritePath": "/subdomains/jointglide/index.html",
+    "assetPrefix": "/images/jointglide/",
+    "sitemapImage": "https://jointglide.myhealthunbox.com/images/jointglide/hero.png",
+    "lastmod": "2026-12-23",
+    "catalog": {
+      "name": "JointGlide",
+      "category": "Joint & Bone Support",
+      "format": "Capsules",
+      "summary": "JointGlide is a 10-ingredient vegetarian capsule supplement presented by athletic trainer Chris Ohocinski and marketed by Critical Nutrition Labs via ClickBank, designed to support cartilage integrity, balanced matrix metalloproteinase activity, and daily joint comfort."
+    }
+  },
+  'nervesooth.myhealthunbox.com': {
+    "slug": "nervesooth",
+    "rewritePath": "/subdomains/nervesooth/index.html",
+    "assetPrefix": "/images/nervesooth/",
+    "sitemapImage": "https://nervesooth.myhealthunbox.com/images/nervesooth/hero.png",
+    "lastmod": "2026-12-23",
+    "catalog": {
+      "name": "NerveSooth",
+      "category": "General Wellness",
+      "format": "Capsules",
+      "summary": "NerveSooth is a U.S.-made twice-daily nerve support capsule combining prickly pear, passionflower, marshmallow root, corydalis, and California poppy with essential vitamin and mineral cofactors, priced from $49 to $79 per bottle with a 60-day refund guarantee."
+    }
+  },
+  'gutvita.myhealthunbox.com': {
+    "slug": "gutvita",
+    "rewritePath": "/subdomains/gutvita/index.html",
+    "assetPrefix": "/images/gutvita/",
+    "sitemapImage": "https://gutvita.myhealthunbox.com/images/gutvita/hero.png",
+    "lastmod": "2026-12-23",
+    "catalog": {
+      "name": "GutVita",
+      "category": "Gut Health",
+      "format": "Capsules",
+      "summary": "GutVita is a daily digestive wellness capsule combining soluble fibers, soothing botanicals, bentonite clay, and 4 probiotic strains to support regularity, reduce bloating, and nourish gut balance."
+    }
+  },
+  'tcontrol24.myhealthunbox.com': {
+    "slug": "tcontrol24",
+    "rewritePath": "/subdomains/tcontrol24/index.html",
+    "assetPrefix": "/images/tcontrol24/",
+    "sitemapImage": "https://tcontrol24.myhealthunbox.com/images/tcontrol24/hero.webp",
+    "lastmod": "2026-12-23",
+    "catalog": {
+      "name": "TControl24",
+      "category": "Men's Health",
+      "format": "Capsules",
+      "summary": "TControl24 is a U.S.-made, stimulant-free prostate and urinary comfort capsule combining Pygeum africanum, Lipophytol plant sterols, boron, pine pollen, jaboticaba, and neem, backed by a 60-day ClickBank refund guarantee."
+    }
+  },
+  'memoryfuel.myhealthunbox.com': {
+    "slug": "memoryfuel",
+    "rewritePath": "/subdomains/memoryfuel/index.html",
+    "assetPrefix": "/images/memoryfuel/",
+    "sitemapImage": "https://memoryfuel.myhealthunbox.com/images/memoryfuel/pack6.avif",
+    "lastmod": "2026-12-23",
+    "catalog": {
+      "name": "MemoryFuel",
+      "category": "Brain & Memory Support",
+      "format": "Capsules",
+      "summary": "MemoryFuel is a stimulant-free cognitive supplement sold via ClickBank ($49-$69 per bottle, 90-day guarantee) combining vitamin D3, B12, magnesium glycinate, creatine, and choline, though missing online dosages and label discrepancies warrant verification."
+    }
+  },
+  'collagen-refresh.myhealthunbox.com': {
+    "slug": "collagen-refresh",
+    "rewritePath": "/subdomains/collagen-refresh/index.html",
+    "assetPrefix": "/images/collagen-refresh/",
+    "sitemapImage": "https://collagen-refresh.myhealthunbox.com/images/collagen-refresh/hero.png",
+    "lastmod": "2026-12-23",
+    "catalog": {
+      "name": "Collagen Refresh",
+      "category": "Skin, Hair & Beauty",
+      "format": "Powder mix",
+      "summary": "WellMe Collagen Refresh is a berry-lemonade powder mix combining Type I and Type III collagen peptides with vitamin C, copper, vitamin E, Polypodium leucotomos, and hyaluronic acid for skin, nail, and joint comfort support."
+    }
+  },
+  'gutgo42.myhealthunbox.com': {
+    "slug": "gutgo42",
+    "rewritePath": "/subdomains/gutgo42/index.html",
+    "assetPrefix": "/images/gutgo42/",
+    "sitemapImage": "https://gutgo42.myhealthunbox.com/images/gutgo42/hero.png",
+    "lastmod": "2026-12-23",
+    "catalog": {
+      "name": "GutGo42",
+      "category": "Gut Health",
+      "format": "Liquid drops",
+      "summary": "GutGo42 (Gut Go Drops) is a 1 mL daily liquid digestive supplement combining green tea, L-glutamine, guarana, and maca, priced from $39 to $59 per bottle with a 365-day ClickBank guarantee."
+    }
+  },
 };
 
 function buildRobots(host) {
