@@ -3,4 +3,59 @@ Allow: /
 Disallow: /admin/
 Disallow: /api/
 
+User-agent: Bingbot
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+
+User-agent: msnbot
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+
+User-agent: bingpreview
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+
+User-agent: GPTBot
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+
+User-agent: anthropic-ai
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+
+User-agent: Applebot
+Allow: /
+Disallow: /admin/
+Disallow: /api/
+
+# LLM & Generative Engine Discovery: https://myhealthunbox.com/llms.txt
+# Extended Product Index: https://myhealthunbox.com/llms-full.txt
 Sitemap: https://myhealthunbox.com/sitemap.xml

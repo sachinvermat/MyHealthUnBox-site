@@ -2,6 +2,19 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "buildCommand": "node scripts/build.mjs",
   "outputDirectory": ".vercel_dist",
+  "redirects": [
+    {
+      "source": "/index.html",
+      "has": [
+        {
+          "type": "host",
+          "value": "myhealthunbox.com"
+        }
+      ],
+      "destination": "/",
+      "permanent": true
+    }
+  ],
   "proxy": {
     "entrypoint": "proxy.js",
     "matcher": [

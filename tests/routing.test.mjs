@@ -31,6 +31,10 @@ for (const [host, , rewritePath] of [...PURE_SUBDOMAINS, ...DEDICATED_SUBDOMAINS
     );
     assert.equal(indexNowRes.status, 200);
     assert.equal((await indexNowRes.text()).trim(), 'e8b4c9a1f2d74a8b9c3e5f1a2b4d6e80');
+
+    const llmsRes = proxy(new Request(`https://${host}/llms.txt`, { headers: { host } }));
+    assert.equal(llmsRes.status, 200);
+    assert.match(await llmsRes.text(), new RegExp(`https://${host}/`));
   });
 }
 

@@ -4,6 +4,11 @@ import fs from 'node:fs';
 dns.setDefaultResultOrder('ipv4first');
 
 const KEY = 'e8b4c9a1f2d74a8b9c3e5f1a2b4d6e80';
+const ENDPOINT = 'https://api.indexnow.org/indexnow';
+
+function sleep(ms) {
+  return new Promise((resolve) => setTimeout(resolve, ms));
+}
 
 async function submitBatch(host, urlList) {
   const payload = {
@@ -12,22 +17,39 @@ async function submitBatch(host, urlList) {
     keyLocation: `https://${host}/${KEY}.txt`,
     urlList,
   };
-  const res = await fetch('https://www.bing.com/indexnow', {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json; charset=utf-8' },
-    body: JSON.stringify(payload),
-  });
-  const text = await res.text();
-  console.log(`${host}: HTTP ${res.status} (${urlList.length} URLs)${text ? ' - ' + text : ''}`);
-  if (!res.ok && res.status !== 202) {
-    throw new Error(`IndexNow failed for ${host}: HTTP ${res.status}`);
+  let lastStatus = 0;
+  let lastMsg = '';
+  for (let attempt = 1; attempt <= 3; attempt++) {
+    try {
+      const res = await fetch(ENDPOINT, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json; charset=utf-8' },
+        body: JSON.stringify(payload),
+      });
+      const text = await res.text();
+      lastStatus = res.status;
+      lastMsg = text.slice(0, 120);
+      if (res.ok || res.status === 202) {
+        console.log(`${host}: HTTP ${res.status} (${urlList.length} URLs)${text ? ' - ' + text : ''}`);
+        return true;
+      }
+      if (res.status < 500 && res.status !== 429) {
+        break;
+      }
+    } catch (err) {
+      lastMsg = err.message;
+    }
+    if (attempt < 3) await sleep(600 * attempt);
   }
+  console.warn(`WARN ${host}: HTTP ${lastStatus} (${urlList.length} URLs) ${lastMsg}`);
+  return false;
 }
 
 const sitemap = fs.readFileSync('sitemap.xml', 'utf8');
 const mainUrls = [...sitemap.matchAll(/<loc>(https:\/\/myhealthunbox\.com\/[^<]*)<\/loc>/g)].map((m) => m[1]);
 
-await submitBatch('myhealthunbox.com', mainUrls);
+let failures = 0;
+if (!(await submitBatch('myhealthunbox.com', mainUrls))) failures++;
 
 // Dynamically discover all active subdomains configured in proxy.js
 const proxySrc = fs.readFileSync('proxy.js', 'utf8');
@@ -45,5 +67,7 @@ const fallbackSubs = [
 const subdomains = [...new Set(discoveredSubs.length ? discoveredSubs : fallbackSubs)];
 
 for (const sub of subdomains) {
-  await submitBatch(sub, [`https://${sub}/`]);
+  if (!(await submitBatch(sub, [`https://${sub}/`]))) failures++;
 }
+
+console.log(`IndexNow completed across 1 main host + ${subdomains.length} subdomains (warnings: ${failures}).`);

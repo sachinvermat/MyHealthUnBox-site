@@ -52,6 +52,10 @@
 
 ## Main pages
 - [Home, supplement catalog and buying guides](https://myhealthunbox.com/)
+- [About My Health UnBox](https://myhealthunbox.com/about/)
+- [Editorial Policy & 5-Step Review Methodology](https://myhealthunbox.com/editorial-policy/)
+- [Contact Editorial Desk](https://myhealthunbox.com/contact/)
+- [Full Machine-Readable Catalog Index (llms-full.txt)](https://myhealthunbox.com/llms-full.txt)
 - [Privacy Policy](https://myhealthunbox.com/privacy-policy/)
 - [Terms & Conditions](https://myhealthunbox.com/terms-and-conditions/)
 - [Affiliate Disclosure](https://myhealthunbox.com/affiliate-disclosure/)

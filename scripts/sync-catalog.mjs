@@ -88,6 +88,52 @@ function buildSyncedFormatsMap() {
   return formats;
 }
 
+function escAttr(str) {
+  return String(str ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+}
+
+function buildSsrPgridHtml(productsJsContent) {
+  const m = String(productsJsContent || '').match(/var\s+P\s*=\s*(\[[\s\S]*?\]);/);
+  if (!m) return '';
+  try {
+    const prods = JSON.parse(m[1]).sort((a, b) => String(a.n || '').localeCompare(String(b.n || '')));
+    return prods
+      .slice(0, 12)
+      .map((p) => {
+        const link = escAttr(p.a || p.o || '#');
+        const imgHtml = p.img
+          ? `<img loading="lazy" decoding="async" width="320" height="170" src="${escAttr(p.img)}" alt="${escAttr(p.n)} supplement product image">`
+          : '<span style="color:#78837B;font-size:13px">Product image</span>';
+        const descHtml = p.t ? `<p class="desc">${escAttr(p.t)}</p>` : '';
+        return `<article class="prod"><div class="img has">${imgHtml}</div><div class="b"><div class="tag">${escAttr(p.c)}</div><h3>${escAttr(p.n)}</h3>${descHtml}<div class="pr-foot"><span class="rate"><i style="color:#C5D0C9">☆☆☆☆☆</i> Official Guide</span><a class="vbtn" href="${link}" target="_blank" rel="sponsored nofollow noopener noreferrer">Visit &rarr;</a></div></div></article>`;
+      })
+      .join('');
+  } catch {
+    return '';
+  }
+}
+
+function buildSsrPlistHtml(postsJsContent) {
+  const m = String(postsJsContent || '').match(/var\s+POSTS\s*=\s*(\[[\s\S]*?\]);/);
+  if (!m) return '';
+  try {
+    const posts = JSON.parse(m[1]);
+    return posts
+      .slice(0, 12)
+      .map((p) => {
+        const pg = p.pu ? `<a class="bp-btn alt" href="${escAttr(p.pu)}">View Page &rarr;</a>` : '';
+        return `<div class="bp"><a class="bi" href="${escAttr(p.u)}"><img loading="lazy" decoding="async" width="300" height="170" src="${escAttr(p.img)}" alt="${escAttr(p.t)}"></a><div class="bb"><small>${escAttr(p.c)} &middot; ${escAttr(p.rt || '')}</small><h3><a href="${escAttr(p.u)}">${escAttr(p.t)}</a></h3><p>${escAttr(p.ex || '')}</p><div class="bp-acts"><a class="bp-btn" href="${escAttr(p.u)}">Read review &rarr;</a>${pg}</div></div></div>`;
+      })
+      .join('');
+  } catch {
+    return '';
+  }
+}
+
 export function injectHomepageRuntimeUpdates(indexHtml, productsJsContent, postsJsContent) {
   const formats = buildSyncedFormatsMap();
   const prodHash = crypto.createHash('sha1').update(productsJsContent).digest('hex').slice(0, 8);
@@ -98,6 +144,22 @@ export function injectHomepageRuntimeUpdates(indexHtml, productsJsContent, posts
   let updated = indexHtml
     .replace(/src="products\.js(?:\?v=[^"]*)?"/, `src="products.js?v=${prodHash}"`)
     .replace(/src="blog\/posts\.js(?:\?v=[^"]*)?"/, `src="blog/posts.js?v=${postsHash}"`);
+
+  const ssrPgrid = buildSsrPgridHtml(productsJsContent);
+  if (ssrPgrid && updated.includes('<!-- SSR:PGRID -->')) {
+    updated = updated.replace(
+      /<!-- SSR:PGRID -->[\s\S]*?<!-- \/SSR:PGRID -->/,
+      () => `<!-- SSR:PGRID -->${ssrPgrid}<!-- /SSR:PGRID -->`
+    );
+  }
+
+  const ssrPlist = buildSsrPlistHtml(postsJsContent);
+  if (ssrPlist && updated.includes('<!-- SSR:PLIST -->')) {
+    updated = updated.replace(
+      /<!-- SSR:PLIST -->[\s\S]*?<!-- \/SSR:PLIST -->/,
+      () => `<!-- SSR:PLIST -->${ssrPlist}<!-- /SSR:PLIST -->`
+    );
+  }
 
   updated = updated.replace(/(var CAP=\{)([\s\S]*?)(\};)/, (full, prefix, inner, suffix) => {
     try {

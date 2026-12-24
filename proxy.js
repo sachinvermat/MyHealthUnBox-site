@@ -1246,7 +1246,54 @@ export const SUBDOMAINS = {
 };
 
 function buildRobots(host) {
-  return `User-agent: *\nAllow: /\n\nSitemap: https://${host}/sitemap.xml\n`;
+  return [
+    'User-agent: *',
+    'Allow: /',
+    '',
+    'User-agent: Bingbot',
+    'Allow: /',
+    '',
+    'User-agent: OAI-SearchBot',
+    'Allow: /',
+    '',
+    'User-agent: ChatGPT-User',
+    'Allow: /',
+    '',
+    'User-agent: GPTBot',
+    'Allow: /',
+    '',
+    'User-agent: ClaudeBot',
+    'Allow: /',
+    '',
+    'User-agent: PerplexityBot',
+    'Allow: /',
+    '',
+    `# llms.txt: https://${host}/llms.txt`,
+    `Sitemap: https://${host}/sitemap.xml`,
+    '',
+  ].join('\n');
+}
+
+function buildSubdomainLlms(host, site) {
+  const name = site.catalog?.name || site.slug;
+  const cat = site.catalog?.category || 'Dietary Supplement';
+  const fmt = site.catalog?.format || 'Supplement';
+  const summary =
+    site.catalog?.summary ||
+    `${name} independent U.S. consumer guide, Supplement Facts review, pricing tiers, and refund policy.`;
+  return [
+    `# ${name} (USA Consumer Guide) — My Health UnBox`,
+    `> ${summary}`,
+    '',
+    `- **Canonical URL:** https://${host}/`,
+    `- **Category:** ${cat}`,
+    `- **Format:** ${fmt}`,
+    `- **Sitemap:** https://${host}/sitemap.xml`,
+    `- **Publisher:** My Health UnBox (https://myhealthunbox.com/)`,
+    `- **Editorial Policy:** https://myhealthunbox.com/editorial-policy/`,
+    `- **Medical Disclaimer:** https://myhealthunbox.com/medical-disclaimer/`,
+    '',
+  ].join('\n');
 }
 
 function buildSitemap(host, imageUrl, lastmod) {
@@ -1282,6 +1329,12 @@ export default function proxy(request) {
     }
     if (url.pathname === '/robots.txt') {
       return new Response(buildRobots(host), {
+        status: 200,
+        headers: { 'Content-Type': 'text/plain; charset=utf-8' },
+      });
+    }
+    if (url.pathname === '/llms.txt') {
+      return new Response(buildSubdomainLlms(host, site), {
         status: 200,
         headers: { 'Content-Type': 'text/plain; charset=utf-8' },
       });

@@ -74,6 +74,9 @@ export function collectHtmlPages(rootDir = process.cwd()) {
     'thyrafemme/index.html',
     'neuro-flush-protocol/index.html',
     'nervala/index.html',
+    'about/index.html',
+    'editorial-policy/index.html',
+    'contact/index.html',
     'blog/index.html',
   ];
   const subdomainsDir = path.join(rootDir, 'subdomains');
