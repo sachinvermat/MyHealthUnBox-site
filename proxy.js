@@ -944,6 +944,162 @@ export const SUBDOMAINS = {
       "summary": "GutGo42 (Gut Go Drops) is a 1 mL daily liquid digestive supplement combining green tea, L-glutamine, guarana, and maca, priced from $39 to $59 per bottle with a 365-day ClickBank guarantee."
     }
   },
+  'axavive.myhealthunbox.com': {
+    "slug": "axavive",
+    "rewritePath": "/subdomains/axavive/index.html",
+    "assetPrefix": "/images/axavive/",
+    "sitemapImage": "https://axavive.myhealthunbox.com/images/axavive/hero.webp",
+    "lastmod": "2026-12-24",
+    "catalog": {
+      "name": "Axavive",
+      "category": "Skin, Hair & Beauty",
+      "format": "Capsules",
+      "summary": "Axavive is a U.S.-made, plant-based skin-renewal capsule combining six botanicals—Bacopa monnieri, pine bark extract, Panax ginseng, astragaloside IV, Centella asiatica, and Cistanche deserticola—backed by a 90-day money-back guarantee."
+    }
+  },
+  'thyrafemme.myhealthunbox.com': {
+    "slug": "thyrafemme",
+    "rewritePath": "/subdomains/thyrafemme/index.html",
+    "assetPrefix": "/images/thyrafemme/",
+    "sitemapImage": "https://thyrafemme.myhealthunbox.com/images/thyrafemme/hero.png",
+    "lastmod": "2026-12-24",
+    "catalog": {
+      "name": "Thyrafemme",
+      "category": "Women's Health",
+      "format": "Capsules",
+      "summary": "Thyrafemme Balance is a vegan, stimulant-free 14-ingredient women's capsule supplement combining kelp iodine, L-tyrosine, selenium, zinc, B12, magnesium, trace minerals, cayenne, ashwagandha, and schisandra to support normal thyroid wellness, steady energy, and feminine vitality."
+    }
+  },
+  'neuro-flush-protocol.myhealthunbox.com': {
+    "slug": "neuro-flush-protocol",
+    "rewritePath": "/subdomains/neuro-flush-protocol/index.html",
+    "assetPrefix": "/images/neuro-flush-protocol/",
+    "sitemapImage": "https://neuro-flush-protocol.myhealthunbox.com/images/neuro-flush-protocol/hero.png",
+    "lastmod": "2026-12-24",
+    "catalog": {
+      "name": "Neuro Flush Protocol",
+      "category": "Brain & Memory Support",
+      "format": "Digital program",
+      "summary": "Neuro Flush Protocol is a $37 one-time digital audio wellness program using 9-minute daily headphone sessions and a sleep hygiene guide to support mental clarity, focus habits, and nighttime recovery, backed by a 365-day ClickBank refund guarantee."
+    }
+  },
+  'nervala.myhealthunbox.com': {
+    "slug": "nervala",
+    "rewritePath": "/subdomains/nervala/index.html",
+    "assetPrefix": "/images/nervala/",
+    "sitemapImage": "https://nervala.myhealthunbox.com/images/nervala/hero.webp",
+    "lastmod": "2026-12-24",
+    "catalog": {
+      "name": "Nervala",
+      "category": "General Wellness",
+      "format": "Capsules",
+      "summary": "Nervala by Barton Nutrition is a once-daily nerve comfort and antioxidant capsule combining 600 mg Alpha-Lipoic Acid and 75 mg Benfotiamine with zero proprietary blends."
+    }
+  },
+  'mindquell.myhealthunbox.com': {
+    "slug": "mindquell",
+    "rewritePath": "/subdomains/mindquell/index.html",
+    "assetPrefix": "/images/mindquell/",
+    "sitemapImage": "https://mindquell.myhealthunbox.com/images/mindquell/hero.webp",
+    "lastmod": "2026-12-24",
+    "catalog": {
+      "name": "MindQuell",
+      "category": "Brain & Memory Support",
+      "format": "Drops",
+      "summary": "MindQuell is a stimulant-free, plant-based liquid drop formula combining 9 botanicals—led by Bacopa monnieri, Ginkgo biloba, Lion's Mane, and pine bark extract—backed by a 365-day ClickBank refund policy, though missing pre-purchase Supplement Facts dosages."
+    }
+  },
+  'gorillaflow.myhealthunbox.com': {
+    "slug": "gorillaflow",
+    "rewritePath": "/subdomains/gorillaflow/index.html",
+    "assetPrefix": "/images/gorillaflow/",
+    "sitemapImage": "https://gorillaflow.myhealthunbox.com/images/gorillaflow/hero.png",
+    "lastmod": "2026-12-24",
+    "catalog": {
+      "name": "Gorilla Flow",
+      "category": "Men's Health",
+      "format": "Capsules",
+      "summary": "Gorilla Flow is a U.S.-manufactured men's prostate and urinary support capsule blending Prunus africana, pumpkin seed beta-sitosterol, saw palmetto, stinging nettle, boron, and lycopene, priced from $49 to $79 per bottle with a 90-day ClickBank refund guarantee."
+    }
+  },
+  'movewell-daily.myhealthunbox.com': {
+    "slug": "movewell-daily",
+    "rewritePath": "/subdomains/movewell-daily/index.html",
+    "assetPrefix": "/images/movewell-daily/",
+    "sitemapImage": "https://movewell-daily.myhealthunbox.com/images/movewell-daily/hero.avif",
+    "lastmod": "2026-12-24",
+    "catalog": {
+      "name": "MoveWell Daily",
+      "category": "Joint & Bone Support",
+      "format": "Capsules",
+      "summary": "MoveWell Daily is a stimulant-free, non-GMO capsule supplement combining glucosamine sulfate, turmeric, MSM, chondroitin sulfate, and black pepper extract to support joint comfort and mobility, backed by a 365-day ClickBank refund policy."
+    }
+  },
+  'volcaburn.myhealthunbox.com': {
+    "slug": "volcaburn",
+    "rewritePath": "/subdomains/volcaburn/index.html",
+    "assetPrefix": "/images/volcaburn/",
+    "sitemapImage": "https://volcaburn.myhealthunbox.com/images/volcaburn/hero.png",
+    "lastmod": "2026-12-24",
+    "catalog": {
+      "name": "VolcaBurn",
+      "category": "Weight Management",
+      "format": "Capsules",
+      "summary": "VolcaBurn is a direct-to-consumer U.S. weight-management capsule centered on UCP-1 thermogenesis, priced from $29 to $59 per bottle via ClickBank with a 180-day refund policy, though pre-purchase Supplement Facts transparency is limited."
+    }
+  },
+  'trimology.myhealthunbox.com': {
+    "slug": "trimology",
+    "rewritePath": "/subdomains/trimology/index.html",
+    "assetPrefix": "/images/trimology/",
+    "sitemapImage": "https://trimology.myhealthunbox.com/images/trimology/hero.png",
+    "lastmod": "2026-12-24",
+    "catalog": {
+      "name": "Trimology",
+      "category": "Weight Management",
+      "format": "Capsules",
+      "summary": "Trimology is a non-stimulant gut-metabolic capsule pairing potato resistant starch, chicory root, Clostridium butyricum, and stabilized Akkermansia, priced $49-$79/bottle with a 180-day guarantee."
+    }
+  },
+  'neurozoom.myhealthunbox.com': {
+    "slug": "neurozoom",
+    "rewritePath": "/subdomains/neurozoom/index.html",
+    "assetPrefix": "/images/neurozoom/",
+    "sitemapImage": "https://neurozoom.myhealthunbox.com/images/neurozoom/hero.webp",
+    "lastmod": "2026-12-24",
+    "catalog": {
+      "name": "NeuroZoom",
+      "category": "Brain & Memory Support",
+      "format": "Capsules",
+      "summary": "NeuroZoom is a 35-in-1 vegan, stimulant-free capsule supplement targeting memory, focus, and cognitive wellness, sold in one-time ClickBank bundles ($49-$79/bottle) with a 60-day return policy."
+    }
+  },
+  'endopump.myhealthunbox.com': {
+    "slug": "endopump",
+    "rewritePath": "/subdomains/endopump/index.html",
+    "assetPrefix": "/images/endopump/",
+    "sitemapImage": "https://endopump.myhealthunbox.com/images/endopump/hero.png",
+    "lastmod": "2026-12-24",
+    "catalog": {
+      "name": "EndoPump",
+      "category": "Men's Health",
+      "format": "Capsules",
+      "summary": "EndoPump is a non-prescription men's health capsule supplement by Pure Body Innovations combining 8 vitamins and botanicals—led by vitamin E, niacin, horny goat weed, tribulus, muira puama, damiana, ginkgo biloba, and oat straw—to support endothelial nitric oxide flow, stamina, and male vitality, backed by a 90-day money-back guarantee."
+    }
+  },
+  'pineal-pure.myhealthunbox.com': {
+    "slug": "pineal-pure",
+    "rewritePath": "/subdomains/pineal-pure/index.html",
+    "assetPrefix": "/images/pineal-pure/",
+    "sitemapImage": "https://pineal-pure.myhealthunbox.com/images/pineal-pure/hero.webp",
+    "lastmod": "2026-12-24",
+    "catalog": {
+      "name": "Pineal Pure",
+      "category": "Brain & Memory Support",
+      "format": "Drops",
+      "summary": "Pineal Pure is a stimulant-free, plant-based liquid drop supplement combining 9 botanical, mushroom, and microalgae extracts designed to support normal memory function and overall brain health, sold in $39–$59 bottles with a 365-day ClickBank refund guarantee."
+    }
+  },
 };
 
 function buildRobots(host) {
