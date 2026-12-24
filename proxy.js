@@ -1100,6 +1100,149 @@ export const SUBDOMAINS = {
       "summary": "Pineal Pure is a stimulant-free, plant-based liquid drop supplement combining 9 botanical, mushroom, and microalgae extracts designed to support normal memory function and overall brain health, sold in $39–$59 bottles with a 365-day ClickBank refund guarantee."
     }
   },
+  'femicore.myhealthunbox.com': {
+    "slug": "femicore",
+    "rewritePath": "/subdomains/femicore/index.html",
+    "assetPrefix": "/images/femicore/",
+    "sitemapImage": "https://femicore.myhealthunbox.com/images/femicore/hero.png",
+    "lastmod": "2026-12-24",
+    "catalog": {
+      "name": "FemiCore",
+      "category": "Women's Health",
+      "format": "Capsules",
+      "summary": "FemiCore is a one-capsule-daily women's urinary microbiome and bladder comfort supplement combining five Lactobacillus probiotic strains with mimosa pudica, bearberry, cranberry extract, and granular berberine ($49-$79/bottle via ClickBank)."
+    }
+  },
+  'primebiome.myhealthunbox.com': {
+    "slug": "primebiome",
+    "rewritePath": "/subdomains/primebiome/index.html",
+    "assetPrefix": "/images/primebiome/",
+    "sitemapImage": "https://primebiome.myhealthunbox.com/images/primebiome/hero.png",
+    "lastmod": "2026-12-24",
+    "catalog": {
+      "name": "PrimeBiome",
+      "category": "Gut Health",
+      "format": "Gummies",
+      "summary": "PrimeBiome is a stimulant-free daily probiotic gummy combining Bacillus coagulans, prebiotic inulin, babchi, and seven digestive and skin-supporting botanicals, sold via one-time ClickBank orders ($49–$79/bottle) with a 60-day refund guarantee."
+    }
+  },
+  'viriflow.myhealthunbox.com': {
+    "slug": "viriflow",
+    "rewritePath": "/subdomains/viriflow/index.html",
+    "assetPrefix": "/images/viriflow/",
+    "sitemapImage": "https://viriflow.myhealthunbox.com/images/viriflow/hero.png",
+    "lastmod": "2026-12-24",
+    "catalog": {
+      "name": "ViriFlow",
+      "category": "Men's Health",
+      "format": "Capsules",
+      "summary": "ViriFlow is a non-GMO, stimulant-free men's prostate and urinary health supplement pairing nine botanical and marine actives—including saw palmetto, pygeum africanum, pomegranate, shilajit, neem, and four seaweeds—sold via ClickBank with a 60-day money-back guarantee."
+    }
+  },
+  'prostadine.myhealthunbox.com': {
+    "slug": "prostadine",
+    "rewritePath": "/subdomains/prostadine/index.html",
+    "assetPrefix": "/images/prostadine/",
+    "sitemapImage": "https://prostadine.myhealthunbox.com/images/prostadine/hero.png",
+    "lastmod": "2026-12-24",
+    "catalog": {
+      "name": "Prostadine",
+      "category": "Men's Health",
+      "format": "Liquid drops",
+      "summary": "Prostadine is a 2 ml daily liquid dropper supplement combining nine marine algae, herbal extracts, and trace minerals—including saw palmetto, kelp, bladderwrack, pomegranate, shilajit, neem, and iodine—marketed for men's prostate and urinary wellness under a 60-day ClickBank refund policy."
+    }
+  },
+  'pronailcomplex.myhealthunbox.com': {
+    "slug": "pronailcomplex",
+    "rewritePath": "/subdomains/pronailcomplex/index.html",
+    "assetPrefix": "/images/pronailcomplex/",
+    "sitemapImage": "https://pronailcomplex.myhealthunbox.com/images/pronailcomplex/hero.png",
+    "lastmod": "2026-12-24",
+    "catalog": {
+      "name": "ProNail Complex",
+      "category": "Skin, Hair & Beauty",
+      "format": "Spray oil",
+      "summary": "Doctor-formulated 16-oil topical mist spray combining undecylenic acid, tea tree oil, clove bud oil, vitamin E, and botanical emollients to condition nails and support cleaner foot skin."
+    }
+  },
+  'synogut.myhealthunbox.com': {
+    "slug": "synogut",
+    "rewritePath": "/subdomains/synogut/index.html",
+    "assetPrefix": "/images/synogut/",
+    "sitemapImage": "https://synogut.myhealthunbox.com/images/synogut/hero.png",
+    "lastmod": "2026-12-24",
+    "catalog": {
+      "name": "SynoGut",
+      "category": "Gut Health",
+      "format": "Capsules",
+      "summary": "SynoGut is a daily gut-health capsule formula combining soluble and insoluble fibers, bentonite clay, botanicals, and Lactobacillus acidophilus, priced at $49 to $69 per bottle with a 60-day refund policy."
+    }
+  },
+  'moringa-reviews.myhealthunbox.com': {
+    "slug": "moringa-reviews",
+    "rewritePath": "/subdomains/moringa-reviews/index.html",
+    "assetPrefix": "/images/moringa-reviews/",
+    "sitemapImage": "https://moringa-reviews.myhealthunbox.com/images/moringa-reviews/hero.webp",
+    "lastmod": "2026-12-24",
+    "catalog": {
+      "name": "Moringa by Fernwyn",
+      "category": "General Wellness",
+      "format": "Capsules",
+      "summary": "Moringa by Fernwyn is a single-ingredient Moringa oleifera leaf capsule supplement sold via ClickBank ($49-$79/bottle) with one-time billing and a 60-day guarantee. While pure moringa leaf offers credible antioxidant and micronutrient value, buyers should weigh the missing public Supplement Facts dosage and exaggerated weight-loss claims."
+    }
+  },
+  'vertigenics.myhealthunbox.com': {
+    "slug": "vertigenics",
+    "rewritePath": "/subdomains/vertigenics/index.html",
+    "assetPrefix": "/images/vertigenics/",
+    "sitemapImage": "https://vertigenics.myhealthunbox.com/images/vertigenics/hero.png",
+    "lastmod": "2026-12-24",
+    "catalog": {
+      "name": "Vertigenics",
+      "category": "Brain & Memory Support",
+      "format": "Capsules",
+      "summary": "Vertigenics is a 10-ingredient brain, focus, and balance-support capsule formula combining zinc, chromium, alpha lipoic acid, berberine HCL, resveratrol, green tea leaf, milk thistle, cayenne fruit, Korean ginseng, and banana (banaba) leaf, sold online via ClickBank with a 60-day money-back guarantee."
+    }
+  },
+  'flush-factor-plus.myhealthunbox.com': {
+    "slug": "flush-factor-plus",
+    "rewritePath": "/subdomains/flush-factor-plus/index.html",
+    "assetPrefix": "/images/flush-factor-plus/",
+    "sitemapImage": "https://flush-factor-plus.myhealthunbox.com/images/flush-factor-plus/hero.png",
+    "lastmod": "2026-12-24",
+    "catalog": {
+      "name": "Flush Factor Plus",
+      "category": "Joint & Bone Support",
+      "format": "Capsules",
+      "summary": "Flush Factor Plus is a once-daily, stimulant-free, non-GMO dietary capsule formulated with six botanical and amino acid extracts to support healthy lower-extremity fluid regulation, vascular comfort, and everyday joint mobility."
+    }
+  },
+  'claritox-pro.myhealthunbox.com': {
+    "slug": "claritox-pro",
+    "rewritePath": "/subdomains/claritox-pro/index.html",
+    "assetPrefix": "/images/claritox-pro/",
+    "sitemapImage": "https://claritox-pro.myhealthunbox.com/images/claritox-pro/hero.png",
+    "lastmod": "2026-12-24",
+    "catalog": {
+      "name": "Claritox Pro",
+      "category": "Brain & Memory Support",
+      "format": "Capsules",
+      "summary": "Claritox Pro is a U.S.-made capsule supplement combining trace minerals (zinc and chromium) with seven botanicals—including berberine, green tea, resveratrol, milk thistle, cayenne, Korean ginseng, and banaba—designed to support brain clarity, metabolic steadiness, and everyday balance."
+    }
+  },
+  'synaptigen.myhealthunbox.com': {
+    "slug": "synaptigen",
+    "rewritePath": "/subdomains/synaptigen/index.html",
+    "assetPrefix": "/images/synaptigen/",
+    "sitemapImage": "https://synaptigen.myhealthunbox.com/images/synaptigen/hero.png",
+    "lastmod": "2026-12-24",
+    "catalog": {
+      "name": "Synaptigen",
+      "category": "Brain & Memory Support",
+      "format": "Chewable tablets",
+      "summary": "Synaptigen is a stimulant-free, chewable synbiotic supplement pairing three probiotic species, prebiotic inulin, tricalcium phosphate, strawberry, and peppermint extracts to support everyday digestive-to-brain wellness."
+    }
+  },
 };
 
 function buildRobots(host) {
