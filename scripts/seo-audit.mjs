@@ -77,6 +77,7 @@ export function collectHtmlPages(rootDir = process.cwd()) {
     'about/index.html',
     'editorial-policy/index.html',
     'contact/index.html',
+    'sitemap/index.html',
     'blog/index.html',
   ];
   const subdomainsDir = path.join(rootDir, 'subdomains');
@@ -161,11 +162,31 @@ export function auditPage(relPath, rootDir = process.cwd()) {
   } else {
     for (const block of jsonLds) {
       try {
-        JSON.parse(block[1]);
+        const parsed = JSON.parse(block[1]);
+        const stack = [parsed];
+        while (stack.length) {
+          const node = stack.pop();
+          if (!node || typeof node !== 'object') continue;
+          if (Array.isArray(node)) {
+            for (const item of node) stack.push(item);
+            continue;
+          }
+          const types = Array.isArray(node['@type']) ? node['@type'] : [node['@type']];
+          if (types.includes('Product') && !node.offers && !node.review && !node.aggregateRating) {
+            errors.push('Product JSON-LD missing offers, review, or aggregateRating (use Thing for Article.about)');
+          }
+          for (const val of Object.values(node)) {
+            if (val && typeof val === 'object') stack.push(val);
+          }
+        }
       } catch (err) {
         errors.push(`Invalid JSON-LD: ${err.message}`);
       }
     }
+  }
+
+  if (/^blog\/[^/]+\/index\.html$/i.test(relPath.replace(/\\/g, '/')) && /<div[^>]*id=["']relgrid["'][^>]*>\s*<\/div>/i.test(html)) {
+    errors.push('Blog post has empty #relgrid without static SSR cross-links');
   }
 
   const markupOnly = html

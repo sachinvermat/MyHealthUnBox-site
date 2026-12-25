@@ -134,6 +134,21 @@ function buildSsrPlistHtml(postsJsContent) {
   }
 }
 
+function buildSsrAllReviewsHtml(postsJsContent) {
+  const m = String(postsJsContent || '').match(/var\s+POSTS\s*=\s*(\[[\s\S]*?\]);/);
+  if (!m) return '';
+  try {
+    const posts = JSON.parse(m[1]);
+    if (!posts.length) return '';
+    const links = posts
+      .map((p) => `<li><a href="${escAttr(p.u)}">${escAttr(p.t)}</a><span>${escAttr(p.c || '')}</span></li>`)
+      .join('');
+    return `<div class="all-rev"><h3>Complete Supplement Review Archive (${posts.length})</h3><ul class="arc-grid">${links}</ul></div>`;
+  } catch {
+    return '';
+  }
+}
+
 export function injectHomepageRuntimeUpdates(indexHtml, productsJsContent, postsJsContent) {
   const formats = buildSyncedFormatsMap();
   const prodHash = crypto.createHash('sha1').update(productsJsContent).digest('hex').slice(0, 8);
@@ -158,6 +173,14 @@ export function injectHomepageRuntimeUpdates(indexHtml, productsJsContent, posts
     updated = updated.replace(
       /<!-- SSR:PLIST -->[\s\S]*?<!-- \/SSR:PLIST -->/,
       () => `<!-- SSR:PLIST -->${ssrPlist}<!-- /SSR:PLIST -->`
+    );
+  }
+
+  const ssrAllReviews = buildSsrAllReviewsHtml(postsJsContent);
+  if (ssrAllReviews && updated.includes('<!-- SSR:ALL_REVIEWS -->')) {
+    updated = updated.replace(
+      /<!-- SSR:ALL_REVIEWS -->[\s\S]*?<!-- \/SSR:ALL_REVIEWS -->/,
+      () => `<!-- SSR:ALL_REVIEWS -->${ssrAllReviews}<!-- /SSR:ALL_REVIEWS -->`
     );
   }
 
