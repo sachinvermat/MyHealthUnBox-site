@@ -1,6 +1,106 @@
 /* Latest posts shown on the homepage and blog page. Newest first. */
 var POSTS=[
  {
+  "t": "Phytomem Review 2026: Phytomem One Blend, Price & Verdict",
+  "u": "/blog/phytomem-review/",
+  "d": "2026-12-25",
+  "c": "Brain & Memory Support",
+  "ex": "Phytomem Review 2026: Independent U.S. analysis of Phytomem One, its 458 mg 10-ingredient blend, $49-$79 pricing, free eBooks, and 60-day guarantee.",
+  "img": "/images/phytomem-one/banner-img.png",
+  "rt": "17 min read",
+  "pu": "https://phytomem-one.myhealthunbox.com/"
+ },
+ {
+  "t": "Phytomem One Reviews 2026: Is It Good? Real Buyer Verdict",
+  "u": "/blog/phytomem-one-reviews-2026/",
+  "d": "2026-12-25",
+  "c": "Brain & Memory Support",
+  "ex": "Independent 2026 consumer verdict on Phytomem One weighing real buyer praise, common complaints, the 458 mg blend label, and $49-$79 ClickBank pricing.",
+  "img": "/images/phytomem-one/banner-img.png",
+  "rt": "17 min read",
+  "pu": "https://phytomem-one.myhealthunbox.com/"
+ },
+ {
+  "t": "Phytomem One Price & Discount (2026): $49-$79 Deal Guide",
+  "u": "/blog/phytomem-one-price-and-discount/",
+  "d": "2026-12-25",
+  "c": "Brain & Memory Support",
+  "ex": "Complete 2026 U.S. cost breakdown of Phytomem One ($49-$79/bottle), per-day math, free shipping thresholds, $200+ eBooks, and 60-day refund terms.",
+  "img": "/images/phytomem-one/banner-img.png",
+  "rt": "17 min read",
+  "pu": "https://phytomem-one.myhealthunbox.com/"
+ },
+ {
+  "t": "Phytomem One Ingredients List: 458 mg Formula Audit (2026)",
+  "u": "/blog/phytomem-one-ingredients-list/",
+  "d": "2026-12-25",
+  "c": "Brain & Memory Support",
+  "ex": "A forensic Phytomem One Ingredients List audit comparing all 10 blend actives and the 458 mg total against published human clinical doses in 2026.",
+  "img": "/images/phytomem-one/banner-img.png",
+  "rt": "17 min read",
+  "pu": "https://phytomem-one.myhealthunbox.com/"
+ },
+ {
+  "t": "Phytomem One Warnings & Safe Use (2026 U.S. Safety Guide)",
+  "u": "/blog/phytomem-one-warnings-and-side-effects/",
+  "d": "2026-12-25",
+  "c": "Brain & Memory Support",
+  "ex": "Medical safety breakdown of Phytomem One for U.S. adults: CYP450, glucose, blood pressure, xylitol GI cautions, DSHEA status, and pricing.",
+  "img": "/images/phytomem-one/banner-img.png",
+  "rt": "17 min read",
+  "pu": "https://phytomem-one.myhealthunbox.com/"
+ },
+ {
+  "t": "Buy Phytomem One Online: US Order Guide & Pricing (2026)",
+  "u": "/blog/buy-phytomem-one-online/",
+  "d": "2026-12-25",
+  "c": "Brain & Memory Support",
+  "ex": "Step-by-step US buyer guide to ordering Phytomem One online via ClickBank, qualifying for free shipping, avoiding fakes, and confirming zero auto-ship.",
+  "img": "/images/phytomem-one/banner-img.png",
+  "rt": "17 min read",
+  "pu": "https://phytomem-one.myhealthunbox.com/"
+ },
+ {
+  "t": "Phytomem Official & Authentic Check: 2026 US Buyer Guide",
+  "u": "/blog/phytomem-official-site-authentic-guide/",
+  "d": "2026-12-25",
+  "c": "Brain & Memory Support",
+  "ex": "Run a Phytomem Official & Authentic Check before buying: verify the ClickBank checkout, store absence, USDA NOP wording, and batch details.",
+  "img": "/images/phytomem-one/banner-img.png",
+  "rt": "17 min read",
+  "pu": "https://phytomem-one.myhealthunbox.com/"
+ },
+ {
+  "t": "Phytomem One Memory & Focus Support: 2026 Science Review",
+  "u": "/blog/phytomem-one-memory-focus-support/",
+  "d": "2026-12-25",
+  "c": "Brain & Memory Support",
+  "ex": "A 2026 mechanism audit of Phytomem One separating brain-insulin and microplastic science from 458 mg blend hype, plus $49-$79 US pricing.",
+  "img": "/images/phytomem-one/banner-img.png",
+  "rt": "17 min read",
+  "pu": "https://phytomem-one.myhealthunbox.com/"
+ },
+ {
+  "t": "Phytomem One Best Memory Guide (2026): Cost & Stack Review",
+  "u": "/blog/phytomem-one-best-memory-supplement/",
+  "d": "2026-12-25",
+  "c": "Brain & Memory Support",
+  "ex": "U.S. buyer comparison stacking Phytomem One ($49-$79/bottle) against standalone Saffron, Berberine, Citicoline, and Bacopa on cost, dose & convenience.",
+  "img": "/images/phytomem-one/banner-img.png",
+  "rt": "17 min read",
+  "pu": "https://phytomem-one.myhealthunbox.com/"
+ },
+ {
+  "t": "PhytomemOne Results & Refund Guide: 14-90 Day Plan (2026)",
+  "u": "/blog/phytomemone-fast-results-guide/",
+  "d": "2026-12-25",
+  "c": "Brain & Memory Support",
+  "ex": "2026 PhytomemOne Results & Refund Guide: realistic 14-90 day timelines, bonus routine pairing, $49-$79 tiers, and step-by-step 60-day ClickBank returns.",
+  "img": "/images/phytomem-one/banner-img.png",
+  "rt": "17 min read",
+  "pu": "https://phytomem-one.myhealthunbox.com/"
+ },
+ {
   "t": "ElectroSlim Review 2026: Ingredients, Safety & Real Value",
   "u": "/blog/electroslim-review/",
   "d": "2026-12-22",
