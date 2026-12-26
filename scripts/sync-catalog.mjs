@@ -149,6 +149,103 @@ function buildSsrAllReviewsHtml(postsJsContent) {
   }
 }
 
+function buildSsrAllSubdomainsHtml(productsJsContent) {
+  const m = String(productsJsContent || '').match(/var\s+P\s*=\s*(\[[\s\S]*?\]);/);
+  if (!m) return '';
+  try {
+    const prods = JSON.parse(m[1]).sort((a, b) => String(a.n || '').localeCompare(String(b.n || '')));
+    if (!prods.length) return '';
+    const links = prods
+      .map((p) => {
+        const href = escAttr(p.o || p.a || '#');
+        return `<li><a href="${href}">${escAttr(p.n)} Official Guide</a><span>${escAttr(p.c || 'Supplement')}</span></li>`;
+      })
+      .join('');
+    return `<div class="all-rev sub-arc"><h3>All Official Subdomain Supplement Guides (${prods.length})</h3><ul class="arc-grid">${links}</ul></div>`;
+  } catch {
+    return '';
+  }
+}
+
+export function buildHtmlSitemapHtml({ productsJsContent = '', postsJsContent = '', sitemapXmlContent = '' } = {}) {
+  const prodsMatch = String(productsJsContent || '').match(/var\s+P\s*=\s*(\[[\s\S]*?\]);/);
+  const postsMatch = String(postsJsContent || '').match(/var\s+POSTS\s*=\s*(\[[\s\S]*?\]);/);
+  const prods = prodsMatch ? JSON.parse(prodsMatch[1]).sort((a, b) => String(a.n || '').localeCompare(String(b.n || ''))) : [];
+  const posts = postsMatch ? JSON.parse(postsMatch[1]) : [];
+  const allLocs = [...String(sitemapXmlContent || '').matchAll(/<loc>(.*?)<\/loc>/g)].map((m) => m[1]);
+  const productPages = allLocs.filter((u) => {
+    const rel = u.replace('https://myhealthunbox.com', '');
+    return (
+      rel !== '/' &&
+      rel !== '/blog/' &&
+      rel !== '/sitemap/' &&
+      !rel.startsWith('/blog/') &&
+      !['/about/', '/editorial-policy/', '/contact/', '/privacy-policy/', '/terms-and-conditions/', '/affiliate-disclosure/', '/medical-disclaimer/'].includes(rel)
+    );
+  });
+
+  const groupedPosts = new Map();
+  for (const p of posts) {
+    const cat = p.c || 'Supplement Reviews';
+    if (!groupedPosts.has(cat)) groupedPosts.set(cat, []);
+    groupedPosts.get(cat).push(p);
+  }
+  const categorySectionsHtml = [...groupedPosts.entries()]
+    .map(([cat, list]) => {
+      const items = list
+        .map((p) => `<li><a href="${escAttr(p.u)}">${escAttr(p.t)}</a> <small>(${escAttr(p.d || '2026')})</small></li>`)
+        .join('');
+      return `<section class="cat-blk"><h3>${escAttr(cat)} (${list.length})</h3><ul>${items}</ul></section>`;
+    })
+    .join('');
+
+  const groupedSubs = new Map();
+  for (const p of prods) {
+    const cat = p.c || 'Dietary Supplements';
+    if (!groupedSubs.has(cat)) groupedSubs.set(cat, []);
+    groupedSubs.get(cat).push(p);
+  }
+  const subSectionsHtml = [...groupedSubs.entries()]
+    .map(([cat, list]) => {
+      const items = list
+        .map((p) => `<li><a href="${escAttr(p.o || '#')}">${escAttr(p.n)} Official Guide</a></li>`)
+        .join('');
+      return `<section class="cat-blk"><h3>${escAttr(cat)} (${list.length})</h3><ul>${items}</ul></section>`;
+    })
+    .join('');
+
+  const productLinksHtml = productPages
+    .map((u) => {
+      const rel = u.replace('https://myhealthunbox.com', '');
+      const label = rel.replace(/^\/|\/$/g, '').replace(/-/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase());
+      return `<li><a href="${escAttr(rel)}">${escAttr(label)}</a></li>`;
+    })
+    .join('');
+
+  const jsonLd = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'CollectionPage',
+        '@id': 'https://myhealthunbox.com/sitemap/#webpage',
+        url: 'https://myhealthunbox.com/sitemap/',
+        name: 'HTML Sitemap & All Supplement Reviews | My Health UnBox',
+        description: `Complete HTML sitemap indexing all ${prods.length} subdomain guides, ${posts.length} independent U.S. dietary supplement reviews, and editorial trust pages on My Health UnBox.`,
+        inLanguage: 'en-US',
+      },
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://myhealthunbox.com/' },
+          { '@type': 'ListItem', position: 2, name: 'HTML Sitemap', item: 'https://myhealthunbox.com/sitemap/' },
+        ],
+      },
+    ],
+  };
+
+  return `<!DOCTYPE html><html lang="en-US"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>HTML Sitemap &amp; All Supplement Reviews | My Health UnBox</title><meta name="description" content="Complete HTML sitemap for My Health UnBox indexing all ${prods.length} official subdomain supplement guides, ${posts.length} U.S. reviews, and editorial trust pages."><link rel="canonical" href="https://myhealthunbox.com/sitemap/"><meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1"><meta http-equiv="content-language" content="en-US"><meta name="geo.region" content="US"><meta name="keywords" content="My Health UnBox sitemap, supplement reviews index, dietary supplement directory USA"><meta name="google-site-verification" content="qBXmLiLXv8-A5f5hbgouGC6WBsLuP1f0eAFKcCSyJIY" /><meta name="msvalidate.01" content="6D6A891F887D53DB68F32560903CAC0C" /><link rel="icon" href="/favicon.ico" sizes="any"><link rel="alternate" hreflang="en-US" href="https://myhealthunbox.com/sitemap/"><link rel="alternate" hreflang="x-default" href="https://myhealthunbox.com/sitemap/"><meta property="og:type" content="website"><meta property="og:locale" content="en_US"><meta property="og:site_name" content="My Health UnBox"><meta property="og:title" content="HTML Sitemap &amp; All Supplement Reviews | My Health UnBox"><meta property="og:description" content="Complete HTML sitemap indexing all ${prods.length} subdomain supplement guides and ${posts.length} independent U.S. reviews on My Health UnBox."><meta property="og:url" content="https://myhealthunbox.com/sitemap/"><meta property="og:image" content="https://myhealthunbox.com/images/og-image.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="HTML Sitemap &amp; All Supplement Reviews | My Health UnBox"><meta name="twitter:description" content="Complete HTML sitemap indexing all ${prods.length} subdomain guides and ${posts.length} U.S. supplement reviews."><script type="application/ld+json">${JSON.stringify(jsonLd)}</script><style>*{box-sizing:border-box}body{margin:0;font:16px/1.65 system-ui,Arial,sans-serif;color:#17231E;background:#F7F7F1}header{background:#1E6B47;padding:10px 20px;display:flex;justify-content:space-between;align-items:center}header a.lg{display:inline-block;background:#F7F7F1;border-radius:10px;padding:3px 10px}header img{height:48px;display:block}header nav a{color:#fff;margin-left:18px;text-decoration:none;font-weight:600;font-size:15px}main{max-width:1040px;margin:0 auto;padding:30px 20px 60px}h1{font:700 34px Georgia,serif;color:#1E6B47;margin:8px 0 10px}h2{font:700 24px Georgia,serif;color:#102C27;margin:32px 0 14px;border-bottom:2px solid #dfe5dc;padding-bottom:6px}h3{font:700 18px Georgia,serif;color:#1E6B47;margin:0 0 10px}.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}@media(max-width:720px){.grid2{grid-template-columns:1fr}}.cat-blk{background:#fff;border:1px solid #dfe5dc;border-radius:14px;padding:16px 20px}ul{margin:0;padding-left:18px}li{margin:5px 0}a{color:#1E6B47;font-weight:600;text-decoration:none}a:hover{text-decoration:underline}small{color:#6b786f;font-weight:400}.pill-list{display:grid;grid-template-columns:repeat(3,1fr);gap:8px 18px;list-style:none;padding:16px 20px;background:#fff;border:1px solid #dfe5dc;border-radius:14px}@media(max-width:720px){.pill-list{grid-template-columns:repeat(2,1fr)}}@media(max-width:480px){.pill-list{grid-template-columns:1fr}}footer{background:#102C27;color:#cfd8d2;padding:22px 20px;font-size:14px;text-align:center}footer a{color:#D5B77A}</style></head><body><header><a class="lg" href="/"><img src="/images/logo.png" width="83" height="48" alt="My Health UnBox"></a><nav aria-label="Main"><a href="/">Home</a><a href="/blog/">Blog</a><a href="/editorial-policy/">Editorial Policy</a><a href="/#products">Catalog</a></nav></header><main><nav aria-label="Breadcrumb" style="font-size:14px"><a href="/">Home</a> / HTML Sitemap</nav><h1>HTML Sitemap &amp; Complete Review Directory</h1><p>Direct crawlable index of all ${prods.length} official subdomain guides, ${posts.length} U.S. dietary supplement reviews, ${productPages.length} product overview pages, and editorial trust pages on My Health UnBox. XML feed: <a href="/sitemap.xml">sitemap.xml</a>.</p><h2>Core &amp; Editorial Trust Pages</h2><ul class="pill-list"><li><a href="/">Home &amp; Catalog</a></li><li><a href="/blog/">Blog Reviews Index</a></li><li><a href="/about/">About Us</a></li><li><a href="/editorial-policy/">Editorial Policy</a></li><li><a href="/contact/">Contact Desk</a></li><li><a href="/privacy-policy/">Privacy Policy</a></li><li><a href="/terms-and-conditions/">Terms &amp; Conditions</a></li><li><a href="/affiliate-disclosure/">Affiliate Disclosure</a></li><li><a href="/medical-disclaimer/">Medical Disclaimer</a></li></ul><h2>All ${prods.length} Official Subdomain Guides by Category</h2><div class="grid2">${subSectionsHtml}</div><h2>All ${posts.length} Supplement Reviews by Category</h2><div class="grid2">${categorySectionsHtml}</div><h2>Product Overview Guides (${productPages.length})</h2><ul class="pill-list">${productLinksHtml}</ul></main><footer><a href="/about/">About Us</a> &middot; <a href="/editorial-policy/">Editorial Policy</a> &middot; <a href="/contact/">Contact</a> &middot; <a href="/privacy-policy/">Privacy Policy</a> &middot; <a href="/terms-and-conditions/">Terms &amp; Conditions</a> &middot; <a href="/affiliate-disclosure/">Affiliate Disclosure</a> &middot; <a href="/medical-disclaimer/">Medical Disclaimer</a> &middot; <a href="/sitemap/">HTML Sitemap</a><br>&copy; 2026 My Health UnBox</footer></body></html>\n`;
+}
+
 export function injectHomepageRuntimeUpdates(indexHtml, productsJsContent, postsJsContent) {
   const formats = buildSyncedFormatsMap();
   const prodHash = crypto.createHash('sha1').update(productsJsContent).digest('hex').slice(0, 8);
@@ -181,6 +278,14 @@ export function injectHomepageRuntimeUpdates(indexHtml, productsJsContent, posts
     updated = updated.replace(
       /<!-- SSR:ALL_REVIEWS -->[\s\S]*?<!-- \/SSR:ALL_REVIEWS -->/,
       () => `<!-- SSR:ALL_REVIEWS -->${ssrAllReviews}<!-- /SSR:ALL_REVIEWS -->`
+    );
+  }
+
+  const ssrAllSubdomains = buildSsrAllSubdomainsHtml(productsJsContent);
+  if (ssrAllSubdomains && updated.includes('<!-- SSR:ALL_SUBDOMAINS -->')) {
+    updated = updated.replace(
+      /<!-- SSR:ALL_SUBDOMAINS -->[\s\S]*?<!-- \/SSR:ALL_SUBDOMAINS -->/,
+      () => `<!-- SSR:ALL_SUBDOMAINS -->${ssrAllSubdomains}<!-- /SSR:ALL_SUBDOMAINS -->`
     );
   }
 
@@ -271,6 +376,16 @@ export function syncCatalog({ rootDir = process.cwd(), writeRepo = true } = {}) 
       const nextIndex = injectHomepageRuntimeUpdates(prevIndex, productsJs, postsJs);
       if (nextIndex !== prevIndex) {
         fs.writeFileSync(indexPath, nextIndex, 'utf8');
+      }
+      const sitemapXmlPath = path.join(rootDir, 'sitemap.xml');
+      const sitemapXmlContent = fs.existsSync(sitemapXmlPath) ? fs.readFileSync(sitemapXmlPath, 'utf8') : '';
+      const sitemapHtml = buildHtmlSitemapHtml({ productsJsContent: productsJs, postsJsContent: postsJs, sitemapXmlContent });
+      const sitemapDir = path.join(rootDir, 'sitemap');
+      fs.mkdirSync(sitemapDir, { recursive: true });
+      const sitemapHtmlPath = path.join(sitemapDir, 'index.html');
+      const prevSitemapHtml = fs.existsSync(sitemapHtmlPath) ? fs.readFileSync(sitemapHtmlPath, 'utf8') : '';
+      if (sitemapHtml !== prevSitemapHtml) {
+        fs.writeFileSync(sitemapHtmlPath, sitemapHtml, 'utf8');
       }
     }
   }

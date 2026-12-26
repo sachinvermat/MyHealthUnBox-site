@@ -8,7 +8,8 @@ var POSTS=[
   "ex": "Phytomem Review 2026: Independent U.S. analysis of Phytomem One, its 458 mg 10-ingredient blend, $49-$79 pricing, free eBooks, and 60-day guarantee.",
   "img": "/images/phytomem-one/banner-img.png",
   "rt": "17 min read",
-  "pu": "https://phytomem-one.myhealthunbox.com/"
+  "pu": "https://phytomem-one.myhealthunbox.com/",
+  "su": "https://phytomem-one.myhealthunbox.com/"
  },
  {
   "t": "Phytomem One Reviews 2026: Is It Good? Real Buyer Verdict",
@@ -18,7 +19,8 @@ var POSTS=[
   "ex": "Independent 2026 consumer verdict on Phytomem One weighing real buyer praise, common complaints, the 458 mg blend label, and $49-$79 ClickBank pricing.",
   "img": "/images/phytomem-one/banner-img.png",
   "rt": "17 min read",
-  "pu": "https://phytomem-one.myhealthunbox.com/"
+  "pu": "https://phytomem-one.myhealthunbox.com/",
+  "su": "https://phytomem-one.myhealthunbox.com/"
  },
  {
   "t": "Phytomem One Price & Discount (2026): $49-$79 Deal Guide",
@@ -28,7 +30,8 @@ var POSTS=[
   "ex": "Complete 2026 U.S. cost breakdown of Phytomem One ($49-$79/bottle), per-day math, free shipping thresholds, $200+ eBooks, and 60-day refund terms.",
   "img": "/images/phytomem-one/banner-img.png",
   "rt": "17 min read",
-  "pu": "https://phytomem-one.myhealthunbox.com/"
+  "pu": "https://phytomem-one.myhealthunbox.com/",
+  "su": "https://phytomem-one.myhealthunbox.com/"
  },
  {
   "t": "Phytomem One Ingredients List: 458 mg Formula Audit (2026)",
@@ -38,7 +41,8 @@ var POSTS=[
   "ex": "A forensic Phytomem One Ingredients List audit comparing all 10 blend actives and the 458 mg total against published human clinical doses in 2026.",
   "img": "/images/phytomem-one/banner-img.png",
   "rt": "17 min read",
-  "pu": "https://phytomem-one.myhealthunbox.com/"
+  "pu": "https://phytomem-one.myhealthunbox.com/",
+  "su": "https://phytomem-one.myhealthunbox.com/"
  },
  {
   "t": "Phytomem One Warnings & Safe Use (2026 U.S. Safety Guide)",
@@ -48,7 +52,8 @@ var POSTS=[
   "ex": "Medical safety breakdown of Phytomem One for U.S. adults: CYP450, glucose, blood pressure, xylitol GI cautions, DSHEA status, and pricing.",
   "img": "/images/phytomem-one/banner-img.png",
   "rt": "17 min read",
-  "pu": "https://phytomem-one.myhealthunbox.com/"
+  "pu": "https://phytomem-one.myhealthunbox.com/",
+  "su": "https://phytomem-one.myhealthunbox.com/"
  },
  {
   "t": "Buy Phytomem One Online: US Order Guide & Pricing (2026)",
@@ -58,7 +63,8 @@ var POSTS=[
   "ex": "Step-by-step US buyer guide to ordering Phytomem One online via ClickBank, qualifying for free shipping, avoiding fakes, and confirming zero auto-ship.",
   "img": "/images/phytomem-one/banner-img.png",
   "rt": "17 min read",
-  "pu": "https://phytomem-one.myhealthunbox.com/"
+  "pu": "https://phytomem-one.myhealthunbox.com/",
+  "su": "https://phytomem-one.myhealthunbox.com/"
  },
  {
   "t": "Phytomem Official & Authentic Check: 2026 US Buyer Guide",
@@ -68,7 +74,8 @@ var POSTS=[
   "ex": "Run a Phytomem Official & Authentic Check before buying: verify the ClickBank checkout, store absence, USDA NOP wording, and batch details.",
   "img": "/images/phytomem-one/banner-img.png",
   "rt": "17 min read",
-  "pu": "https://phytomem-one.myhealthunbox.com/"
+  "pu": "https://phytomem-one.myhealthunbox.com/",
+  "su": "https://phytomem-one.myhealthunbox.com/"
  },
  {
   "t": "Phytomem One Memory & Focus Support: 2026 Science Review",
@@ -78,7 +85,8 @@ var POSTS=[
   "ex": "A 2026 mechanism audit of Phytomem One separating brain-insulin and microplastic science from 458 mg blend hype, plus $49-$79 US pricing.",
   "img": "/images/phytomem-one/banner-img.png",
   "rt": "17 min read",
-  "pu": "https://phytomem-one.myhealthunbox.com/"
+  "pu": "https://phytomem-one.myhealthunbox.com/",
+  "su": "https://phytomem-one.myhealthunbox.com/"
  },
  {
   "t": "Phytomem One Best Memory Guide (2026): Cost & Stack Review",
@@ -88,7 +96,8 @@ var POSTS=[
   "ex": "U.S. buyer comparison stacking Phytomem One ($49-$79/bottle) against standalone Saffron, Berberine, Citicoline, and Bacopa on cost, dose & convenience.",
   "img": "/images/phytomem-one/banner-img.png",
   "rt": "17 min read",
-  "pu": "https://phytomem-one.myhealthunbox.com/"
+  "pu": "https://phytomem-one.myhealthunbox.com/",
+  "su": "https://phytomem-one.myhealthunbox.com/"
  },
  {
   "t": "PhytomemOne Results & Refund Guide: 14-90 Day Plan (2026)",
@@ -98,7 +107,8 @@ var POSTS=[
   "ex": "2026 PhytomemOne Results & Refund Guide: realistic 14-90 day timelines, bonus routine pairing, $49-$79 tiers, and step-by-step 60-day ClickBank returns.",
   "img": "/images/phytomem-one/banner-img.png",
   "rt": "17 min read",
-  "pu": "https://phytomem-one.myhealthunbox.com/"
+  "pu": "https://phytomem-one.myhealthunbox.com/",
+  "su": "https://phytomem-one.myhealthunbox.com/"
  },
  {
   "t": "ElectroSlim Review 2026: Ingredients, Safety & Real Value",
@@ -118,7 +128,8 @@ var POSTS=[
   "ex": "Evidence-based Axavive review analyzing its six-botanical formula, axon skin-renewal claims, $49-$79/bottle pricing, safety profile, and 90-day refund.",
   "img": "/images/axavive/hero.webp",
   "rt": "17 min read",
-  "pu": "/axavive/"
+  "pu": "/axavive/",
+  "su": "https://axavive.myhealthunbox.com/"
  },
  {
   "t": "Thyrafemme Review 2026: Thyroid Blend, Pros, Cons & Cost",
@@ -128,7 +139,8 @@ var POSTS=[
   "ex": "Consumer analysis of Thyrafemme Balance capsules: 14-ingredient thyroid blend, label transparency, safety cautions, $49-$79 pricing, and 60-day guarantee.",
   "img": "/images/thyrafemme/hero.png",
   "rt": "17 min read",
-  "pu": "/thyrafemme/"
+  "pu": "/thyrafemme/",
+  "su": "https://thyrafemme.myhealthunbox.com/"
  },
  {
   "t": "Neuro Flush Protocol Review 2026: Real Science or Hype?",
@@ -138,7 +150,8 @@ var POSTS=[
   "ex": "An independent 2026 review of Neuro Flush Protocol covering its 9-minute sound frequency routine, Sleep Cheat Sheet bonus, $37 pricing, and safety.",
   "img": "/images/neuro-flush-protocol/hero.png",
   "rt": "17 min read",
-  "pu": "/neuro-flush-protocol/"
+  "pu": "/neuro-flush-protocol/",
+  "su": "https://neuro-flush-protocol.myhealthunbox.com/"
  },
  {
   "t": "Nervala Review (2026): Honest Dose, Side Effects & Cost",
@@ -148,7 +161,8 @@ var POSTS=[
   "ex": "An evidence-based 2026 review of Nervala by Barton Nutrition: 600mg ALA and 75mg Benfotiamine dosing, safety limits, $31.50-$67 pricing, and guarantee terms.",
   "img": "/images/nervala/hero.webp",
   "rt": "17 min read",
-  "pu": "/nervala/"
+  "pu": "/nervala/",
+  "su": "https://nervala.myhealthunbox.com/"
  },
  {
   "t": "Nerve Armor Review 2026: Ingredients, Safety & Real Value",
@@ -158,7 +172,8 @@ var POSTS=[
   "ex": "Consumer review of Nerve Armor capsules: PEA, ALA, and benfotiamine dosing, microglia claims, medication cautions, $39-$59 packs, and 60-day refund.",
   "img": "/images/nerve-armor/hero.png",
   "rt": "17 min read",
-  "pu": "/nerve-armor/"
+  "pu": "/nerve-armor/",
+  "su": "https://nerve-armor.myhealthunbox.com/"
  },
  {
   "t": "Pulmo-Balance Review (2026): Lung Support, Price & Truth",
@@ -168,7 +183,8 @@ var POSTS=[
   "ex": "An objective review of Pulmo-Balance lung capsules: mullein, tiger milk mushroom, quercetin, label transparency, $49-$79 pricing, and 90-day guarantee.",
   "img": "/images/pulmo-balance/hero.png",
   "rt": "17 min read",
-  "pu": "/pulmo-balance/"
+  "pu": "/pulmo-balance/",
+  "su": "https://pulmo-balance.myhealthunbox.com/"
  },
  {
   "t": "Fluxactive Complete Review 2026: Ingredients, Price & Safety",
@@ -178,7 +194,8 @@ var POSTS=[
   "ex": "Honest 2026 consumer review of Fluxactive Complete: 14-herb prostate formula, NIH ingredient context, safety cautions, $49-$79 pricing, and 60-day guarantee.",
   "img": "/images/fluxactive/hero.png",
   "rt": "17 min read",
-  "pu": "/fluxactive/"
+  "pu": "/fluxactive/",
+  "su": "https://fluxactive.myhealthunbox.com/"
  },
  {
   "t": "Okinawa Flat Belly Tonic Review 2026: Ingredients & Truth",
@@ -188,7 +205,8 @@ var POSTS=[
   "ex": "Editorial review of Okinawa Flat Belly Tonic powder: polyphenol and EGCG label analysis, safety cautions, $39-$69 pricing, and 90-day refund terms.",
   "img": "/images/okinawa-flat-belly-tonic/hero.png",
   "rt": "17 min read",
-  "pu": "/okinawa-flat-belly-tonic/"
+  "pu": "/okinawa-flat-belly-tonic/",
+  "su": "https://okinawa-flat-belly-tonic.myhealthunbox.com/"
  },
  {
   "t": "Modern Day Sexual Man Review: Is Eric Von Sydow Worth $47?",
@@ -198,7 +216,8 @@ var POSTS=[
   "ex": "An independent review of Modern Day Sexual Man by Eric Von Sydow: core modules, $47 promo pricing, optional upsells, medical cautions, and 60-day refund.",
   "img": "/images/moderndaysexualman/hero.png",
   "rt": "17 min read",
-  "pu": "/moderndaysexualman/"
+  "pu": "/moderndaysexualman/",
+  "su": "https://moderndaysexualman.myhealthunbox.com/"
  },
  {
   "t": "Whispeara Review 2026: Ingredients, Side Effects & Cost",
@@ -208,7 +227,8 @@ var POSTS=[
   "ex": "An independent review of Whispeara oral hearing support spray covering its core ingredients, safety limits, $49-$79 pricing, and 90-day refund policy.",
   "img": "/images/whispeara/hero.png",
   "rt": "17 min read",
-  "pu": "/whispeara/"
+  "pu": "/whispeara/",
+  "su": "https://whispeara.myhealthunbox.com/"
  },
  {
   "t": "SugarMute Review 2026: Ingredients, Side Effects & Cost",
@@ -218,7 +238,8 @@ var POSTS=[
   "ex": "Evidence-based review of SugarMute blood sugar capsules, analyzing its disclosed plant and probiotic actives, $49-$79 pricing, and 90-day refund.",
   "img": "/images/sugarmute/hero.jpg",
   "rt": "17 min read",
-  "pu": "/sugarmute/"
+  "pu": "/sugarmute/",
+  "su": "https://sugarmute.myhealthunbox.com/"
  },
  {
   "t": "GlycoMute Review 2026: Ingredients, Side Effects & Cost",
@@ -228,7 +249,8 @@ var POSTS=[
   "ex": "An evidence-based U.S. review of GlycoMute capsules: 8 disclosed actives, label transparency gaps, medication risks, $49-$79 pricing, and 90-day refund.",
   "img": "/images/glycomute/hero.png",
   "rt": "17 min read",
-  "pu": "/glycomute/"
+  "pu": "/glycomute/",
+  "su": "https://glycomute.myhealthunbox.com/"
  },
  {
   "t": "Synevra UltraLift Review: Ingredients, Cost & Real Verdict",
@@ -238,7 +260,8 @@ var POSTS=[
   "ex": "An evidence-based Synevra UltraLift review examining SYN-AKE peptide, Vitamin C, VitaLock nutrients, $158-$294 bundles, complaints, and 60-day refund terms.",
   "img": "/images/synevra-ultralift/hero.png",
   "rt": "17 min read",
-  "pu": "/synevra-ultralift/"
+  "pu": "/synevra-ultralift/",
+  "su": "https://synevra-ultralift.myhealthunbox.com/"
  },
  {
   "t": "AquaBurn Review 2026: Ingredients, Side Effects & Real Value",
@@ -248,7 +271,8 @@ var POSTS=[
   "ex": "A deep-dive AquaBurn review examining its thermogenic and detox blend, ingredient evidence, safety cautions, $39-$79/bottle pricing, and 180-day guarantee.",
   "img": "/images/aquaburn/hero.png",
   "rt": "17 min read",
-  "pu": "/aquaburn/"
+  "pu": "/aquaburn/",
+  "su": "https://aquaburn.myhealthunbox.com/"
  },
  {
   "t": "CogniSurge Review 2026: Memory Formula, Cost & Safety Facts",
@@ -258,7 +282,8 @@ var POSTS=[
   "ex": "Evidence-based CogniSurge review covering its five disclosed brain-support botanicals, label transparency gaps, $98-$174 pricing, and 365-day refund.",
   "img": "/images/cognisurge/pack6.avif",
   "rt": "17 min read",
-  "pu": "/cognisurge/"
+  "pu": "/cognisurge/",
+  "su": "https://cognisurge.myhealthunbox.com/"
  },
  {
   "t": "JointGlide Review 2026: Ingredients, MMP Science & Cost",
@@ -268,7 +293,8 @@ var POSTS=[
   "ex": "An objective 2026 review of JointGlide covering its 10-ingredient label, MMP cartilage theory, clinical dosing context, $49-$69 pricing, and 60-day refund.",
   "img": "/images/jointglide/hero.png",
   "rt": "17 min read",
-  "pu": "/jointglide/"
+  "pu": "/jointglide/",
+  "su": "https://jointglide.myhealthunbox.com/"
  },
  {
   "t": "NerveSooth Review 2026: Ingredients, Safety, Pros & Cons",
@@ -278,7 +304,8 @@ var POSTS=[
   "ex": "Independent consumer review of NerveSooth capsules: five botanical extracts, vitamin support, safety cautions, pricing tiers, and 60-day refund terms.",
   "img": "/images/nervesooth/hero.png",
   "rt": "17 min read",
-  "pu": "/nervesooth/"
+  "pu": "/nervesooth/",
+  "su": "https://nervesooth.myhealthunbox.com/"
  },
  {
   "t": "GutVita Review 2026: Real Ingredients, Side Effects & Cost",
@@ -288,7 +315,8 @@ var POSTS=[
   "ex": "Evidence-focused GutVita review covering soluble fibers, aloe vera, bentonite clay, and 4 probiotic strains, plus $49-$79 bottle pricing and 60-day refund terms.",
   "img": "/images/gutvita/hero.png",
   "rt": "17 min read",
-  "pu": "/gutvita/"
+  "pu": "/gutvita/",
+  "su": "https://gutvita.myhealthunbox.com/"
  },
  {
   "t": "TControl24 Honest Review: Does TC24 Support Prostate Health?",
@@ -298,7 +326,8 @@ var POSTS=[
   "ex": "Independent editorial review of TControl24 prostate capsules: ingredient evidence, safety cautions, $49-$69 bundle pricing, bonuses, and 60-day refund terms.",
   "img": "/images/tcontrol24/hero.webp",
   "rt": "17 min read",
-  "pu": "/tcontrol24/"
+  "pu": "/tcontrol24/",
+  "su": "https://tcontrol24.myhealthunbox.com/"
  },
  {
   "t": "MemoryFuel Review 2026: Ingredients, Safety, Price & Verdict",
@@ -308,7 +337,8 @@ var POSTS=[
   "ex": "Independent consumer review of MemoryFuel: creatine, choline, magnesium, B12, and D3 evidence, label gaps, $49-$69 pricing, and 90-day guarantee.",
   "img": "/images/memoryfuel/pack6.avif",
   "rt": "17 min read",
-  "pu": "/memoryfuel/"
+  "pu": "/memoryfuel/",
+  "su": "https://memoryfuel.myhealthunbox.com/"
  },
  {
   "t": "Collagen Refresh Review: Ingredients, Pros, Cons & Cost",
@@ -318,7 +348,8 @@ var POSTS=[
   "ex": "Evidence-based review of WellMe Collagen Refresh powder: 8 active ingredients, pricing tiers ($33–$59/jar), safety caveats, and 180-day refund terms.",
   "img": "/images/collagen-refresh/hero.png",
   "rt": "17 min read",
-  "pu": "/collagen-refresh/"
+  "pu": "/collagen-refresh/",
+  "su": "https://collagen-refresh.myhealthunbox.com/"
  },
  {
   "t": "GutGo42 Review 2026: Ingredients, Side Effects & Pricing",
@@ -328,7 +359,8 @@ var POSTS=[
   "ex": "In-depth consumer review of GutGo42 liquid drops: ingredient evidence, caffeine and safety cautions, $39-$59 pricing, and 365-day refund policy.",
   "img": "/images/gutgo42/hero.png",
   "rt": "17 min read",
-  "pu": "/gutgo42/"
+  "pu": "/gutgo42/",
+  "su": "https://gutgo42.myhealthunbox.com/"
  },
  {
   "t": "Reviralis Review (2026): Ingredients, Pricing & Safety",
@@ -338,7 +370,8 @@ var POSTS=[
   "ex": "An evidence-based consumer review of Reviralis Complete: 4-step immune & nerve formula, dosing reality, safety cautions, and 60-day refund terms.",
   "img": "/images/reviralis/hero.png",
   "rt": "17 min read",
-  "pu": "/reviralis/"
+  "pu": "/reviralis/",
+  "su": "https://reviralis.myhealthunbox.com/"
  },
  {
   "t": "NeuroThrive Review 2026: Ingredients, Safety, Cost & Verdict",
@@ -348,7 +381,8 @@ var POSTS=[
   "ex": "Evidence-based U.S. review of NeuroThrive brain capsules: PQQ, Bacopa, Alpha-GPC, GABA, and vitamins D3, B3, B6, plus $49-$69 pricing and 60-day refund.",
   "img": "/images/neurothrive/hero.png",
   "rt": "17 min read",
-  "pu": "/neurothrive/"
+  "pu": "/neurothrive/",
+  "su": "https://neurothrive.myhealthunbox.com/"
  },
  {
   "t": "CelluCare Review 2026: Ingredients, Safety & Real Cost",
@@ -358,7 +392,8 @@ var POSTS=[
   "ex": "Independent CelluCare review covering its 8 disclosed botanicals, label transparency gaps, drug risks, $158-$294 bundle pricing, and 60-day refund policy.",
   "img": "/images/cellucare/hero.png",
   "rt": "17 min read",
-  "pu": "/cellucare/"
+  "pu": "/cellucare/",
+  "su": "https://cellucare.myhealthunbox.com/"
  },
  {
   "t": "Venus Factor Review (2026): Legit Women's Plan or Hype?",
@@ -368,7 +403,8 @@ var POSTS=[
   "ex": "A thorough 2026 review of Venus Factor: how the female leptin nutrition software and 12-week workout plan work, $9.95-$47 pricing, pros, cons, and refund rules.",
   "img": "/images/venus-factor/hero.png",
   "rt": "17 min read",
-  "pu": "/venus-factor/"
+  "pu": "/venus-factor/",
+  "su": "https://venus-factor.myhealthunbox.com/"
  },
  {
   "t": "SonoVive Review (2026): Ingredients, Safety & Honest Verdict",
@@ -378,7 +414,8 @@ var POSTS=[
   "ex": "Independent review of SonoVive hearing capsules: 8-ingredient label breakdown, St. John's Wort interaction risks, $49-$69 pricing, and 60-day refund terms.",
   "img": "/images/sonovive/hero.png",
   "rt": "17 min read",
-  "pu": "/sonovive/"
+  "pu": "/sonovive/",
+  "su": "https://sonovive.myhealthunbox.com/"
  },
  {
   "t": "Fire Formula Review 2026: Ingredients, Pros, Cons & Cost",
@@ -388,7 +425,8 @@ var POSTS=[
   "ex": "Unbiased review of Fire Formula by ClubHouse Supplements: 2,400 mg adaptogen blend, chelated zinc, safety cautions, $49–$79 pricing, and 180-day guarantee.",
   "img": "/images/fire-formula/hero.png",
   "rt": "17 min read",
-  "pu": "/fire-formula/"
+  "pu": "/fire-formula/",
+  "su": "https://fire-formula.myhealthunbox.com/"
  },
  {
   "t": "EndoPeak Review 2026: Ingredients, Side Effects & Real Value",
@@ -398,7 +436,8 @@ var POSTS=[
   "ex": "An editorial consumer analysis of EndoPeak men's vitality capsules: 8 plant and mineral actives, safety cautions, $49–$79 pricing, and 60-day guarantee.",
   "img": "/images/endopeak/hero.jpg",
   "rt": "17 min read",
-  "pu": "/endopeak/"
+  "pu": "/endopeak/",
+  "su": "https://endopeak.myhealthunbox.com/"
  },
  {
   "t": "MemoVolt Review 2026: Memory Formula, Cost & Side Effects",
@@ -408,7 +447,8 @@ var POSTS=[
   "ex": "Independent MemoVolt review examining its 10-in-1 memory and metabolic brain formula, saffron and berberine science, $49-$79 pricing, and 60-day refund.",
   "img": "/images/memovolt/hero.png",
   "rt": "17 min read",
-  "pu": "/memovolt/"
+  "pu": "/memovolt/",
+  "su": "https://memovolt.myhealthunbox.com/"
  },
  {
   "t": "CogniCare Pro Review 2026: Ingredients, Pros, Cons & Cost",
@@ -418,7 +458,8 @@ var POSTS=[
   "ex": "Independent review of CogniCare Pro brain capsules: ingredient evidence, label gaps, $49-$79 bottle tiers, side effects, and 90-day guarantee.",
   "img": "/images/cognicare-pro/hero.png",
   "rt": "17 min read",
-  "pu": "/cognicare-pro/"
+  "pu": "/cognicare-pro/",
+  "su": "https://cognicare-pro.myhealthunbox.com/"
  },
  {
   "t": "Critical-T Review (2026): Ingredients, Cost & Real Pros",
@@ -428,7 +469,8 @@ var POSTS=[
   "ex": "Critical-T pairs Tongkat Ali, DIM, and Acacetin in clear capsules for men's hormone balance. See ingredient evidence, $16.75+/bottle math, and refund terms.",
   "img": "/images/critical-t/hero.jpg",
   "rt": "17 min read",
-  "pu": "/critical-t/"
+  "pu": "/critical-t/",
+  "su": "https://critical-t.myhealthunbox.com/"
  },
  {
   "t": "Protoflow Review 2026 (USA): Ingredients, Price & Safety",
@@ -438,7 +480,8 @@ var POSTS=[
   "ex": "Protoflow 2026 U.S. review: 8 botanicals led by Saw Palmetto, Ginseng & Damiana, official Supplement Facts, $49-$79 packs, 4 bonuses & 60-day guarantee.",
   "img": "/images/protoflow/hero.png",
   "rt": "17 min read",
-  "pu": "/protoflow/"
+  "pu": "/protoflow/",
+  "su": "https://protoflow.myhealthunbox.com/"
  },
  {
   "t": "ProDentim Review 2026 (USA): Ingredients, Price & Safety",
@@ -448,7 +491,8 @@ var POSTS=[
   "ex": "ProDentim 2026 U.S. review: 3.5B CFU oral probiotics (L. paracasei, BL-04, L. reuteri), Inulin, Malic Acid, $49-$79 packs, 3 bonuses & 60-day guarantee.",
   "img": "/images/prodentim/hero.png",
   "rt": "16 min read",
-  "pu": "/prodentim/"
+  "pu": "/prodentim/",
+  "su": "https://prodentim.myhealthunbox.com/"
  },
  {
   "t": "Neura Memory Supplement Review 2026 (USA): Price & Safety",
@@ -458,7 +502,8 @@ var POSTS=[
   "ex": "Neura Memory Supplement 2026 U.S. review: Lion's Mane, Bacopa monnieri, Goji Berry & Shilajit, $39-$59 bottle tiers, safety checks & 90-day guarantee.",
   "img": "/images/neura/hero.png",
   "rt": "16 min read",
-  "pu": "/neura/"
+  "pu": "/neura/",
+  "su": "https://neura.myhealthunbox.com/"
  },
  {
   "t": "TitanFlow Review 2026 (USA): Prostate Flow, Price & Safety",
@@ -468,7 +513,8 @@ var POSTS=[
   "ex": "TitanFlow review 2026 (USA): Zenith Labs urinary flow capsules with Pumpkin Seed Oil, Beta-Sitosterol & Pygeum, $39-$69 pricing & 180-day guarantee.",
   "img": "/images/titanflow/hero.png",
   "rt": "17 min read",
-  "pu": "/titanflow/"
+  "pu": "/titanflow/",
+  "su": "https://titanflow.myhealthunbox.com/"
  },
  {
   "t": "Metabo Drops Review 2026 (USA): Coffee Drops, Price & Safety",
@@ -478,7 +524,8 @@ var POSTS=[
   "ex": "Metabo Drops review 2026 (USA): tasteless liquid coffee drops, Green Tea EGCG & L-Carnitine research, $49-$79 official bundles & 60-day ClickBank refund.",
   "img": "/images/metabo-drops/hero.png",
   "rt": "16 min read",
-  "pu": "/metabo-drops/"
+  "pu": "/metabo-drops/",
+  "su": "https://metabo-drops.myhealthunbox.com/"
  },
  {
   "t": "NeuroPrime Review 2026 (USA): Brain Drops, Price & Safety",
@@ -488,7 +535,8 @@ var POSTS=[
   "ex": "NeuroPrime review 2026 (USA): Lion's Mane, Bacopa, Ginkgo & 9 plant-based brain drops, official $39-$59 bottle packs, safety checks & 365-day guarantee.",
   "img": "/images/neuroprime/hero.webp",
   "rt": "16 min read",
-  "pu": "/neuroprime/"
+  "pu": "/neuroprime/",
+  "su": "https://neuroprime.myhealthunbox.com/"
  },
  {
   "t": "Java Burn Review 2026 (USA): Ingredients, Price & Guide",
@@ -498,7 +546,8 @@ var POSTS=[
   "ex": "Java Burn review (USA): tasteless morning coffee enhancer, $49-$79 official 2/3/6-bottle prices, safety checks, pros & cons & 60-day guarantee.",
   "img": "/images/java-burn/pack-3.png",
   "rt": "17 min read",
-  "pu": "/java-burn/"
+  "pu": "/java-burn/",
+  "su": "https://javaburn.myhealthunbox.com/"
  },
  {
   "t": "Cholibrium Review 2026 (USA): 10 Mushrooms, Price & Guide",
@@ -508,7 +557,8 @@ var POSTS=[
   "ex": "Cholibrium review (USA): Simple Promise 10-mushroom heart formula, Reishi & Cordyceps, $39-$59 bottle pricing, 3 bonuses & 365-day guarantee.",
   "img": "/images/cholibrium/hero.webp",
   "rt": "16 min read",
-  "pu": "/cholibrium/"
+  "pu": "/cholibrium/",
+  "su": "https://cholibrium.myhealthunbox.com/"
  },
  {
   "t": "iGenics Review 2026 (USA): Vision Formula, Price & Safety",
@@ -518,7 +568,8 @@ var POSTS=[
   "ex": "iGenics review (USA): ScienceGenics AREDS-2 complex, Bilberry, Saffron & Ginkgo, $39-$59 official bundles, bonuses & 365-day money-back guarantee.",
   "img": "/images/igenics/hero.png",
   "rt": "16 min read",
-  "pu": "/igenics/"
+  "pu": "/igenics/",
+  "su": "https://igenics.myhealthunbox.com/"
  },
  {
   "t": "Finessa Review 2026 (USA): Ingredients, Price & Safety",
@@ -528,7 +579,8 @@ var POSTS=[
   "ex": "Finessa review (USA 2026): Gut-liver powder Supplement Facts, Cascara Sagrada & Milk Thistle cautions, $39-$59 pricing & 180-day guarantee.",
   "img": "/images/finessa/hero.png",
   "rt": "16 min read",
-  "pu": "/finessa/"
+  "pu": "/finessa/",
+  "su": "https://finessa.myhealthunbox.com/"
  },
  {
   "t": "Ikaria Lean Belly Juice Review 2026 (USA): Price & Facts",
@@ -538,7 +590,8 @@ var POSTS=[
   "ex": "Ikaria Lean Belly Juice review (USA 2026): Supplement Facts, Fucoxanthin, EGCG & BioPerine cautions, $39-$69 jar pricing & 180-day guarantee.",
   "img": "/images/ikaria-juice/hero.png",
   "rt": "16 min read",
-  "pu": "/ikaria-juice/"
+  "pu": "/ikaria-juice/",
+  "su": "https://ikaria-juice.myhealthunbox.com/"
  },
  {
   "t": "FemiCore Official Website Review 2026: Ingredients & Price",
@@ -547,7 +600,8 @@ var POSTS=[
   "c": "Women's Health",
   "ex": "U.S. review of the FemiCore official website: Mimosa Pudica, Bearberry, Cranberry, Berberine & 5 Lactobacillus strains, $49-$79 bundles, 3 bonuses & 60-day guarantee.",
   "img": "/images/blog/femicore.jpg",
-  "rt": "16 min read"
+  "rt": "16 min read",
+  "su": "https://femicore.myhealthunbox.com/"
  },
  {
   "t": "VisiFlora Review 2026 (USA): Eye Health Ingredients, Lutein, Price & Safety",
@@ -557,7 +611,8 @@ var POSTS=[
   "ex": "U.S. review of VisiFlora 22-in-1 vision supplement: Lutein, Zeaxanthin, Astaxanthin, Bilberry, Saffron, Ginkgo & Zinc, pricing bundles & 60-day refund terms.",
   "img": "/images/blog/visiflora.jpg",
   "rt": "16 min read",
-  "pu": "https://visiflora.myhealthunbox.com/"
+  "pu": "https://visiflora.myhealthunbox.com/",
+  "su": "https://visiflora.myhealthunbox.com/"
  },
  {
   "t": "Gluco6 Review 2026 (USA): Blood Sugar Ingredients, Sukre, Price & Safety",
@@ -567,7 +622,8 @@ var POSTS=[
   "ex": "U.S. review of Gluco6 blood sugar support: Sukre, Gymnema, TeaCrine®, Chromium, Cinnamon & Green Tea, $39-$69 pricing, bonuses & 60-day refund terms.",
   "img": "/images/gluco6.webp",
   "rt": "16 min read",
-  "pu": "https://gluco6.myhealthunbox.com/"
+  "pu": "https://gluco6.myhealthunbox.com/",
+  "su": "https://gluco6.myhealthunbox.com/"
  },
  {
   "t": "The Memory Wave Review 2026 (USA): Audio Track, $39 Price & 90-Day Guarantee",
@@ -595,7 +651,8 @@ var POSTS=[
   "ex": "U.S. consumer review of Pineal Guardian X liquid drops: Lion's Mane, Pine Bark, Spirulina, Tamarind & Moringa, $39-$69 pricing, 365-day guarantee & safety checks.",
   "img": "/images/blog/pineal-guardian-x.jpg",
   "rt": "16 min read",
-  "pu": "https://pineal-guardianx.myhealthunbox.com/"
+  "pu": "https://pineal-guardianx.myhealthunbox.com/",
+  "su": "https://pineal-guardianx.myhealthunbox.com/"
  },
  {
   "t": "Joint Genesis Review 2026 (USA): BioDynamix Ingredients, Mobilee®, Price & Safety",
@@ -605,7 +662,8 @@ var POSTS=[
   "ex": "Independent BioDynamix Joint Genesis review: Mobilee® (80 mg), Boswellia, Pine Bark, Ginger & BioPerine®, $39-$69 pricing, 180-day guarantee & safety checks.",
   "img": "/images/joint-genesis.webp",
   "rt": "16 min read",
-  "pu": "https://joint-genesis.myhealthunbox.com/"
+  "pu": "https://joint-genesis.myhealthunbox.com/",
+  "su": "https://joint-genesis.myhealthunbox.com/"
  },
  {
   "t": "Audifort Review 2026 (USA): Hearing Support Ingredients, Price & Safety Guide",
@@ -615,7 +673,8 @@ var POSTS=[
   "ex": "U.S. consumer look at Audifort liquid drops: Maca Root, Grape Seed, Green Tea, Capsicum, Gymnema & GABA, $39-$69 packages, 2 bonus guides and 90-day guarantee.",
   "img": "/images/audifort.webp",
   "rt": "16 min read",
-  "pu": "https://audifort.myhealthunbox.com/"
+  "pu": "https://audifort.myhealthunbox.com/",
+  "su": "https://audifort.myhealthunbox.com/"
  },
  {
   "t": "Phytomem One Official Website Review 2026: Ingredients, Brain Claims, Price & Safety Guide",
@@ -625,7 +684,8 @@ var POSTS=[
   "ex": "3,800-word guide to the Phytomem One official website: 10 botanical and marine ingredients, ClickBank order verification, 3 free bonuses, 60-day guarantee and medication cautions.",
   "img": "/images/phytomem-one/banner-img.png",
   "rt": "16 min read",
-  "pu": "https://phytomem-one.myhealthunbox.com/"
+  "pu": "https://phytomem-one.myhealthunbox.com/",
+  "su": "https://phytomem-one.myhealthunbox.com/"
  },
  {
   "t": "Kerassentials Review 2026: Ingredients, Nail Oil Claims, Price & Safety Check",
@@ -635,7 +695,8 @@ var POSTS=[
   "ex": "Independent look at Kerassentials topical nail and skin care oil: 5% Undecylenic Acid USP, botanical carrier oils, $49-$69 packages, 3 free bonuses and 60-day refund terms.",
   "img": "/images/kerassentials/introducting_kerassentials-new.png",
   "rt": "16 min read",
-  "pu": "https://kerassentials.myhealthunbox.com/"
+  "pu": "https://kerassentials.myhealthunbox.com/",
+  "su": "https://kerassentials.myhealthunbox.com/"
  },
  {
   "t": "ZenCortex Review 2026: Ingredients, Hearing Claims, Price & Safety Check",

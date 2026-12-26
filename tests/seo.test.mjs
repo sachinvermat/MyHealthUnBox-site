@@ -25,11 +25,15 @@ test('all indexable HTML pages pass Google & Bing US SEO standards', () => {
   assert.equal(failures.length, 0, `SEO audit failures:\n${failures.join('\n')}`);
 });
 
-test('sitemap.xml and llms.txt stay synchronized with live pages and subdomains', () => {
+test('sitemap.xml, sitemap/index.html, index.html, and llms.txt stay synchronized with live pages and subdomains', () => {
   const sitemap = fs.readFileSync('sitemap.xml', 'utf8');
+  const htmlSitemap = fs.readFileSync('sitemap/index.html', 'utf8');
+  const homeHtml = fs.readFileSync('index.html', 'utf8');
   const llms = fs.readFileSync('llms.txt', 'utf8');
   for (const host of Object.keys(SUBDOMAINS)) {
     assert.ok(llms.includes(`https://${host}/`), `llms.txt missing ${host}`);
+    assert.ok(homeHtml.includes(`https://${host}/`), `index.html SSR directory missing ${host}`);
+    assert.ok(htmlSitemap.includes(`https://${host}/`), `sitemap/index.html missing ${host}`);
   }
   for (const sub of [
     'audifort.myhealthunbox.com',
@@ -45,6 +49,8 @@ test('sitemap.xml and llms.txt stay synchronized with live pages and subdomains'
   const blogDirs = fs.readdirSync('blog', { withFileTypes: true }).filter((d) => d.isDirectory()).map((d) => d.name);
   for (const slug of blogDirs) {
     assert.ok(sitemap.includes(`https://myhealthunbox.com/blog/${slug}/`), `sitemap.xml missing /blog/${slug}/`);
+    assert.ok(homeHtml.includes(`/blog/${slug}/`), `index.html SSR archive missing /blog/${slug}/`);
+    assert.ok(htmlSitemap.includes(`/blog/${slug}/`), `sitemap/index.html missing /blog/${slug}/`);
   }
 });
 

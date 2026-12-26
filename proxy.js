@@ -8,7 +8,7 @@ export const SUBDOMAINS = {
     rewritePath: '/phytomem-one/index.html',
     assetPrefix: '/images/phytomem-one/',
     sitemapImage: 'https://phytomem-one.myhealthunbox.com/images/phytomem-one/banner-img.png',
-    lastmod: '2026-12-15',
+    lastmod: '2026-12-26',
     blockOnMain: true,
   },
   'kerassentials.myhealthunbox.com': {
@@ -17,7 +17,7 @@ export const SUBDOMAINS = {
     assetPrefix: '/images/kerassentials/',
     sitemapImage:
       'https://kerassentials.myhealthunbox.com/images/kerassentials/introducting_kerassentials-new.png',
-    lastmod: '2026-12-15',
+    lastmod: '2026-12-26',
     blockOnMain: true,
   },
   'audifort.myhealthunbox.com': {
@@ -25,7 +25,7 @@ export const SUBDOMAINS = {
     rewritePath: '/audifort/index.html',
     assetPrefix: '/images/audifort/',
     sitemapImage: 'https://audifort.myhealthunbox.com/images/audifort/bottle-label.png',
-    lastmod: '2026-12-15',
+    lastmod: '2026-12-26',
     blockOnMain: true,
   },
   'joint-genesis.myhealthunbox.com': {
@@ -33,7 +33,7 @@ export const SUBDOMAINS = {
     rewritePath: '/joint-genesis/index.html',
     assetPrefix: '/images/joint-genesis/',
     sitemapImage: 'https://joint-genesis.myhealthunbox.com/images/joint-genesis/bottle.webp',
-    lastmod: '2026-12-16',
+    lastmod: '2026-12-26',
     blockOnMain: true,
   },
   'pineal-guardianx.myhealthunbox.com': {
@@ -41,7 +41,7 @@ export const SUBDOMAINS = {
     rewritePath: '/pineal-guardianx/index.html',
     assetPrefix: '/images/pineal-guardianx/',
     sitemapImage: 'https://pineal-guardianx.myhealthunbox.com/images/pineal-guardianx/hero.jpg',
-    lastmod: '2026-12-16',
+    lastmod: '2026-12-26',
     blockOnMain: true,
   },
   'gluco6.myhealthunbox.com': {
@@ -49,7 +49,7 @@ export const SUBDOMAINS = {
     rewritePath: '/gluco6/index.html',
     assetPrefix: '/images/gluco6/',
     sitemapImage: 'https://gluco6.myhealthunbox.com/images/gluco6/bottle.webp',
-    lastmod: '2026-12-16',
+    lastmod: '2026-12-26',
     blockOnMain: true,
   },
   'visiflora.myhealthunbox.com': {
@@ -57,7 +57,7 @@ export const SUBDOMAINS = {
     rewritePath: '/visiflora/index.html',
     assetPrefix: '/images/visiflora/',
     sitemapImage: 'https://visiflora.myhealthunbox.com/images/visiflora/hero.jpg',
-    lastmod: '2026-12-16',
+    lastmod: '2026-12-26',
     blockOnMain: true,
   },
   'protoflow.myhealthunbox.com': {
@@ -65,7 +65,7 @@ export const SUBDOMAINS = {
     rewritePath: '/subdomains/protoflow/index.html',
     assetPrefix: '/images/protoflow/',
     sitemapImage: 'https://protoflow.myhealthunbox.com/images/protoflow/sub-hero.jpg',
-    lastmod: '2026-12-21',
+    lastmod: '2026-12-26',
     catalog: {
       name: 'Protoflow',
       category: "Men's Health",
@@ -78,7 +78,7 @@ export const SUBDOMAINS = {
     rewritePath: '/subdomains/prodentim/index.html',
     assetPrefix: '/images/prodentim/',
     sitemapImage: 'https://prodentim.myhealthunbox.com/images/prodentim/sub-bottle.webp',
-    lastmod: '2026-12-19',
+    lastmod: '2026-12-26',
     catalog: {
       name: 'ProDentim',
       category: 'Dental Health',
@@ -91,7 +91,7 @@ export const SUBDOMAINS = {
     rewritePath: '/subdomains/neura/index.html',
     assetPrefix: '/images/neura/',
     sitemapImage: 'https://neura.myhealthunbox.com/images/neura/sub-hero.jpg',
-    lastmod: '2026-12-19',
+    lastmod: '2026-12-26',
     catalog: {
       name: 'Neura',
       category: 'Brain & Memory Support',
@@ -104,7 +104,7 @@ export const SUBDOMAINS = {
     rewritePath: '/subdomains/titanflow/index.html',
     assetPrefix: '/images/titanflow/',
     sitemapImage: 'https://titanflow.myhealthunbox.com/images/titanflow/sub-hero.jpg',
-    lastmod: '2026-12-19',
+    lastmod: '2026-12-26',
     catalog: {
       name: 'TitanFlow',
       category: "Men's Health",
@@ -117,7 +117,7 @@ export const SUBDOMAINS = {
     rewritePath: '/subdomains/metabo-drops/index.html',
     assetPrefix: '/images/metabo-drops/',
     sitemapImage: 'https://metabo-drops.myhealthunbox.com/images/metabo-drops/sub-hero.jpg',
-    lastmod: '2026-12-19',
+    lastmod: '2026-12-26',
     catalog: {
       name: 'Metabo Drops',
       category: 'Metabolism Support',
@@ -130,7 +130,7 @@ export const SUBDOMAINS = {
     rewritePath: '/subdomains/neuroprime/index.html',
     assetPrefix: '/images/neuroprime/',
     sitemapImage: 'https://neuroprime.myhealthunbox.com/images/neuroprime/sub-hero.jpg',
-    lastmod: '2026-12-19',
+    lastmod: '2026-12-26',
     catalog: {
       name: 'NeuroPrime',
       category: 'Brain & Memory Support',
@@ -143,7 +143,7 @@ export const SUBDOMAINS = {
     rewritePath: '/subdomains/javaburn/index.html',
     assetPrefix: '/images/javaburn/',
     sitemapImage: 'https://javaburn.myhealthunbox.com/images/javaburn/sub-pouch.webp',
-    lastmod: '2026-12-19',
+    lastmod: '2026-12-26',
     catalog: {
       name: 'Java Burn',
       category: 'Metabolism Support',
@@ -156,7 +156,7 @@ export const SUBDOMAINS = {
     rewritePath: '/subdomains/cholibrium/index.html',
     assetPrefix: '/images/cholibrium/',
     sitemapImage: 'https://cholibrium.myhealthunbox.com/images/cholibrium/sub-hero.jpg',
-    lastmod: '2026-12-19',
+    lastmod: '2026-12-26',
     catalog: {
       name: 'Cholibrium',
       category: 'Heart Health',
@@ -169,7 +169,7 @@ export const SUBDOMAINS = {
     rewritePath: '/subdomains/igenics/index.html',
     assetPrefix: '/images/igenics/',
     sitemapImage: 'https://igenics.myhealthunbox.com/images/igenics/sub-hero.jpg',
-    lastmod: '2026-12-19',
+    lastmod: '2026-12-26',
     catalog: {
       name: 'iGenics',
       category: 'Vision & Eye Health',
@@ -182,7 +182,7 @@ export const SUBDOMAINS = {
     rewritePath: '/subdomains/finessa/index.html',
     assetPrefix: '/images/finessa/',
     sitemapImage: 'https://finessa.myhealthunbox.com/images/finessa/sub-hero.jpg',
-    lastmod: '2026-12-19',
+    lastmod: '2026-12-26',
     catalog: {
       name: 'Finessa',
       category: 'Gut Health',
@@ -195,7 +195,7 @@ export const SUBDOMAINS = {
     rewritePath: '/subdomains/ikaria-juice/index.html',
     assetPrefix: '/images/ikaria-juice/',
     sitemapImage: 'https://ikaria-juice.myhealthunbox.com/images/ikaria-juice/sub-hero.jpg',
-    lastmod: '2026-12-19',
+    lastmod: '2026-12-26',
     catalog: {
       name: 'Ikaria Juice',
       category: 'Weight Management',
@@ -208,7 +208,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/dentabiome/index.html",
     "assetPrefix": "/images/dentabiome/",
     "sitemapImage": "https://dentabiome.myhealthunbox.com/images/dentabiome/sub-hero.webp",
-    "lastmod": "2026-12-21",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "DentaBiome",
       "category": "Dental Health",
@@ -221,7 +221,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/provadent/index.html",
     "assetPrefix": "/images/provadent/",
     "sitemapImage": "https://provadent.myhealthunbox.com/images/provadent/sub-hero.webp",
-    "lastmod": "2026-12-21",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "ProvaDent",
       "category": "Dental Health",
@@ -234,7 +234,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/quietplus/index.html",
     "assetPrefix": "/images/quietplus/",
     "sitemapImage": "https://quietplus.myhealthunbox.com/images/quietplus/sub-hero.png",
-    "lastmod": "2026-12-21",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "Quietum Plus",
       "category": "Hearing Support",
@@ -247,7 +247,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/arcticblast/index.html",
     "assetPrefix": "/images/arcticblast/",
     "sitemapImage": "https://arcticblast.myhealthunbox.com/images/arcticblast/sub-hero.png",
-    "lastmod": "2026-12-21",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "Arctic Blast",
       "category": "Joint & Bone Support",
@@ -260,7 +260,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/jointvive/index.html",
     "assetPrefix": "/images/jointvive/",
     "sitemapImage": "https://jointvive.myhealthunbox.com/images/jointvive/sub-hero.avif",
-    "lastmod": "2026-12-21",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "JointVive",
       "category": "Joint & Bone Support",
@@ -273,7 +273,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/zeneara/index.html",
     "assetPrefix": "/images/zeneara/",
     "sitemapImage": "https://zeneara.myhealthunbox.com/images/zeneara/sub-hero.png",
-    "lastmod": "2026-12-21",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "Zeneara",
       "category": "Hearing Support",
@@ -286,7 +286,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/breathe/index.html",
     "assetPrefix": "/images/breathe/",
     "sitemapImage": "https://breathe.myhealthunbox.com/images/breathe/sub-hero.png",
-    "lastmod": "2026-12-21",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "Breathe",
       "category": "General Wellness",
@@ -299,7 +299,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/neurovera/index.html",
     "assetPrefix": "/images/neurovera/",
     "sitemapImage": "https://neurovera.myhealthunbox.com/images/neurovera/sub-hero.avif",
-    "lastmod": "2026-12-21",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "NeuroVera",
       "category": "Brain & Memory Support",
@@ -312,7 +312,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/sugar-defender/index.html",
     "assetPrefix": "/images/sugar-defender/",
     "sitemapImage": "https://sugar-defender.myhealthunbox.com/images/sugar-defender/sub-hero.webp",
-    "lastmod": "2026-12-21",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "Sugar Defender",
       "category": "Blood Sugar Support",
@@ -325,7 +325,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/glucoberry/index.html",
     "assetPrefix": "/images/glucoberry/",
     "sitemapImage": "https://glucoberry.myhealthunbox.com/images/glucoberry/sub-hero.png",
-    "lastmod": "2026-12-21",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "GlucoBerry",
       "category": "Blood Sugar Support",
@@ -338,7 +338,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/slimcrystal/index.html",
     "assetPrefix": "/images/slimcrystal/",
     "sitemapImage": "https://slimcrystal.myhealthunbox.com/images/slimcrystal/sub-hero.jpg",
-    "lastmod": "2026-12-21",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "SlimCrystal",
       "category": "Weight Management",
@@ -351,7 +351,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/the-prostate-protocol/index.html",
     "assetPrefix": "/images/the-prostate-protocol/",
     "sitemapImage": "https://the-prostate-protocol.myhealthunbox.com/images/the-prostate-protocol/sub-hero.jpg",
-    "lastmod": "2026-12-21",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "The Prostate Protocol",
       "category": "Men's Health",
@@ -364,7 +364,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/lymph-tonic/index.html",
     "assetPrefix": "/images/lymph-tonic/",
     "sitemapImage": "https://lymph-tonic.myhealthunbox.com/images/lymph-tonic/sub-hero.png",
-    "lastmod": "2026-12-21",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "Lymph Tonic",
       "category": "General Wellness",
@@ -377,7 +377,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/joint-n-11/index.html",
     "assetPrefix": "/images/joint-n-11/",
     "sitemapImage": "https://joint-n-11.myhealthunbox.com/images/joint-n-11/sub-hero.png",
-    "lastmod": "2026-12-21",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "Joint N-11",
       "category": "Joint & Bone Support",
@@ -390,7 +390,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/bellyflush/index.html",
     "assetPrefix": "/images/bellyflush/",
     "sitemapImage": "https://bellyflush.myhealthunbox.com/images/bellyflush/sub-hero.png",
-    "lastmod": "2026-12-21",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "BellyFlush",
       "category": "Gut Health",
@@ -403,7 +403,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/balmorex/index.html",
     "assetPrefix": "/images/balmorex/",
     "sitemapImage": "https://balmorex.myhealthunbox.com/images/balmorex/sub-hero.png",
-    "lastmod": "2026-12-21",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "Balmorex Pro",
       "category": "Joint & Bone Support",
@@ -416,7 +416,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/biovanish/index.html",
     "assetPrefix": "/images/biovanish/",
     "sitemapImage": "https://biovanish.myhealthunbox.com/images/biovanish/sub-hero.png",
-    "lastmod": "2026-12-21",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "BioVanish",
       "category": "Metabolism Support",
@@ -429,7 +429,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/nagano-tonic/index.html",
     "assetPrefix": "/images/nagano-tonic/",
     "sitemapImage": "https://nagano-tonic.myhealthunbox.com/images/nagano-tonic/sub-hero.png",
-    "lastmod": "2026-12-21",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "Nagano Tonic",
       "category": "Metabolism Support",
@@ -442,7 +442,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/neuroquiet/index.html",
     "assetPrefix": "/images/neuroquiet/",
     "sitemapImage": "https://neuroquiet.myhealthunbox.com/images/neuroquiet/sub-hero.png",
-    "lastmod": "2026-12-21",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "NeuroQuiet",
       "category": "Hearing Support",
@@ -455,7 +455,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/nervefresh/index.html",
     "assetPrefix": "/images/nervefresh/",
     "sitemapImage": "https://nervefresh.myhealthunbox.com/images/nervefresh/sub-hero.png",
-    "lastmod": "2026-12-21",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "Nerve Fresh",
       "category": "General Wellness",
@@ -468,7 +468,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/rhythmone/index.html",
     "assetPrefix": "/images/rhythmone/",
     "sitemapImage": "https://rhythmone.myhealthunbox.com/images/rhythmone/sub-hero.avif",
-    "lastmod": "2026-12-21",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "RhythmONE",
       "category": "Brain & Memory Support",
@@ -481,7 +481,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/vision20/index.html",
     "assetPrefix": "/images/vision20/",
     "sitemapImage": "https://vision20.myhealthunbox.com/images/vision20/sub-hero.png",
-    "lastmod": "2026-12-21",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "Vision 20",
       "category": "Vision & Eye Health",
@@ -494,7 +494,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/longevity-activator/index.html",
     "assetPrefix": "/images/longevity-activator/",
     "sitemapImage": "https://longevity-activator.myhealthunbox.com/images/longevity-activator/sub-hero.png",
-    "lastmod": "2026-12-21",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "Longevity Activator",
       "category": "Energy & Vitality",
@@ -507,7 +507,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/metanail-complex/index.html",
     "assetPrefix": "/images/metanail-complex/",
     "sitemapImage": "https://metanail-complex.myhealthunbox.com/images/metanail-complex/sub-hero.png",
-    "lastmod": "2026-12-21",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "Metanail Complex",
       "category": "Skin, Hair & Beauty",
@@ -520,7 +520,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/sleep-revive/index.html",
     "assetPrefix": "/images/sleep-revive/",
     "sitemapImage": "https://sleep-revive.myhealthunbox.com/images/sleep-revive/sub-hero.png",
-    "lastmod": "2026-12-21",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "Sleep Revive",
       "category": "Sleep Support",
@@ -533,7 +533,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/cardioshield/index.html",
     "assetPrefix": "/images/cardioshield/",
     "sitemapImage": "https://cardioshield.myhealthunbox.com/images/cardioshield/sub-hero.jpg",
-    "lastmod": "2026-12-21",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "Cardio Shield",
       "category": "Heart Health",
@@ -546,7 +546,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/venoplus8/index.html",
     "assetPrefix": "/images/venoplus8/",
     "sitemapImage": "https://venoplus8.myhealthunbox.com/images/venoplus8/sub-hero.png",
-    "lastmod": "2026-12-21",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "VenoPlus 8",
       "category": "Heart Health",
@@ -559,7 +559,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/advanced-amino-formula/index.html",
     "assetPrefix": "/images/advanced-amino-formula/",
     "sitemapImage": "https://advanced-amino-formula.myhealthunbox.com/images/advanced-amino-formula/sub-hero.png",
-    "lastmod": "2026-12-21",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "Advanced Amino Formula",
       "category": "Energy & Vitality",
@@ -572,7 +572,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/kerafirm-pro/index.html",
     "assetPrefix": "/images/kerafirm-pro/",
     "sitemapImage": "https://kerafirm-pro.myhealthunbox.com/images/kerafirm-pro/hero.png",
-    "lastmod": "2026-12-22",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "KeraFirm Pro",
       "category": "Skin, Hair & Beauty",
@@ -585,7 +585,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/reviralis/index.html",
     "assetPrefix": "/images/reviralis/",
     "sitemapImage": "https://reviralis.myhealthunbox.com/images/reviralis/hero.png",
-    "lastmod": "2026-12-22",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "Reviralis",
       "category": "General Wellness",
@@ -598,7 +598,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/neurothrive/index.html",
     "assetPrefix": "/images/neurothrive/",
     "sitemapImage": "https://neurothrive.myhealthunbox.com/images/neurothrive/hero.png",
-    "lastmod": "2026-12-22",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "NeuroThrive",
       "category": "Brain & Memory Support",
@@ -611,7 +611,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/cellucare/index.html",
     "assetPrefix": "/images/cellucare/",
     "sitemapImage": "https://cellucare.myhealthunbox.com/images/cellucare/hero.png",
-    "lastmod": "2026-12-22",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "CelluCare",
       "category": "Blood Sugar Support",
@@ -624,7 +624,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/venus-factor/index.html",
     "assetPrefix": "/images/venus-factor/",
     "sitemapImage": "https://venus-factor.myhealthunbox.com/images/venus-factor/hero.png",
-    "lastmod": "2026-12-22",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "Venus Factor",
       "category": "Weight Management",
@@ -637,7 +637,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/sonovive/index.html",
     "assetPrefix": "/images/sonovive/",
     "sitemapImage": "https://sonovive.myhealthunbox.com/images/sonovive/hero.png",
-    "lastmod": "2026-12-22",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "SonoVive",
       "category": "Hearing Support",
@@ -650,7 +650,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/fire-formula/index.html",
     "assetPrefix": "/images/fire-formula/",
     "sitemapImage": "https://fire-formula.myhealthunbox.com/images/fire-formula/hero.png",
-    "lastmod": "2026-12-22",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "Fire Formula",
       "category": "Men's Health",
@@ -663,7 +663,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/endopeak/index.html",
     "assetPrefix": "/images/endopeak/",
     "sitemapImage": "https://endopeak.myhealthunbox.com/images/endopeak/hero.jpg",
-    "lastmod": "2026-12-22",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "EndoPeak",
       "category": "Men's Health",
@@ -676,7 +676,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/memovolt/index.html",
     "assetPrefix": "/images/memovolt/",
     "sitemapImage": "https://memovolt.myhealthunbox.com/images/memovolt/hero.png",
-    "lastmod": "2026-12-22",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "MemoVolt",
       "category": "Brain & Memory Support",
@@ -689,7 +689,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/cognicare-pro/index.html",
     "assetPrefix": "/images/cognicare-pro/",
     "sitemapImage": "https://cognicare-pro.myhealthunbox.com/images/cognicare-pro/hero.png",
-    "lastmod": "2026-12-22",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "CogniCare Pro",
       "category": "Brain & Memory Support",
@@ -702,7 +702,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/critical-t/index.html",
     "assetPrefix": "/images/critical-t/",
     "sitemapImage": "https://critical-t.myhealthunbox.com/images/critical-t/hero.jpg",
-    "lastmod": "2026-12-22",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "Critical-T",
       "category": "Men's Health",
@@ -715,7 +715,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/nerve-armor/index.html",
     "assetPrefix": "/images/nerve-armor/",
     "sitemapImage": "https://nerve-armor.myhealthunbox.com/images/nerve-armor/hero.png",
-    "lastmod": "2026-12-23",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "Nerve Armor",
       "category": "General Wellness",
@@ -728,7 +728,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/pulmo-balance/index.html",
     "assetPrefix": "/images/pulmo-balance/",
     "sitemapImage": "https://pulmo-balance.myhealthunbox.com/images/pulmo-balance/hero.png",
-    "lastmod": "2026-12-23",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "Pulmo-Balance",
       "category": "General Wellness",
@@ -741,7 +741,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/fluxactive/index.html",
     "assetPrefix": "/images/fluxactive/",
     "sitemapImage": "https://fluxactive.myhealthunbox.com/images/fluxactive/hero.png",
-    "lastmod": "2026-12-23",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "Fluxactive Complete",
       "category": "Men's Health",
@@ -754,7 +754,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/okinawa-flat-belly-tonic/index.html",
     "assetPrefix": "/images/okinawa-flat-belly-tonic/",
     "sitemapImage": "https://okinawa-flat-belly-tonic.myhealthunbox.com/images/okinawa-flat-belly-tonic/hero.png",
-    "lastmod": "2026-12-23",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "Okinawa Flat Belly Tonic",
       "category": "Weight Management",
@@ -767,7 +767,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/moderndaysexualman/index.html",
     "assetPrefix": "/images/moderndaysexualman/",
     "sitemapImage": "https://moderndaysexualman.myhealthunbox.com/images/moderndaysexualman/hero.png",
-    "lastmod": "2026-12-23",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "Modern Day Sexual Man",
       "category": "Men's Health",
@@ -780,7 +780,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/whispeara/index.html",
     "assetPrefix": "/images/whispeara/",
     "sitemapImage": "https://whispeara.myhealthunbox.com/images/whispeara/hero.png",
-    "lastmod": "2026-12-23",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "Whispeara",
       "category": "Hearing Support",
@@ -793,7 +793,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/sugarmute/index.html",
     "assetPrefix": "/images/sugarmute/",
     "sitemapImage": "https://sugarmute.myhealthunbox.com/images/sugarmute/hero.jpg",
-    "lastmod": "2026-12-23",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "SugarMute",
       "category": "Blood Sugar Support",
@@ -806,7 +806,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/glycomute/index.html",
     "assetPrefix": "/images/glycomute/",
     "sitemapImage": "https://glycomute.myhealthunbox.com/images/glycomute/hero.png",
-    "lastmod": "2026-12-23",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "GlycoMute",
       "category": "Blood Sugar Support",
@@ -819,7 +819,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/synevra-ultralift/index.html",
     "assetPrefix": "/images/synevra-ultralift/",
     "sitemapImage": "https://synevra-ultralift.myhealthunbox.com/images/synevra-ultralift/hero.png",
-    "lastmod": "2026-12-23",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "Synevra UltraLift",
       "category": "Skin, Hair & Beauty",
@@ -832,7 +832,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/aquaburn/index.html",
     "assetPrefix": "/images/aquaburn/",
     "sitemapImage": "https://aquaburn.myhealthunbox.com/images/aquaburn/hero.png",
-    "lastmod": "2026-12-23",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "AquaBurn",
       "category": "Weight Management",
@@ -845,7 +845,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/cognisurge/index.html",
     "assetPrefix": "/images/cognisurge/",
     "sitemapImage": "https://cognisurge.myhealthunbox.com/images/cognisurge/pack6.avif",
-    "lastmod": "2026-12-23",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "CogniSurge",
       "category": "Brain & Memory Support",
@@ -858,7 +858,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/jointglide/index.html",
     "assetPrefix": "/images/jointglide/",
     "sitemapImage": "https://jointglide.myhealthunbox.com/images/jointglide/hero.png",
-    "lastmod": "2026-12-23",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "JointGlide",
       "category": "Joint & Bone Support",
@@ -871,7 +871,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/nervesooth/index.html",
     "assetPrefix": "/images/nervesooth/",
     "sitemapImage": "https://nervesooth.myhealthunbox.com/images/nervesooth/hero.png",
-    "lastmod": "2026-12-23",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "NerveSooth",
       "category": "General Wellness",
@@ -884,7 +884,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/gutvita/index.html",
     "assetPrefix": "/images/gutvita/",
     "sitemapImage": "https://gutvita.myhealthunbox.com/images/gutvita/hero.png",
-    "lastmod": "2026-12-23",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "GutVita",
       "category": "Gut Health",
@@ -897,7 +897,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/tcontrol24/index.html",
     "assetPrefix": "/images/tcontrol24/",
     "sitemapImage": "https://tcontrol24.myhealthunbox.com/images/tcontrol24/hero.webp",
-    "lastmod": "2026-12-23",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "TControl24",
       "category": "Men's Health",
@@ -910,7 +910,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/memoryfuel/index.html",
     "assetPrefix": "/images/memoryfuel/",
     "sitemapImage": "https://memoryfuel.myhealthunbox.com/images/memoryfuel/pack6.avif",
-    "lastmod": "2026-12-23",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "MemoryFuel",
       "category": "Brain & Memory Support",
@@ -923,7 +923,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/collagen-refresh/index.html",
     "assetPrefix": "/images/collagen-refresh/",
     "sitemapImage": "https://collagen-refresh.myhealthunbox.com/images/collagen-refresh/hero.png",
-    "lastmod": "2026-12-23",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "Collagen Refresh",
       "category": "Skin, Hair & Beauty",
@@ -936,7 +936,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/gutgo42/index.html",
     "assetPrefix": "/images/gutgo42/",
     "sitemapImage": "https://gutgo42.myhealthunbox.com/images/gutgo42/hero.png",
-    "lastmod": "2026-12-23",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "GutGo42",
       "category": "Gut Health",
@@ -949,7 +949,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/axavive/index.html",
     "assetPrefix": "/images/axavive/",
     "sitemapImage": "https://axavive.myhealthunbox.com/images/axavive/hero.webp",
-    "lastmod": "2026-12-24",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "Axavive",
       "category": "Skin, Hair & Beauty",
@@ -962,7 +962,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/thyrafemme/index.html",
     "assetPrefix": "/images/thyrafemme/",
     "sitemapImage": "https://thyrafemme.myhealthunbox.com/images/thyrafemme/hero.png",
-    "lastmod": "2026-12-24",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "Thyrafemme",
       "category": "Women's Health",
@@ -975,7 +975,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/neuro-flush-protocol/index.html",
     "assetPrefix": "/images/neuro-flush-protocol/",
     "sitemapImage": "https://neuro-flush-protocol.myhealthunbox.com/images/neuro-flush-protocol/hero.png",
-    "lastmod": "2026-12-24",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "Neuro Flush Protocol",
       "category": "Brain & Memory Support",
@@ -988,7 +988,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/nervala/index.html",
     "assetPrefix": "/images/nervala/",
     "sitemapImage": "https://nervala.myhealthunbox.com/images/nervala/hero.webp",
-    "lastmod": "2026-12-24",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "Nervala",
       "category": "General Wellness",
@@ -1001,7 +1001,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/mindquell/index.html",
     "assetPrefix": "/images/mindquell/",
     "sitemapImage": "https://mindquell.myhealthunbox.com/images/mindquell/hero.webp",
-    "lastmod": "2026-12-24",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "MindQuell",
       "category": "Brain & Memory Support",
@@ -1014,7 +1014,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/gorillaflow/index.html",
     "assetPrefix": "/images/gorillaflow/",
     "sitemapImage": "https://gorillaflow.myhealthunbox.com/images/gorillaflow/hero.png",
-    "lastmod": "2026-12-24",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "Gorilla Flow",
       "category": "Men's Health",
@@ -1027,7 +1027,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/movewell-daily/index.html",
     "assetPrefix": "/images/movewell-daily/",
     "sitemapImage": "https://movewell-daily.myhealthunbox.com/images/movewell-daily/hero.avif",
-    "lastmod": "2026-12-24",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "MoveWell Daily",
       "category": "Joint & Bone Support",
@@ -1040,7 +1040,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/volcaburn/index.html",
     "assetPrefix": "/images/volcaburn/",
     "sitemapImage": "https://volcaburn.myhealthunbox.com/images/volcaburn/hero.png",
-    "lastmod": "2026-12-24",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "VolcaBurn",
       "category": "Weight Management",
@@ -1053,7 +1053,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/trimology/index.html",
     "assetPrefix": "/images/trimology/",
     "sitemapImage": "https://trimology.myhealthunbox.com/images/trimology/hero.png",
-    "lastmod": "2026-12-24",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "Trimology",
       "category": "Weight Management",
@@ -1066,7 +1066,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/neurozoom/index.html",
     "assetPrefix": "/images/neurozoom/",
     "sitemapImage": "https://neurozoom.myhealthunbox.com/images/neurozoom/hero.webp",
-    "lastmod": "2026-12-24",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "NeuroZoom",
       "category": "Brain & Memory Support",
@@ -1079,7 +1079,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/endopump/index.html",
     "assetPrefix": "/images/endopump/",
     "sitemapImage": "https://endopump.myhealthunbox.com/images/endopump/hero.png",
-    "lastmod": "2026-12-24",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "EndoPump",
       "category": "Men's Health",
@@ -1092,7 +1092,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/pineal-pure/index.html",
     "assetPrefix": "/images/pineal-pure/",
     "sitemapImage": "https://pineal-pure.myhealthunbox.com/images/pineal-pure/hero.webp",
-    "lastmod": "2026-12-24",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "Pineal Pure",
       "category": "Brain & Memory Support",
@@ -1105,7 +1105,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/femicore/index.html",
     "assetPrefix": "/images/femicore/",
     "sitemapImage": "https://femicore.myhealthunbox.com/images/femicore/hero.png",
-    "lastmod": "2026-12-24",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "FemiCore",
       "category": "Women's Health",
@@ -1118,7 +1118,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/primebiome/index.html",
     "assetPrefix": "/images/primebiome/",
     "sitemapImage": "https://primebiome.myhealthunbox.com/images/primebiome/hero.png",
-    "lastmod": "2026-12-24",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "PrimeBiome",
       "category": "Gut Health",
@@ -1131,7 +1131,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/viriflow/index.html",
     "assetPrefix": "/images/viriflow/",
     "sitemapImage": "https://viriflow.myhealthunbox.com/images/viriflow/hero.png",
-    "lastmod": "2026-12-24",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "ViriFlow",
       "category": "Men's Health",
@@ -1144,7 +1144,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/prostadine/index.html",
     "assetPrefix": "/images/prostadine/",
     "sitemapImage": "https://prostadine.myhealthunbox.com/images/prostadine/hero.png",
-    "lastmod": "2026-12-24",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "Prostadine",
       "category": "Men's Health",
@@ -1157,7 +1157,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/pronailcomplex/index.html",
     "assetPrefix": "/images/pronailcomplex/",
     "sitemapImage": "https://pronailcomplex.myhealthunbox.com/images/pronailcomplex/hero.png",
-    "lastmod": "2026-12-24",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "ProNail Complex",
       "category": "Skin, Hair & Beauty",
@@ -1170,7 +1170,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/synogut/index.html",
     "assetPrefix": "/images/synogut/",
     "sitemapImage": "https://synogut.myhealthunbox.com/images/synogut/hero.png",
-    "lastmod": "2026-12-24",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "SynoGut",
       "category": "Gut Health",
@@ -1183,7 +1183,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/moringa-reviews/index.html",
     "assetPrefix": "/images/moringa-reviews/",
     "sitemapImage": "https://moringa-reviews.myhealthunbox.com/images/moringa-reviews/hero.webp",
-    "lastmod": "2026-12-24",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "Moringa by Fernwyn",
       "category": "General Wellness",
@@ -1196,7 +1196,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/vertigenics/index.html",
     "assetPrefix": "/images/vertigenics/",
     "sitemapImage": "https://vertigenics.myhealthunbox.com/images/vertigenics/hero.png",
-    "lastmod": "2026-12-24",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "Vertigenics",
       "category": "Brain & Memory Support",
@@ -1209,7 +1209,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/flush-factor-plus/index.html",
     "assetPrefix": "/images/flush-factor-plus/",
     "sitemapImage": "https://flush-factor-plus.myhealthunbox.com/images/flush-factor-plus/hero.png",
-    "lastmod": "2026-12-24",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "Flush Factor Plus",
       "category": "Joint & Bone Support",
@@ -1222,7 +1222,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/claritox-pro/index.html",
     "assetPrefix": "/images/claritox-pro/",
     "sitemapImage": "https://claritox-pro.myhealthunbox.com/images/claritox-pro/hero.png",
-    "lastmod": "2026-12-24",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "Claritox Pro",
       "category": "Brain & Memory Support",
@@ -1235,7 +1235,7 @@ export const SUBDOMAINS = {
     "rewritePath": "/subdomains/synaptigen/index.html",
     "assetPrefix": "/images/synaptigen/",
     "sitemapImage": "https://synaptigen.myhealthunbox.com/images/synaptigen/hero.png",
-    "lastmod": "2026-12-24",
+    "lastmod": "2026-12-26",
     "catalog": {
       "name": "Synaptigen",
       "category": "Brain & Memory Support",

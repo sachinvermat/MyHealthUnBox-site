@@ -1,6 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
-import { injectHomepageRuntimeUpdates, syncCatalog } from './sync-catalog.mjs';
+import { buildHtmlSitemapHtml, injectHomepageRuntimeUpdates, syncCatalog } from './sync-catalog.mjs';
 
 const root = process.cwd();
 const outDir = path.join(root, '.vercel_dist');
@@ -57,3 +57,15 @@ const builtIndex = injectHomepageRuntimeUpdates(
   postsJs
 );
 fs.writeFileSync(indexOutPath, builtIndex, 'utf8');
+
+const sitemapXmlPath = path.join(root, 'sitemap.xml');
+if (fs.existsSync(sitemapXmlPath)) {
+  const builtSitemapHtml = buildHtmlSitemapHtml({
+    productsJsContent: productsJs,
+    postsJsContent: postsJs,
+    sitemapXmlContent: fs.readFileSync(sitemapXmlPath, 'utf8'),
+  });
+  const sitemapOutDir = path.join(outDir, 'sitemap');
+  fs.mkdirSync(sitemapOutDir, { recursive: true });
+  fs.writeFileSync(path.join(sitemapOutDir, 'index.html'), builtSitemapHtml, 'utf8');
+}
